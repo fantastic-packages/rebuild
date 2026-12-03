@@ -1,0 +1,1454 @@
+Package: arptables-nft
+Version: 1.8.10-r1
+Depends: libc, kmod-nft-arp, xtables-nft, kmod-arptables
+Provides: arptables
+Alternatives: 300:/usr/sbin/arptables:/usr/sbin/xtables-nft-multi, 300:/usr/sbin/arptables-restore:/usr/sbin/xtables-nft-multi, 300:/usr/sbin/arptables-save:/usr/sbin/xtables-nft-multi
+License: GPL-2.0
+Section: net
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: arptables-nft_1.8.10-r1_aarch64_cortex-a53.ipk
+Size: 3384
+SHA256sum: 16d2d7c18c484f2b1589fdcd36f1efb2f34db6ffde961265415d2a252adf4b52
+Description:  ARP firewall administration tool nft
+
+Package: atm-aread
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+License: GPL-2.0+
+Section: net
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: atm-aread_2.5.2-r8_aarch64_cortex-a53.ipk
+Size: 2859
+SHA256sum: 1a7883ae87c96164f99a8509620912c6ee0b0c6f8bc0b6a3d144c6e89d7148ac
+Description:  Linux ATM tool aread.
+
+Package: atm-atmaddr
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+License: GPL-2.0+
+Section: net
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: atm-atmaddr_2.5.2-r8_aarch64_cortex-a53.ipk
+Size: 3062
+SHA256sum: 1b5ef69e852dd60abc54b61d0e76e3e1b1c721cfaa8e6d0d7d33305f765573a0
+Description:  Linux ATM tool atmaddr.
+
+Package: atm-atmdiag
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+License: GPL-2.0+
+Section: net
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: atm-atmdiag_2.5.2-r8_aarch64_cortex-a53.ipk
+Size: 2718
+SHA256sum: 1972eb7525cd2cb11cfc4b2b372ddd10d69cb1b3904f42ae8ff68cfc82053f16
+Description:  Linux ATM tool atmdiag.
+
+Package: atm-atmdump
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+License: GPL-2.0+
+Section: net
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: atm-atmdump_2.5.2-r8_aarch64_cortex-a53.ipk
+Size: 3669
+SHA256sum: 548732ea2f8838ce091cb2decbd1717890cc69c3f0151445365f801d5a5a2c90
+Description:  Linux ATM tool atmdump.
+
+Package: atm-atmloop
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+License: GPL-2.0+
+Section: net
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: atm-atmloop_2.5.2-r8_aarch64_cortex-a53.ipk
+Size: 3232
+SHA256sum: c7817b810e8862b9ec6ece3d8041f58f77d98613cc4dd948129ca49cd67947e3
+Description:  Linux ATM tool atmloop.
+
+Package: atm-atmsigd
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+License: GPL-2.0+
+Section: net
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_cortex-a53
+Installed-Size: 266240
+Filename: atm-atmsigd_2.5.2-r8_aarch64_cortex-a53.ipk
+Size: 77824
+SHA256sum: de3719b3d4f663323c800582eac4047d42246e3d873cd38d4b264572506290a9
+Description:  Linux ATM tool atmsigd.
+
+Package: atm-atmswitch
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+License: GPL-2.0+
+Section: net
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: atm-atmswitch_2.5.2-r8_aarch64_cortex-a53.ipk
+Size: 3381
+SHA256sum: 55399ef450193336436f7cfc69d65207fbd91b86c6298d02685d4c7c4e74df11
+Description:  Linux ATM tool atmswitch.
+
+Package: atm-atmtcp
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+License: GPL-2.0+
+Section: net
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: atm-atmtcp_2.5.2-r8_aarch64_cortex-a53.ipk
+Size: 9333
+SHA256sum: a967b35b8b77960fd53e0e44a148f27d0c67f71ca548ed83ed32e765e523c716
+Description:  Linux ATM tool atmtcp.
+
+Package: atm-awrite
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+License: GPL-2.0+
+Section: net
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: atm-awrite_2.5.2-r8_aarch64_cortex-a53.ipk
+Size: 2618
+SHA256sum: 17885b961cc9364955a6b08dcda4a145da799e372e84ab6b384f677c76517e5a
+Description:  Linux ATM tool awrite.
+
+Package: atm-bus
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+License: GPL-2.0+
+Section: net
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: atm-bus_2.5.2-r8_aarch64_cortex-a53.ipk
+Size: 21275
+SHA256sum: 34299a41b38884841101b7768ea3d2c1dcb1642e782fa8b724ffe337a7324940
+Description:  Linux ATM tool bus.
+
+Package: atm-debug-tools
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+License: GPL-2.0+
+Section: net
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_cortex-a53
+Installed-Size: 1699840
+Filename: atm-debug-tools_2.5.2-r8_aarch64_cortex-a53.ipk
+Size: 264298
+SHA256sum: 93a7ada234a2f35150bb896f346f613d71f846f7c99d1428996a8e431c25acd0
+Description:  This package contains the Linux ATM debugging tools.
+
+Package: atm-diagnostics
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+License: GPL-2.0+
+Section: net
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_cortex-a53
+Installed-Size: 276480
+Filename: atm-diagnostics_2.5.2-r8_aarch64_cortex-a53.ipk
+Size: 9005
+SHA256sum: 7ee5b5c0e4ff805062f8ea6e65c0420c18f7866b0026f565bc6f7fe5f73f8906
+Description:  This package contains the Linux ATM diagnostics.
+
+Package: atm-esi
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+License: GPL-2.0+
+Section: net
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: atm-esi_2.5.2-r8_aarch64_cortex-a53.ipk
+Size: 2790
+SHA256sum: b47ee88b62d92687391a55700ee7c62c8eb1c1a24e5fd8d5554f80e0c630b941
+Description:  Linux ATM tool esi.
+
+Package: atm-ilmid
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+License: GPL-2.0+
+Section: net
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: atm-ilmid_2.5.2-r8_aarch64_cortex-a53.ipk
+Size: 26477
+SHA256sum: 7644716e521842b7a9c12db81d255f49c162109d055e7984f30134cf2ad104c2
+Description:  Linux ATM tool ilmid.
+
+Package: atm-ilmidiag
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+License: GPL-2.0+
+Section: net
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: atm-ilmidiag_2.5.2-r8_aarch64_cortex-a53.ipk
+Size: 3027
+SHA256sum: 4f15754f983c125cd18302c6af58f2c4886b821415e6ebd14d362b235a426dca
+Description:  Linux ATM tool ilmidiag.
+
+Package: atm-lecs
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+License: GPL-2.0+
+Section: net
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: atm-lecs_2.5.2-r8_aarch64_cortex-a53.ipk
+Size: 11780
+SHA256sum: 1720fc55806ceaee9c1849c5ecb6a156b0fb2fc1d28b189ae5f3dd4e5f27fc18
+Description:  Linux ATM tool lecs.
+
+Package: atm-les
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+License: GPL-2.0+
+Section: net
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: atm-les_2.5.2-r8_aarch64_cortex-a53.ipk
+Size: 25105
+SHA256sum: fb119d5bc5d10f83aeeb358c51c820bb5ab4049b311f59b17d1e888299055725
+Description:  Linux ATM tool les.
+
+Package: atm-mpcd
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+License: GPL-2.0+
+Section: net
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: atm-mpcd_2.5.2-r8_aarch64_cortex-a53.ipk
+Size: 15843
+SHA256sum: fe6246aaaeb4aaa240ad052133e69727675b5a9fc617f8a9d9cfddf4104d3a7c
+Description:  Linux ATM tool mpcd.
+
+Package: atm-saaldump
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+License: GPL-2.0+
+Section: net
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_cortex-a53
+Installed-Size: 112640
+Filename: atm-saaldump_2.5.2-r8_aarch64_cortex-a53.ipk
+Size: 27173
+SHA256sum: 49ef89d0feb706ce4b31e4c2153b24f438d27532eda6cd96677b1b75b37e19c8
+Description:  Linux ATM tool saaldump.
+
+Package: atm-sonetdiag
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+License: GPL-2.0+
+Section: net
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: atm-sonetdiag_2.5.2-r8_aarch64_cortex-a53.ipk
+Size: 3143
+SHA256sum: 59c7d090fcefa53896831370997602624a61e66adb6718d7858205558121a3b8
+Description:  Linux ATM tool sonetdiag.
+
+Package: atm-svc_recv
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+License: GPL-2.0+
+Section: net
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: atm-svc_recv_2.5.2-r8_aarch64_cortex-a53.ipk
+Size: 3245
+SHA256sum: 5897bb872283f3751300627feb58353eb980f7463632219e3e5ad809f8e3f8e7
+Description:  Linux ATM tool svc_recv.
+
+Package: atm-svc_send
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+License: GPL-2.0+
+Section: net
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: atm-svc_send_2.5.2-r8_aarch64_cortex-a53.ipk
+Size: 2965
+SHA256sum: 15bc79879cd81326d37c4e0eb219ea95bc3ba784b89610cca95a82045c3a562b
+Description:  Linux ATM tool svc_send.
+
+Package: atm-tools
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+License: GPL-2.0+
+Section: net
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_cortex-a53
+Installed-Size: 143360
+Filename: atm-tools_2.5.2-r8_aarch64_cortex-a53.ipk
+Size: 21283
+SHA256sum: 5014c879d12f1a28128d00d178ca2598ebfcfe7f28c571f52bf8ff9d2664fee3
+Description:  This package contains the Linux ATM tools.
+
+Package: atm-ttcp_atm
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+License: GPL-2.0+
+Section: net
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: atm-ttcp_atm_2.5.2-r8_aarch64_cortex-a53.ipk
+Size: 8611
+SHA256sum: 64fb0b39f75a831581294e5d129e2362244a558d67553a21bded5ae297f7ea07
+Description:  Linux ATM tool ttcp_atm.
+
+Package: atm-zeppelin
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+License: GPL-2.0+
+Section: net
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: atm-zeppelin_2.5.2-r8_aarch64_cortex-a53.ipk
+Size: 22741
+SHA256sum: 34405d05b0118c5bece064602b9fe83a4d2899f8e6eb7a99a26549ec27e206fc
+Description:  Linux ATM tool zeppelin.
+
+Package: base-files
+Version: 1~443ec4032a
+Depends: libc, netifd, jsonfilter, usign, openwrt-keyring, fstools, fwtool, procd, procd-seccomp, busybox
+License: GPL-2.0
+Section: base
+URL: http://openwrt.org/
+Architecture: aarch64_cortex-a53
+Installed-Size: 266240
+Filename: base-files_1~443ec4032a_aarch64_cortex-a53.ipk
+Size: 51097
+SHA256sum: 16bf6ad214c4e466304e718d6a7b961df97f1512aa0451dc997793ff4945c3b9
+Description:  This package contains a base filesystem and system scripts for OpenWrt.
+
+Package: bcm27xx-gpu-fw
+Version: 2025.04.30-r1
+Depends: libc
+Section: boot
+Architecture: aarch64_cortex-a53
+Installed-Size: 10240
+Filename: bcm27xx-gpu-fw_2025.04.30-r1_aarch64_cortex-a53.ipk
+Size: 794
+SHA256sum: 8e6a95689d58d7058ffceb5cb4214a18ee1f26334f42a6591d6348628ade8182
+Description:  GPU and kernel boot firmware for bcm27xx.
+
+Package: bcm27xx-utils
+Version: 2025.03.14-r1
+Depends: libc, libfdt
+Provides: bcm27xx-userland
+License: BSD-3-Clause
+Section: utils
+Architecture: aarch64_cortex-a53
+Installed-Size: 696320
+Filename: bcm27xx-utils_2025.03.14-r1_aarch64_cortex-a53.ipk
+Size: 133408
+SHA256sum: 28b0e505ab5125937b47f346109e3ea3c61408744f8745d97c23dd905e529f02
+Description:  BCM27xx scripts and simple applications.
+ Replaces bcm27xx-userland scripts and applications.
+
+Package: block-mount
+Version: 2024.07.14~408c2cc4-r1
+Depends: libc, ubox, libubox20240329, libuci20250120, libblobmsg-json20240329, libjson-c5
+License: GPL-2.0
+Section: base
+Architecture: aarch64_cortex-a53
+Installed-Size: 153600
+Filename: block-mount_2024.07.14~408c2cc4-r1_aarch64_cortex-a53.ipk
+Size: 26032
+SHA256sum: 9b2dc92d98ebf1c2404b3067da09c8b2dc0bc2c599a7b0c983b87b2cff7d22f9
+Description:  Block device mounting and checking
+
+Package: blockd
+Version: 2024.07.14~408c2cc4-r1
+Depends: libc, block-mount, fstools, libubus20250102, kmod-fs-autofs4, libblobmsg-json20240329, libjson-c5
+License: GPL-2.0
+Section: base
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: blockd_2024.07.14~408c2cc4-r1_aarch64_cortex-a53.ipk
+Size: 7885
+SHA256sum: b6ea362bcd5d607c22e432756c98c8eb2b9f27617b27d678543d716f16ea2734
+Description:  Block device automounting
+
+Package: br2684ctl
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+License: GPL-2.0+
+Section: net
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_cortex-a53
+Installed-Size: 81920
+Filename: br2684ctl_2.5.2-r8_aarch64_cortex-a53.ipk
+Size: 6203
+SHA256sum: 90751b4f030394f40c46c2b070f8ebf44a3aaf8acbec6c14a869cfd87b62c84d
+Description:  Support for AAL5 encapsulation (RFC-1483/RFC-2684) over ATM.
+
+Package: comgt-directip
+Version: 0.32-r36
+Depends: libc, comgt, kmod-usb-serial, kmod-usb-serial-sierrawireless, kmod-usb-net, kmod-usb-net-sierrawireless
+License: GPL-2.0+
+Section: net
+Architecture: aarch64_cortex-a53
+Installed-Size: 10240
+Filename: comgt-directip_0.32-r36_aarch64_cortex-a53.ipk
+Size: 2433
+SHA256sum: d45cef23679ec3c0d860f3e825f04c764713668f7c26706e7d60df7c1a92a5d2
+Description:  Sierra Wireless Direct-IP support
+
+Package: comgt-ncm
+Version: 0.32-r36
+Depends: libc, comgt, wwan, kmod-usb-serial-option, kmod-usb-net-huawei-cdc-ncm
+License: GPL-2.0+
+Section: net
+Architecture: aarch64_cortex-a53
+Installed-Size: 20480
+Filename: comgt-ncm_0.32-r36_aarch64_cortex-a53.ipk
+Size: 3730
+SHA256sum: 275017e6ef88a40a5e02689ed4c25cf6e9384d51fdf960e31c84b77867f3475b
+Description:  NCM 3G/4G Support
+
+Package: comgt
+Version: 0.32-r36
+Depends: libc, chat
+License: GPL-2.0+
+Section: net
+URL: http://manpages.ubuntu.com/manpages/trusty/man1/comgt.1.html
+Architecture: aarch64_cortex-a53
+Installed-Size: 102400
+Filename: comgt_0.32-r36_aarch64_cortex-a53.ipk
+Size: 22228
+SHA256sum: eb6128fe1ab954959dc764fb3f4a0e1e93aa9a1fae6942b5539b2cb9ca20deea
+Description:  comgt is a scripting language interpreter useful for establishing 
+ communications on serial lines and through PCMCIA modems as well as GPRS 
+ and 3G datacards.
+
+Package: dropbear
+Version: 2024.86-r3
+Depends: libc
+Alternatives: 100:/usr/bin/ssh-keygen:/usr/sbin/dropbear, 100:/usr/bin/scp:/usr/sbin/dropbear, 100:/usr/bin/ssh:/usr/sbin/dropbear
+License: MIT
+Section: net
+URL: https://matt.ucc.asn.au/dropbear/
+CPE-ID: cpe:/a:dropbear_ssh_project:dropbear_ssh
+Architecture: aarch64_cortex-a53
+Installed-Size: 296960
+Filename: dropbear_2024.86-r3_aarch64_cortex-a53.ipk
+Size: 113247
+SHA256sum: 22b0f39f1d12408142169227c9319b713606d39d975fa9cd2f998717cffa9ec0
+Description:  A small SSH2 server/client designed for small memory environments.
+
+Package: dropbearconvert
+Version: 2024.86-r3
+Depends: libc
+License: MIT
+Section: utils
+URL: https://matt.ucc.asn.au/dropbear/
+CPE-ID: cpe:/a:dropbear_ssh_project:dropbear_ssh
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: dropbearconvert_2024.86-r3_aarch64_cortex-a53.ipk
+Size: 25139
+SHA256sum: 1793794a82fb95b597de274c60a81c26f3c433fdea8bf5ebe348b97e59132a22
+Description:  Utility for converting SSH keys
+
+Package: ebtables-nft
+Version: 1.8.10-r1
+Depends: libc, kmod-nft-bridge, xtables-nft, kmod-ebtables
+Provides: ebtables
+Alternatives: 300:/usr/sbin/ebtables:/usr/sbin/xtables-nft-multi, 300:/usr/sbin/ebtables-restore:/usr/sbin/xtables-nft-multi, 300:/usr/sbin/ebtables-save:/usr/sbin/xtables-nft-multi
+License: GPL-2.0
+Section: net
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_cortex-a53
+Installed-Size: 1003520
+Filename: ebtables-nft_1.8.10-r1_aarch64_cortex-a53.ipk
+Size: 41281
+SHA256sum: ae0f07f3c377d8918dcb2b1c0e6aefc12a273c6cd73d4600913c3fbaaf5f9270
+Description:  Bridge firewall administration tool nft
+
+Package: fstools
+Version: 2024.07.14~408c2cc4-r1
+Depends: libc, ubox
+License: GPL-2.0
+Section: base
+Architecture: aarch64_cortex-a53
+Installed-Size: 204800
+Filename: fstools_2024.07.14~408c2cc4-r1_aarch64_cortex-a53.ipk
+Size: 21909
+SHA256sum: 5fc3a280f721411a50d92fb8f1d06141d609c72d521495bd83ab2d708b631069
+Description:  OpenWrt filesystem tools
+
+Package: fwtool
+Version: 2019.11.12~8f7fe925-r1
+Depends: libc
+License: GPL-2.0
+Section: utils
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: fwtool_2019.11.12~8f7fe925-r1_aarch64_cortex-a53.ipk
+Size: 5047
+SHA256sum: 90768884ffb5f82a1b2249837f85518de726ffbdd8b63729efd8a48506d4a290
+Description:  Utility for appending and extracting firmware metadata and signatures
+
+Package: ip6tables-extra
+Version: 1.8.10-r1
+Depends: libc, libxtables12, kmod-ip6tables-extra
+License: GPL-2.0
+Section: net
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_cortex-a53
+Installed-Size: 471040
+Filename: ip6tables-extra_1.8.10-r1_aarch64_cortex-a53.ipk
+Size: 17109
+SHA256sum: cf969e307c5149b0464b2182db85c1030b31538fee73e62623266af4070b6332
+Description:  iptables header matching modules for IPv6
+
+Package: ip6tables-mod-nat
+Version: 1.8.10-r1
+Depends: libc, libxtables12, kmod-ipt-nat6
+License: GPL-2.0
+Section: net
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_cortex-a53
+Installed-Size: 143360
+Filename: ip6tables-mod-nat_1.8.10-r1_aarch64_cortex-a53.ipk
+Size: 3783
+SHA256sum: 32bba94a253ad784904449f51f60eafd966c8f383aa3382c91b5c73ff52fded9
+Description:  iptables extensions for IPv6-NAT targets.
+
+Package: ip6tables-nft
+Version: 1.8.10-r1
+Depends: libc, kmod-ip6tables, xtables-nft
+Provides: ip6tables
+Alternatives: 300:/usr/sbin/ip6tables:/usr/sbin/xtables-nft-multi, 300:/usr/sbin/ip6tables-restore:/usr/sbin/xtables-nft-multi, 300:/usr/sbin/ip6tables-save:/usr/sbin/xtables-nft-multi
+License: GPL-2.0
+Section: net
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_cortex-a53
+Installed-Size: 10240
+Filename: ip6tables-nft_1.8.10-r1_aarch64_cortex-a53.ipk
+Size: 1097
+SHA256sum: bf2eacd2afdb2142219ca47eeffe831b35a0fc8a5aa654dbd264c5c057379499
+Description:  Extra ip6tables nftables nft binaries.
+ ip6tables-nft
+ ip6tables-nft-restore
+ ip6tables-nft-save
+ ip6tables-translate
+ ip6tables-restore-translate
+
+Package: ip6tables-zz-legacy
+Version: 1.8.10-r1
+Depends: libc, kmod-ip6tables, xtables-legacy
+Provides: ip6tables, ip6tables-legacy
+Alternatives: 200:/usr/sbin/ip6tables:/usr/sbin/xtables-legacy-multi, 200:/usr/sbin/ip6tables-restore:/usr/sbin/xtables-legacy-multi, 200:/usr/sbin/ip6tables-save:/usr/sbin/xtables-legacy-multi
+License: GPL-2.0
+Section: net
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_cortex-a53
+Installed-Size: 10240
+Filename: ip6tables-zz-legacy_1.8.10-r1_aarch64_cortex-a53.ipk
+Size: 1053
+SHA256sum: df65bae969205b588fa297c727b555a5d469f68fbde488712b430143fe43c0d2
+Description:  IPv6 firewall administration tool
+
+Package: iptables-mod-checksum
+Version: 1.8.10-r1
+Depends: libc, libxtables12, kmod-ipt-checksum
+License: GPL-2.0
+Section: net
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: iptables-mod-checksum_1.8.10-r1_aarch64_cortex-a53.ipk
+Size: 2190
+SHA256sum: 0161c79534be97360d4ceab179a61400c18e9f0e5363c1e361486fa97201c44f
+Description:  iptables extension for the CHECKSUM calculation target
+
+Package: iptables-mod-cluster
+Version: 1.8.10-r1
+Depends: libc, libxtables12, kmod-ipt-cluster
+License: GPL-2.0
+Section: net
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: iptables-mod-cluster_1.8.10-r1_aarch64_cortex-a53.ipk
+Size: 3373
+SHA256sum: 23c855e090ac24f385cd46738158a41b0213ad5e685072a841d58ff98e14cbb7
+Description:  iptables extensions for matching cluster.
+ 
+ Netfilter (IPv4/IPv6) module for matching cluster
+ This option allows you to build work-load-sharing clusters of
+ network servers/stateful firewalls without having a dedicated
+ load-balancing router/server/switch. Basically, this match returns
+ true when the packet must be handled by this cluster node. Thus,
+ all nodes see all packets and this match decides which node handles
+ what packets. The work-load sharing algorithm is based on source
+ address hashing.
+ 
+ This module is usable for ipv4 and ipv6.
+ 
+ If you select it, it enables kmod-ipt-cluster.
+ 
+ see `iptables -m cluster --help` for more information.
+
+Package: iptables-mod-conntrack-extra
+Version: 1.8.10-r1
+Depends: libc, libxtables12, kmod-ipt-conntrack-extra
+License: GPL-2.0
+Section: net
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_cortex-a53
+Installed-Size: 409600
+Filename: iptables-mod-conntrack-extra_1.8.10-r1_aarch64_cortex-a53.ipk
+Size: 17117
+SHA256sum: fd7aaa5f206c413b07b08fcdf43118941122e2797e7e38b5f0a19c56e4f4c1fa
+Description:  Extra iptables extensions for connection tracking.
+ 
+ Matches:
+ - connbytes
+ - connlimit
+ - connmark
+ - recent
+ - helper
+ 
+ Targets:
+ - CONNMARK
+ 
+
+Package: iptables-mod-extra
+Version: 1.8.10-r1
+Depends: libc, libxtables12, kmod-ipt-extra
+License: GPL-2.0
+Section: net
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_cortex-a53
+Installed-Size: 337920
+Filename: iptables-mod-extra_1.8.10-r1_aarch64_cortex-a53.ipk
+Size: 13498
+SHA256sum: 36509607663966f7139c2613655bee5d176a7e320dea655207ea560f0a19bfa3
+Description:  Other extra iptables extensions.
+ 
+ Matches:
+ - addrtype
+ - condition
+ - owner
+ - pkttype
+ - quota
+ 
+
+Package: iptables-mod-filter
+Version: 1.8.10-r1
+Depends: libc, libxtables12, kmod-ipt-filter
+License: GPL-2.0
+Section: net
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_cortex-a53
+Installed-Size: 143360
+Filename: iptables-mod-filter_1.8.10-r1_aarch64_cortex-a53.ipk
+Size: 6930
+SHA256sum: a239571d3a8f6c13a94f50a5fd90113a1fbbf4c08cf28f664fc692750bf377d7
+Description:  iptables extensions for packet content inspection.
+ Includes support for:
+ 
+ Matches:
+ - string
+ - bpf
+ 
+
+Package: iptables-mod-hashlimit
+Version: 1.8.10-r1
+Depends: libc, libxtables12, kmod-ipt-hashlimit
+License: GPL-2.0
+Section: net
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: iptables-mod-hashlimit_1.8.10-r1_aarch64_cortex-a53.ipk
+Size: 9509
+SHA256sum: c3efe474071a3031f6f8237cd4bf35d79b6d0091ca3a1cd27f386af685ce56d4
+Description:  iptables extensions for hashlimit matching
+ 
+ Matches:
+ - hashlimit
+ 
+
+Package: iptables-mod-ipopt
+Version: 1.8.10-r1
+Depends: libc, libxtables12, kmod-ipt-ipopt
+License: GPL-2.0
+Section: net
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_cortex-a53
+Installed-Size: 942080
+Filename: iptables-mod-ipopt_1.8.10-r1_aarch64_cortex-a53.ipk
+Size: 26868
+SHA256sum: ea7d7f6a8547a8cd5fb9568a20ab8a0f7c030327c1d7987e8019a84619acfcd2
+Description:  iptables extensions for matching/changing IP packet options.
+ 
+ Matches:
+ - dscp
+ - ecn
+ - length
+ - statistic
+ - tcpmss
+ - unclean
+ - hl
+ 
+ Targets:
+ - DSCP
+ - CLASSIFY
+ - ECN
+ - HL
+ 
+
+Package: iptables-mod-iprange
+Version: 1.8.10-r1
+Depends: libc, libxtables12, kmod-ipt-iprange
+License: GPL-2.0
+Section: net
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: iptables-mod-iprange_1.8.10-r1_aarch64_cortex-a53.ipk
+Size: 4320
+SHA256sum: 8356ca198690a1b0400e5ed4736c8b676c221bb967345fcc7d87aa490554a7e2
+Description:  iptables extensions for matching ip ranges.
+ 
+ Matches:
+ - iprange
+ 
+
+Package: iptables-mod-ipsec
+Version: 1.8.10-r1
+Depends: libc, libxtables12, kmod-ipt-ipsec
+License: GPL-2.0
+Section: net
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_cortex-a53
+Installed-Size: 204800
+Filename: iptables-mod-ipsec_1.8.10-r1_aarch64_cortex-a53.ipk
+Size: 8154
+SHA256sum: 74654e4bca6ac3ec981633d951765ff10d89a16a99b986595fa92b376c81ed5c
+Description:  iptables extensions for matching ipsec traffic.
+ 
+ Matches:
+ - ah
+ - esp
+ - policy
+ 
+
+Package: iptables-mod-led
+Version: 1.8.10-r1
+Depends: libc, libxtables12, kmod-ipt-led
+License: GPL-2.0
+Section: net
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: iptables-mod-led_1.8.10-r1_aarch64_cortex-a53.ipk
+Size: 2826
+SHA256sum: 1d2c6311feb5db5be309247385c18c64dd28ed827cb97885b57486b29d20b78f
+Description:  iptables extension for triggering a LED.
+ 
+ Targets:
+ - LED
+ 
+
+Package: iptables-mod-nat-extra
+Version: 1.8.10-r1
+Depends: libc, libxtables12, kmod-ipt-nat-extra
+License: GPL-2.0
+Section: net
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_cortex-a53
+Installed-Size: 143360
+Filename: iptables-mod-nat-extra_1.8.10-r1_aarch64_cortex-a53.ipk
+Size: 3998
+SHA256sum: f17aadeef2a7a62354322cfb8ede57ba117372401c12cf30e4570e26b122b998
+Description:  iptables extensions for extra NAT targets.
+ 
+ Targets:
+ - MIRROR
+ - NETMAP
+
+Package: iptables-mod-nflog
+Version: 1.8.10-r1
+Depends: libc, libxtables12, kmod-nfnetlink-log, kmod-ipt-nflog
+License: GPL-2.0
+Section: net
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: iptables-mod-nflog_1.8.10-r1_aarch64_cortex-a53.ipk
+Size: 3089
+SHA256sum: 25632a6d906d46020a2d6d4dbf942d9659751442afa88b93f24b5bb641ade9be
+Description:  iptables extension for user-space logging via NFNETLINK.
+ 
+ Includes:
+ - libxt_NFLOG
+ 
+
+Package: iptables-mod-nfqueue
+Version: 1.8.10-r1
+Depends: libc, libxtables12, kmod-nfnetlink-queue, kmod-ipt-nfqueue
+License: GPL-2.0
+Section: net
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: iptables-mod-nfqueue_1.8.10-r1_aarch64_cortex-a53.ipk
+Size: 3635
+SHA256sum: 6cffb5eb3dc199e49a52a1d904678fefd212a0b712ddb0f487043cf388c0a729
+Description:  iptables extension for user-space queuing via NFNETLINK.
+ 
+ Includes:
+ - libxt_NFQUEUE
+ 
+
+Package: iptables-mod-physdev
+Version: 1.8.10-r1
+Depends: libc, libxtables12, kmod-ipt-physdev
+License: GPL-2.0
+Section: net
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: iptables-mod-physdev_1.8.10-r1_aarch64_cortex-a53.ipk
+Size: 2808
+SHA256sum: ac91b8ae57dbe53a0f92ce0e5af5a6e8b6b7272c74a619af37034269197edfef
+Description:  The iptables physdev match.
+
+Package: iptables-mod-rpfilter
+Version: 1.8.10-r1
+Depends: libc, libxtables12, kmod-ipt-rpfilter
+License: GPL-2.0
+Section: net
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: iptables-mod-rpfilter_1.8.10-r1_aarch64_cortex-a53.ipk
+Size: 2789
+SHA256sum: 40a4bf9df6d89c5ca285af300c9bc7423868502c6ab8761648d784ca73b9d4f6
+Description:  iptables extensions for reverse path filter test on a packet
+ 
+ Matches:
+ - rpfilter
+ 
+
+Package: iptables-mod-socket
+Version: 1.8.10-r1
+Depends: libc, libxtables12, kmod-ipt-socket
+License: GPL-2.0
+Section: net
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: iptables-mod-socket_1.8.10-r1_aarch64_cortex-a53.ipk
+Size: 2736
+SHA256sum: 75b9bd2e2e3ca7e4fb4a909f34950eadf55d9a55982db8607365c78077bf28a4
+Description:  Socket match iptables extensions.
+ 
+ Matches:
+ - socket
+ 
+
+Package: iptables-mod-tee
+Version: 1.8.10-r1
+Depends: libc, libxtables12, kmod-ipt-tee
+License: GPL-2.0
+Section: net
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: iptables-mod-tee_1.8.10-r1_aarch64_cortex-a53.ipk
+Size: 2767
+SHA256sum: 37f1ba6945846a2b12527e18826ce7f8f27f74a8825e1e605d234a808618bfc0
+Description:  TEE iptables extensions.
+ 
+ Targets:
+ - TEE
+ 
+
+Package: iptables-mod-tproxy
+Version: 1.8.10-r1
+Depends: libc, libxtables12, kmod-ipt-tproxy
+License: GPL-2.0
+Section: net
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: iptables-mod-tproxy_1.8.10-r1_aarch64_cortex-a53.ipk
+Size: 2809
+SHA256sum: 89e03b726210e844194bdc1d8488668a0f83fc8f8602a79fae7a57b8fd1b7bcc
+Description:  Transparent proxy iptables extensions.
+ 
+ Targets:
+ - TPROXY
+ 
+
+Package: iptables-mod-trace
+Version: 1.8.10-r1
+Depends: libc, libxtables12, kmod-ipt-debug
+License: GPL-2.0
+Section: net
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: iptables-mod-trace_1.8.10-r1_aarch64_cortex-a53.ipk
+Size: 1920
+SHA256sum: 7691919c743f66cbcb8356c8931e56cb264145297882ab5ff4d9eb220e13c243
+Description:  iptables extension for TRACE target
+ 
+ Includes:
+ - libxt_TRACE
+ 
+
+Package: iptables-mod-u32
+Version: 1.8.10-r1
+Depends: libc, libxtables12, kmod-ipt-u32
+License: GPL-2.0
+Section: net
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: iptables-mod-u32_1.8.10-r1_aarch64_cortex-a53.ipk
+Size: 3528
+SHA256sum: af861e4d41c50b227f072d0243f88910510f39e9c5d5f8347e2b216c64984ee2
+Description:  U32 iptables extensions.
+ 
+ Matches:
+ - u32
+ 
+
+Package: iptables-nft
+Version: 1.8.10-r1
+Depends: libc, kmod-ipt-core, xtables-nft
+Provides: iptables
+Alternatives: 300:/usr/sbin/iptables:/usr/sbin/xtables-nft-multi, 300:/usr/sbin/iptables-restore:/usr/sbin/xtables-nft-multi, 300:/usr/sbin/iptables-save:/usr/sbin/xtables-nft-multi
+License: GPL-2.0
+Section: net
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_cortex-a53
+Installed-Size: 10240
+Filename: iptables-nft_1.8.10-r1_aarch64_cortex-a53.ipk
+Size: 1088
+SHA256sum: 2ea22a8a57447bcc308d2e6adf130c42e77a80f1d1baa672f1b608c569d35eb3
+Description:  Extra iptables nftables nft binaries.
+ iptables-nft
+ iptables-nft-restore
+ iptables-nft-save
+ iptables-translate
+ iptables-restore-translate
+
+Package: iptables-zz-legacy
+Version: 1.8.10-r1
+Depends: libc, xtables-legacy
+Provides: iptables, iptables-legacy
+Alternatives: 200:/usr/sbin/iptables:/usr/sbin/xtables-legacy-multi, 200:/usr/sbin/iptables-restore:/usr/sbin/xtables-legacy-multi, 200:/usr/sbin/iptables-save:/usr/sbin/xtables-legacy-multi
+License: GPL-2.0
+Section: net
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_cortex-a53
+Installed-Size: 10240
+Filename: iptables-zz-legacy_1.8.10-r1_aarch64_cortex-a53.ipk
+Size: 1237
+SHA256sum: bb87dd40aecd1642f904259f249967d0d2013209fd052b8f5d35aedcfe5b1bbf
+Description:  IP firewall administration tool.
+ 
+ Matches:
+ - icmp
+ - tcp
+ - udp
+ - comment
+ - conntrack
+ - limit
+ - mac
+ - mark
+ - multiport
+ - set
+ - state
+ - time
+ 
+ Targets:
+ - ACCEPT
+ - CT
+ - DNAT
+ - DROP
+ - REJECT
+ - FLOWOFFLOAD
+ - LOG
+ - MARK
+ - MASQUERADE
+ - REDIRECT
+ - SET
+ - SNAT
+ - TCPMSS
+ 
+ Tables:
+ - filter
+ - mangle
+ - nat
+ - raw
+ 
+
+Package: kselftests-bpf
+Version: 6.6.144-r1
+Depends: libc, libelf1, zlib, libpthread, librt
+Section: devel
+URL: http://www.kernel.org
+Architecture: aarch64_cortex-a53
+Installed-Size: 19578880
+Filename: kselftests-bpf_6.6.144-r1_aarch64_cortex-a53.ipk
+Size: 213463
+SHA256sum: ae4d959bdc21c124bc80dfe3cbf7683eb854e6a803755c72aa27b48603c10236
+Description:  kselftests-bpf is the Linux kernel BPF test suite
+
+Package: libatomic1
+Version: 13.3.0-r4
+Depends: libgcc1
+Provides: libatomic
+License: GPL-3.0-with-GCC-exception
+Section: libs
+URL: http://gcc.gnu.org/
+ABIVersion: 1
+Status: unknown hold not-installed
+Essential: yes
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: libatomic1_13.3.0-r4_aarch64_cortex-a53.ipk
+Size: 8126
+SHA256sum: 4c6548565e92cd1fd2ecf6737e76affd1972e37f6aa427fdb5b272cd493454c9
+Description:  Atomic support library
+
+Package: libgcc1
+Version: 13.3.0-r4
+Provides: libgcc
+License: GPL-3.0-with-GCC-exception
+Section: libs
+URL: http://gcc.gnu.org/
+ABIVersion: 1
+Status: unknown hold not-installed
+Essential: yes
+Architecture: aarch64_cortex-a53
+Installed-Size: 143360
+Filename: libgcc1_13.3.0-r4_aarch64_cortex-a53.ipk
+Size: 41396
+SHA256sum: 9edef9c97e699315f4225d092adcef5a6ec9b8a94dcefa941c7130d2de4e26a9
+Description:  GCC support library
+
+Package: libip4tc2
+Version: 1.8.10-r1
+Depends: libc
+Provides: libip4tc
+License: GPL-2.0
+Section: libs
+URL: https://netfilter.org/
+ABIVersion: 2
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: libip4tc2_1.8.10-r1_aarch64_cortex-a53.ipk
+Size: 12083
+SHA256sum: 632eef2180c70741e105fc326711d503e00b19f848c9f1e2e5935f5f5b2c6a57
+Description:  IPv4 firewall - shared libiptc library
+
+Package: libip6tc2
+Version: 1.8.10-r1
+Depends: libc
+Provides: libip6tc
+License: GPL-2.0
+Section: libs
+URL: https://netfilter.org/
+ABIVersion: 2
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: libip6tc2_1.8.10-r1_aarch64_cortex-a53.ipk
+Size: 12229
+SHA256sum: f5fc6419ec427a1f91ca30539a98be49f44cad4366f8d40a7b6e899b1379445f
+Description:  IPv6 firewall - shared libiptc library
+
+Package: libiptext-nft0
+Version: 1.8.10-r1
+Depends: libc, libxtables12
+Provides: libiptext-nft
+License: GPL-2.0
+Section: libs
+URL: https://netfilter.org/
+ABIVersion: 0
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_cortex-a53
+Installed-Size: 143360
+Filename: libiptext-nft0_1.8.10-r1_aarch64_cortex-a53.ipk
+Size: 4170
+SHA256sum: 3212f4e6b3aace5ee22848cf6ea73f2e2de7dab2e4b0f578cf50a04c9c7d62aa
+Description:  IPv4/IPv6 firewall - shared libiptext nft library
+
+Package: libiptext0
+Version: 1.8.10-r1
+Depends: libc, libxtables12
+Provides: libiptext
+License: GPL-2.0
+Section: libs
+URL: https://netfilter.org/
+ABIVersion: 0
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_cortex-a53
+Installed-Size: 215040
+Filename: libiptext0_1.8.10-r1_aarch64_cortex-a53.ipk
+Size: 39782
+SHA256sum: e1e759aa2fe0ea5d3f171100b3a2f1a35b1a132ca8b79b62c19b538cccd06f7a
+Description:  IPv4 firewall - shared libiptext library
+
+Package: libiptext6-0
+Version: 1.8.10-r1
+Depends: libc, libxtables12
+Provides: libiptext6
+License: GPL-2.0
+Section: libs
+URL: https://netfilter.org/
+ABIVersion: -0
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: libiptext6-0_1.8.10-r1_aarch64_cortex-a53.ipk
+Size: 5370
+SHA256sum: b23539d5b29ec942e08c39e505dd44994f6168fc1b2fc658b63462cf2f61fc95
+Description:  IPv6 firewall - shared libiptext library
+
+Package: libpthread
+Version: 1.2.5-r4
+Depends: libgcc1
+License: GPL-3.0-with-GCC-exception
+Section: libs
+URL: http://www.musl-libc.org/
+Status: unknown hold not-installed
+Essential: yes
+Architecture: aarch64_cortex-a53
+Installed-Size: 10240
+Filename: libpthread_1.2.5-r4_aarch64_cortex-a53.ipk
+Size: 916
+SHA256sum: 5fc6378d1c4a3a5ec528173a40d02dcdb5bda1cb93b889fe9da3a03126173d49
+Description:  POSIX thread library
+
+Package: librt
+Version: 1.2.5-r4
+Depends: libpthread
+License: GPL-3.0-with-GCC-exception
+Section: libs
+URL: http://www.musl-libc.org/
+Status: unknown hold not-installed
+Essential: yes
+Architecture: aarch64_cortex-a53
+Installed-Size: 10240
+Filename: librt_1.2.5-r4_aarch64_cortex-a53.ipk
+Size: 925
+SHA256sum: 26857fb9e21ab70b1bb1e14eb78ff70ae4f69e933a85cf579ac34d88d3479d3f
+Description:  POSIX.1b RealTime extension library
+
+Package: libstdcpp6
+Version: 13.3.0-r4
+Provides: libstdcpp
+License: GPL-3.0-with-GCC-exception
+Section: libs
+URL: http://gcc.gnu.org/
+ABIVersion: 6
+Status: unknown hold not-installed
+Essential: yes
+Architecture: aarch64_cortex-a53
+Installed-Size: 2109440
+Filename: libstdcpp6_13.3.0-r4_aarch64_cortex-a53.ipk
+Size: 653855
+SHA256sum: ab6ce8c0ba8731a83c3eb4eaaaa0082024d7a5a876fa944ad1a7f6a517f9eec6
+Description:  GNU Standard C++ Library v3
+
+Package: libxdp143
+Version: 1.4.3-r1
+Depends: libc, libbpf1
+Provides: libxdp
+License: LGPL-2.1 OR BSD-2-Clause
+Section: libs
+URL: https://github.com/xdp-project/xdp-tools/
+ABIVersion: 143
+Architecture: aarch64_cortex-a53
+Installed-Size: 440320
+Filename: libxdp143_1.4.3-r1_aarch64_cortex-a53.ipk
+Size: 103479
+SHA256sum: 1bbb3cc42bf211a9f8ece61ecb011e6609564c3b692ab52f279e06b3e9ac1022
+Description:  libxdp - library for attaching XDP programs and using AF_XDP sockets
+
+Package: libxtables12
+Version: 1.8.10-r1
+Depends: libc
+Provides: libxtables
+License: GPL-2.0
+Section: libs
+URL: https://netfilter.org/
+ABIVersion: 12
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: libxtables12_1.8.10-r1_aarch64_cortex-a53.ipk
+Size: 24218
+SHA256sum: 5678b665ddbf212e3435a5235342c2be68a96274e17e5df84d4b9c2f76849c5f
+Description:  IPv4/IPv6 firewall - shared xtables library
+
+Package: linux-atm
+Version: 2.5.2-r8
+Depends: libc
+License: GPL-2.0+
+Section: libs
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: linux-atm_2.5.2-r8_aarch64_cortex-a53.ipk
+Size: 17984
+SHA256sum: e6688544d037a32313977d0456584152b1fdc4d9f0f3b3b719bc274e8edb9d13
+Description:  This package contains a library for accessing the Linux ATM subsystem.
+
+Package: mtd
+Version: 26
+Depends: libc, libubox20240329
+License: GPL-2.0+
+Section: utils
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: mtd_26_aarch64_cortex-a53.ipk
+Size: 11209
+SHA256sum: 63f3519d9c70a3c89117c274983de23065f5dfd6859f8b5afdfe642559535fa3
+Description:  This package contains an utility useful to upgrade from other firmware or 
+ older OpenWrt releases.
+
+Package: perf
+Version: 6.6.144-6
+Depends: libc, libelf1, libdw1, libpthread, librt, objdump, libbfd, libopcodes, libtraceevent0
+Section: devel
+URL: http://www.kernel.org
+Architecture: aarch64_cortex-a53
+Installed-Size: 4741120
+Filename: perf_6.6.144-6_aarch64_cortex-a53.ipk
+Size: 1839347
+SHA256sum: c4418ca176a7eacfd5d30fca141aa1d848601df89b97ff8c98d4c50fa4d19ab6
+Description:  perf is the Linux performance monitoring tool
+
+Package: qosify
+Version: 2024.09.20~1501e093-r1
+Depends: libc, libbpf1, libubox20240329, libubus20250102, libnl-tiny1, kmod-sched-cake, kmod-sched-bpf, kmod-ifb, tc
+License: GPL-2.0
+Section: utils
+Architecture: aarch64_cortex-a53
+Installed-Size: 112640
+Filename: qosify_2024.09.20~1501e093-r1_aarch64_cortex-a53.ipk
+Size: 28009
+SHA256sum: 40a221689941026bf57fa2e57df9d9cd01956cff105b79767a5aaf2a5d1d6508
+Description:  A simple QoS solution based eBPF + CAKE
+
+Package: snapshot-tool
+Version: 2024.07.14~408c2cc4-r1
+Depends: libc, libubox20240329, fstools
+License: GPL-2.0
+Section: base
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: snapshot-tool_2024.07.14~408c2cc4-r1_aarch64_cortex-a53.ipk
+Size: 4459
+SHA256sum: 21a3063fa2eeedd21b1f5ff6052ab89592fb47bf4ee8fade8a5e6edd952c4a00
+Description:  rootfs snapshoting tool
+
+Package: uboot-envtools
+Version: 2024.07-r1
+Depends: libc
+License: GPL-2.0 GPL-2.0+
+Section: utils
+URL: http://www.denx.de/wiki/U-Boot
+Architecture: aarch64_cortex-a53
+Installed-Size: 81920
+Filename: uboot-envtools_2024.07-r1_aarch64_cortex-a53.ipk
+Size: 15921
+SHA256sum: 9610dc087fc2c7a51bec241a74841d3eaa0742886dde9043a91bfc06781e6a22
+Description:  This package includes tools to read and modify U-Boot bootloader environment.
+
+Package: umbim
+Version: 2022.08.13~146bc77c-r25
+Depends: libc, libubox20240329, kmod-usb-net, kmod-usb-net-cdc-mbim, wwan
+License: GPL-2.0
+Section: net
+Architecture: aarch64_cortex-a53
+Installed-Size: 92160
+Filename: umbim_2022.08.13~146bc77c-r25_aarch64_cortex-a53.ipk
+Size: 15129
+SHA256sum: bb14dbc1e03e968bb1c09e14974dbc4c6204903b9ea270bca9166cda8b32047e
+Description:  umbim is a command line tool for controlling mobile broadband modems using
+ the MBIM-protocol.
+
+Package: uqmi
+Version: 2025.07.30~7914da43-r2
+Depends: libc, libubox20240329, libblobmsg-json20240329, kmod-usb-net, kmod-usb-net-qmi-wwan, wwan
+License: GPL-2.0
+Section: net
+Architecture: aarch64_cortex-a53
+Installed-Size: 153600
+Filename: uqmi_2025.07.30~7914da43-r2_aarch64_cortex-a53.ipk
+Size: 54073
+SHA256sum: c6ecc5752b1c9ac8b2d9cef585d05765778d6bc4b6ba436a8c8a84f91decc39c
+Description:  uqmi is a command line tool for controlling mobile broadband modems using
+ the QMI-protocol.
+
+Package: xdp-filter
+Version: 1.4.3-r1
+Depends: libc, libxdp143
+License: GPL-2.0-only
+Section: net
+URL: https://github.com/xdp-project/xdp-tools/
+Architecture: aarch64_cortex-a53
+Installed-Size: 143360
+Filename: xdp-filter_1.4.3-r1_aarch64_cortex-a53.ipk
+Size: 46610
+SHA256sum: 2ca28eddd5a9ae3711faaf8ef1ad27d5d55f293a2d9847ce06b278cf46dc35cd
+Description:  xdp-filter is a packet filtering utility powered by XDP. It is deliberately
+ simple and so does not have the same matching capabilities as, e.g.,
+ netfilter. Instead, thanks to XDP, it can achieve very high drop rates:
+ tens of millions of packets per second on a single CPU core.
+
+Package: xdp-loader
+Version: 1.4.3-r1
+Depends: libc, libxdp143
+License: GPL-2.0-only
+Section: net
+URL: https://github.com/xdp-project/xdp-tools/
+Architecture: aarch64_cortex-a53
+Installed-Size: 143360
+Filename: xdp-loader_1.4.3-r1_aarch64_cortex-a53.ipk
+Size: 43192
+SHA256sum: 7b172389c0e3d44c686f0349bcaccc12dba0e72faa74aaf35b02ff40aa020844
+Description:  xdp-loader is a simple loader for XDP programs with support for attaching
+ multiple programs to the same interface. To achieve this it exposes the same
+ load and unload semantics exposed by the libxdp library.
+
+Package: xdpdump
+Version: 1.4.3-r1
+Depends: libc, libxdp143, libpcap1
+License: GPL-2.0-only
+Section: net
+URL: https://github.com/xdp-project/xdp-tools/
+Architecture: aarch64_cortex-a53
+Installed-Size: 143360
+Filename: xdpdump_1.4.3-r1_aarch64_cortex-a53.ipk
+Size: 49191
+SHA256sum: e3ac8e2075c514c2a640de398dc919dea3141c20c09f129c1994c241552fff09
+Description:  xdpdump - a simple tcpdump like tool for capturing packets at the XDP layer
+
+Package: xtables-legacy
+Version: 1.8.10-r1
+Depends: libc, kmod-ipt-core, libip4tc2, libip6tc2, libiptext0, libiptext6-0, libxtables12
+License: GPL-2.0
+Section: net
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_cortex-a53
+Installed-Size: 71680
+Filename: xtables-legacy_1.8.10-r1_aarch64_cortex-a53.ipk
+Size: 26052
+SHA256sum: 60276ecb22b0a3d1c593463f8d297968fe2f3b6b517d3cb77702f6f7819fa3f1
+Description:  IP firewall administration tool
+
+Package: xtables-nft
+Version: 1.8.10-r1
+Depends: libc, libnftnl11, libiptext0, libiptext6-0, libiptext-nft0, kmod-nft-compat
+License: GPL-2.0
+Section: net
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_cortex-a53
+Installed-Size: 204800
+Filename: xtables-nft_1.8.10-r1_aarch64_cortex-a53.ipk
+Size: 79180
+SHA256sum: af077b7cee7e542a1b95c0d3716f9ffa522b1e5a4e5566da357a7ec62a10ff5a
+Description:  IP firewall administration tool nft
+
