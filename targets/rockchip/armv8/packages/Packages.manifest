@@ -1,0 +1,1724 @@
+Package: arptables-nft
+Version: 1.8.10-r1
+Depends: libc, kmod-nft-arp, xtables-nft, kmod-arptables
+Provides: arptables
+Alternatives: 300:/usr/sbin/arptables:/usr/sbin/xtables-nft-multi, 300:/usr/sbin/arptables-restore:/usr/sbin/xtables-nft-multi, 300:/usr/sbin/arptables-save:/usr/sbin/xtables-nft-multi
+Source: feeds/base/network/utils/iptables
+SourceName: iptables
+License: GPL-2.0
+Section: net
+SourceDateEpoch: 1784937259
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: arptables-nft_1.8.10-r1_aarch64_generic.ipk
+Size: 3370
+SHA256sum: a99d5d5684d769a7475fca2b64c32002c2f2a86f703961ad5b34e35f2069145d
+Description:  ARP firewall administration tool nft
+
+Package: atm-aread
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Source: feeds/base/network/utils/linux-atm
+SourceName: linux-atm
+License: GPL-2.0+
+Section: net
+SourceDateEpoch: 1784937259
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: atm-aread_2.5.2-r8_aarch64_generic.ipk
+Size: 2863
+SHA256sum: e1fceaa6d1b9bd617d3393efe60d477f3ef1cc5a8a24bd8a6578d72f331af0e8
+Description:  Linux ATM tool aread.
+
+Package: atm-atmaddr
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Source: feeds/base/network/utils/linux-atm
+SourceName: linux-atm
+License: GPL-2.0+
+Section: net
+SourceDateEpoch: 1784937259
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: atm-atmaddr_2.5.2-r8_aarch64_generic.ipk
+Size: 3068
+SHA256sum: ae701b37fc42ff7a57c7a8398211d299fd8d91afa42ad59844b7862a61656f54
+Description:  Linux ATM tool atmaddr.
+
+Package: atm-atmdiag
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Source: feeds/base/network/utils/linux-atm
+SourceName: linux-atm
+License: GPL-2.0+
+Section: net
+SourceDateEpoch: 1784937259
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: atm-atmdiag_2.5.2-r8_aarch64_generic.ipk
+Size: 2723
+SHA256sum: 515b7862e560b48e699c037c2f1b54cab6bd8a20a103033e7af0a4c72ab90821
+Description:  Linux ATM tool atmdiag.
+
+Package: atm-atmdump
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Source: feeds/base/network/utils/linux-atm
+SourceName: linux-atm
+License: GPL-2.0+
+Section: net
+SourceDateEpoch: 1784937259
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: atm-atmdump_2.5.2-r8_aarch64_generic.ipk
+Size: 3673
+SHA256sum: ca4cecad778a29e65187dd33b8e01d2cce04a2158a83988732224317788778e2
+Description:  Linux ATM tool atmdump.
+
+Package: atm-atmloop
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Source: feeds/base/network/utils/linux-atm
+SourceName: linux-atm
+License: GPL-2.0+
+Section: net
+SourceDateEpoch: 1784937259
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: atm-atmloop_2.5.2-r8_aarch64_generic.ipk
+Size: 3251
+SHA256sum: 24baf70a37275965f8f511d46160f9d3f98e823e4e09af161a908d270d63743e
+Description:  Linux ATM tool atmloop.
+
+Package: atm-atmsigd
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Source: feeds/base/network/utils/linux-atm
+SourceName: linux-atm
+License: GPL-2.0+
+Section: net
+SourceDateEpoch: 1784937259
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_generic
+Installed-Size: 266240
+Filename: atm-atmsigd_2.5.2-r8_aarch64_generic.ipk
+Size: 78177
+SHA256sum: b7321e2be891646528f6f5ef2820cd5b40650127d2911f89b16df79681a088a6
+Description:  Linux ATM tool atmsigd.
+
+Package: atm-atmswitch
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Source: feeds/base/network/utils/linux-atm
+SourceName: linux-atm
+License: GPL-2.0+
+Section: net
+SourceDateEpoch: 1784937259
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: atm-atmswitch_2.5.2-r8_aarch64_generic.ipk
+Size: 3380
+SHA256sum: b798c4008cbec838ba9f6b164c39fbcbcfa918b7e1aaf62b43047a2cd29b13d7
+Description:  Linux ATM tool atmswitch.
+
+Package: atm-atmtcp
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Source: feeds/base/network/utils/linux-atm
+SourceName: linux-atm
+License: GPL-2.0+
+Section: net
+SourceDateEpoch: 1784937259
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: atm-atmtcp_2.5.2-r8_aarch64_generic.ipk
+Size: 9338
+SHA256sum: fbdbd35b1998eebb7d2b5d7f374d9122813058568aeba5e9148332d04cdd9f03
+Description:  Linux ATM tool atmtcp.
+
+Package: atm-awrite
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Source: feeds/base/network/utils/linux-atm
+SourceName: linux-atm
+License: GPL-2.0+
+Section: net
+SourceDateEpoch: 1784937259
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: atm-awrite_2.5.2-r8_aarch64_generic.ipk
+Size: 2619
+SHA256sum: fc1036f93ca1eecc4c56bbac9c549196ac875fef3dcc2514139ac063cac7b842
+Description:  Linux ATM tool awrite.
+
+Package: atm-bus
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Source: feeds/base/network/utils/linux-atm
+SourceName: linux-atm
+License: GPL-2.0+
+Section: net
+SourceDateEpoch: 1784937259
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: atm-bus_2.5.2-r8_aarch64_generic.ipk
+Size: 21426
+SHA256sum: 836bfe546fa4acd51f6fdd0fb643d43180d0d23e3db46faccb78bc8796e472e5
+Description:  Linux ATM tool bus.
+
+Package: atm-debug-tools
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Source: feeds/base/network/utils/linux-atm
+SourceName: linux-atm
+License: GPL-2.0+
+Section: net
+SourceDateEpoch: 1784937259
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_generic
+Installed-Size: 1699840
+Filename: atm-debug-tools_2.5.2-r8_aarch64_generic.ipk
+Size: 265065
+SHA256sum: f67f4e4d75b799e306ec3e9be4fa737c7c34536e96de244ac448475fc61e70f0
+Description:  This package contains the Linux ATM debugging tools.
+
+Package: atm-diagnostics
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Source: feeds/base/network/utils/linux-atm
+SourceName: linux-atm
+License: GPL-2.0+
+Section: net
+SourceDateEpoch: 1784937259
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_generic
+Installed-Size: 276480
+Filename: atm-diagnostics_2.5.2-r8_aarch64_generic.ipk
+Size: 9049
+SHA256sum: 77a79a10eb14634b55a3994fb125c1a21312bc0e289087006d2ccf0aff580665
+Description:  This package contains the Linux ATM diagnostics.
+
+Package: atm-esi
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Source: feeds/base/network/utils/linux-atm
+SourceName: linux-atm
+License: GPL-2.0+
+Section: net
+SourceDateEpoch: 1784937259
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: atm-esi_2.5.2-r8_aarch64_generic.ipk
+Size: 2793
+SHA256sum: 25f119fa5e3f41f5f4d6a8249c07a55c08be6b63dc7bf9d088baf96da917a5ec
+Description:  Linux ATM tool esi.
+
+Package: atm-ilmid
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Source: feeds/base/network/utils/linux-atm
+SourceName: linux-atm
+License: GPL-2.0+
+Section: net
+SourceDateEpoch: 1784937259
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: atm-ilmid_2.5.2-r8_aarch64_generic.ipk
+Size: 26551
+SHA256sum: 9289a96ebf7450181af321c4572b7c4021314ea75e6fa249e4793f4929c4e8db
+Description:  Linux ATM tool ilmid.
+
+Package: atm-ilmidiag
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Source: feeds/base/network/utils/linux-atm
+SourceName: linux-atm
+License: GPL-2.0+
+Section: net
+SourceDateEpoch: 1784937259
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: atm-ilmidiag_2.5.2-r8_aarch64_generic.ipk
+Size: 3030
+SHA256sum: ad2f089d2664946eea3467ad1d2d5a4ec10b13379c895489f309eb871572d50d
+Description:  Linux ATM tool ilmidiag.
+
+Package: atm-lecs
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Source: feeds/base/network/utils/linux-atm
+SourceName: linux-atm
+License: GPL-2.0+
+Section: net
+SourceDateEpoch: 1784937259
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: atm-lecs_2.5.2-r8_aarch64_generic.ipk
+Size: 11789
+SHA256sum: 78cabf359cd5344df778a99a724c4b181939a41e0c42de8e1867b42104f64acd
+Description:  Linux ATM tool lecs.
+
+Package: atm-les
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Source: feeds/base/network/utils/linux-atm
+SourceName: linux-atm
+License: GPL-2.0+
+Section: net
+SourceDateEpoch: 1784937259
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: atm-les_2.5.2-r8_aarch64_generic.ipk
+Size: 25304
+SHA256sum: 0858da50348b9fab837aabb3971e45d2c67756ac49e760b10c07da9c1bd4cbad
+Description:  Linux ATM tool les.
+
+Package: atm-mpcd
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Source: feeds/base/network/utils/linux-atm
+SourceName: linux-atm
+License: GPL-2.0+
+Section: net
+SourceDateEpoch: 1784937259
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: atm-mpcd_2.5.2-r8_aarch64_generic.ipk
+Size: 15871
+SHA256sum: 3cdbcba54f07bef26167c3a2215f762084201cb6e35535a01515e4343fad6ccf
+Description:  Linux ATM tool mpcd.
+
+Package: atm-saaldump
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Source: feeds/base/network/utils/linux-atm
+SourceName: linux-atm
+License: GPL-2.0+
+Section: net
+SourceDateEpoch: 1784937259
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_generic
+Installed-Size: 112640
+Filename: atm-saaldump_2.5.2-r8_aarch64_generic.ipk
+Size: 27223
+SHA256sum: 32aa9b287feee5ab5430dd2c18a7703296bab3564baf3005f73576ac487eb119
+Description:  Linux ATM tool saaldump.
+
+Package: atm-sonetdiag
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Source: feeds/base/network/utils/linux-atm
+SourceName: linux-atm
+License: GPL-2.0+
+Section: net
+SourceDateEpoch: 1784937259
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: atm-sonetdiag_2.5.2-r8_aarch64_generic.ipk
+Size: 3138
+SHA256sum: 8991ad1d7063463872d6afc5f3fd2cf93494f732c831f135fa9251bd504b517f
+Description:  Linux ATM tool sonetdiag.
+
+Package: atm-svc_recv
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Source: feeds/base/network/utils/linux-atm
+SourceName: linux-atm
+License: GPL-2.0+
+Section: net
+SourceDateEpoch: 1784937259
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: atm-svc_recv_2.5.2-r8_aarch64_generic.ipk
+Size: 3258
+SHA256sum: 96e8f838921b278ce125d7e84eeb9f3a9adf7d90c6f5bd7f9812be151283ab5d
+Description:  Linux ATM tool svc_recv.
+
+Package: atm-svc_send
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Source: feeds/base/network/utils/linux-atm
+SourceName: linux-atm
+License: GPL-2.0+
+Section: net
+SourceDateEpoch: 1784937259
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: atm-svc_send_2.5.2-r8_aarch64_generic.ipk
+Size: 2970
+SHA256sum: 7662ea3a68176151964b1d7f165a42c1f05372bd0fb805076a1f11476bf753d7
+Description:  Linux ATM tool svc_send.
+
+Package: atm-tools
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Source: feeds/base/network/utils/linux-atm
+SourceName: linux-atm
+License: GPL-2.0+
+Section: net
+SourceDateEpoch: 1784937259
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_generic
+Installed-Size: 143360
+Filename: atm-tools_2.5.2-r8_aarch64_generic.ipk
+Size: 21410
+SHA256sum: 1e4ee92939b37855fbe33709d306982b8a805eac05e03601f6d92254a09e1a0a
+Description:  This package contains the Linux ATM tools.
+
+Package: atm-ttcp_atm
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Source: feeds/base/network/utils/linux-atm
+SourceName: linux-atm
+License: GPL-2.0+
+Section: net
+SourceDateEpoch: 1784937259
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: atm-ttcp_atm_2.5.2-r8_aarch64_generic.ipk
+Size: 8624
+SHA256sum: 40fcc67369a84ba6d69c0de09340b35e13de97bd913e7f2f9ecd2502c1aad237
+Description:  Linux ATM tool ttcp_atm.
+
+Package: atm-zeppelin
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Source: feeds/base/network/utils/linux-atm
+SourceName: linux-atm
+License: GPL-2.0+
+Section: net
+SourceDateEpoch: 1784937259
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: atm-zeppelin_2.5.2-r8_aarch64_generic.ipk
+Size: 22877
+SHA256sum: 81ace31fa7e64b2f32fa2468cea4eb8895da26fac7a8eee4333b15db4df9316d
+Description:  Linux ATM tool zeppelin.
+
+Package: base-files
+Version: 1~443ec4032a
+Depends: libc, netifd, jsonfilter, usign, openwrt-keyring, fstools, fwtool, procd, procd-seccomp, busybox
+Source: feeds/base/base-files
+SourceName: base-files
+License: GPL-2.0
+Section: base
+SourceDateEpoch: 1784937259
+URL: http://openwrt.org/
+Architecture: aarch64_generic
+Installed-Size: 266240
+Filename: base-files_1~443ec4032a_aarch64_generic.ipk
+Size: 51456
+SHA256sum: 60cd159268345c22e48d1497ca75acbdf0df86c76a6404761736a2b82afd9549
+Description:  This package contains a base filesystem and system scripts for OpenWrt.
+
+Package: block-mount
+Version: 2024.07.14~408c2cc4-r1
+Depends: libc, ubox, libubox20240329, libuci20250120, libblobmsg-json20240329, libjson-c5
+Source: feeds/base/system/fstools
+SourceName: fstools
+License: GPL-2.0
+Section: base
+SourceDateEpoch: 1784937259
+Maintainer: John Crispin <john@phrozen.org>
+Architecture: aarch64_generic
+Installed-Size: 153600
+Filename: block-mount_2024.07.14~408c2cc4-r1_aarch64_generic.ipk
+Size: 26114
+SHA256sum: 210e0824a4672a7c9238b3b91e340b296c25f326baf1eae3055bf7f41aec32ce
+Description:  Block device mounting and checking
+
+Package: blockd
+Version: 2024.07.14~408c2cc4-r1
+Depends: libc, block-mount, fstools, libubus20250102, kmod-fs-autofs4, libblobmsg-json20240329, libjson-c5
+Source: feeds/base/system/fstools
+SourceName: fstools
+License: GPL-2.0
+Section: base
+SourceDateEpoch: 1784937259
+Maintainer: John Crispin <john@phrozen.org>
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: blockd_2024.07.14~408c2cc4-r1_aarch64_generic.ipk
+Size: 7890
+SHA256sum: 8184c11c27246f36fce3a847bf7f79dce221d730e5d0e302d1eebeb155299190
+Description:  Block device automounting
+
+Package: br2684ctl
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Source: feeds/base/network/utils/linux-atm
+SourceName: linux-atm
+License: GPL-2.0+
+Section: net
+SourceDateEpoch: 1784937259
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_generic
+Installed-Size: 81920
+Filename: br2684ctl_2.5.2-r8_aarch64_generic.ipk
+Size: 6200
+SHA256sum: 4b2fb880c038f6ff233fce11217720557122f01fd65848f9243e3a47325d6311
+Description:  Support for AAL5 encapsulation (RFC-1483/RFC-2684) over ATM.
+
+Package: comgt-directip
+Version: 0.32-r36
+Depends: libc, comgt, kmod-usb-serial, kmod-usb-serial-sierrawireless, kmod-usb-net, kmod-usb-net-sierrawireless
+Source: feeds/base/network/utils/comgt
+SourceName: comgt
+License: GPL-2.0+
+Section: net
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 10240
+Filename: comgt-directip_0.32-r36_aarch64_generic.ipk
+Size: 2429
+SHA256sum: 5e8af2614eb5a7d18f86d743e2b6f78d1483d0ad7cff5f53c68044a3adfd31db
+Description:  Sierra Wireless Direct-IP support
+
+Package: comgt-ncm
+Version: 0.32-r36
+Depends: libc, comgt, wwan, kmod-usb-serial-option, kmod-usb-net-huawei-cdc-ncm
+Source: feeds/base/network/utils/comgt
+SourceName: comgt
+License: GPL-2.0+
+Section: net
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 20480
+Filename: comgt-ncm_0.32-r36_aarch64_generic.ipk
+Size: 3731
+SHA256sum: 0477c41503e5ec07895df98d3f11d9deabc18929ec119835b64dab6a456dabf4
+Description:  NCM 3G/4G Support
+
+Package: comgt
+Version: 0.32-r36
+Depends: libc, chat
+Source: feeds/base/network/utils/comgt
+SourceName: comgt
+License: GPL-2.0+
+Section: net
+SourceDateEpoch: 1784937259
+URL: http://manpages.ubuntu.com/manpages/trusty/man1/comgt.1.html
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 102400
+Filename: comgt_0.32-r36_aarch64_generic.ipk
+Size: 22269
+SHA256sum: 9dd28305b62094e783741a63706fa037112b3602ad438316af5fa5fecb70a549
+Description:  comgt is a scripting language interpreter useful for establishing 
+ communications on serial lines and through PCMCIA modems as well as GPRS 
+ and 3G datacards.
+
+Package: dropbear
+Version: 2024.86-r3
+Depends: libc
+Alternatives: 100:/usr/bin/ssh-keygen:/usr/sbin/dropbear, 100:/usr/bin/scp:/usr/sbin/dropbear, 100:/usr/bin/ssh:/usr/sbin/dropbear
+Source: feeds/base/network/services/dropbear
+SourceName: dropbear
+License: MIT
+LicenseFiles: LICENSE libtomcrypt/LICENSE libtommath/LICENSE
+Section: net
+SourceDateEpoch: 1784937259
+URL: https://matt.ucc.asn.au/dropbear/
+CPE-ID: cpe:/a:dropbear_ssh_project:dropbear_ssh
+Architecture: aarch64_generic
+Installed-Size: 296960
+Filename: dropbear_2024.86-r3_aarch64_generic.ipk
+Size: 113511
+SHA256sum: 5f7f8db37d4bd3aba5310821eec61b2b1933357109da4f4e1ee4560b5b940121
+Description:  A small SSH2 server/client designed for small memory environments.
+
+Package: dropbearconvert
+Version: 2024.86-r3
+Depends: libc
+Source: feeds/base/network/services/dropbear
+SourceName: dropbear
+License: MIT
+LicenseFiles: LICENSE libtomcrypt/LICENSE libtommath/LICENSE
+Section: utils
+SourceDateEpoch: 1784937259
+URL: https://matt.ucc.asn.au/dropbear/
+CPE-ID: cpe:/a:dropbear_ssh_project:dropbear_ssh
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: dropbearconvert_2024.86-r3_aarch64_generic.ipk
+Size: 25159
+SHA256sum: 3da1b39d04a2af961e0eff47b57e6a10344aab5a4636c69e420d997134885fd4
+Description:  Utility for converting SSH keys
+
+Package: ebtables-nft
+Version: 1.8.10-r1
+Depends: libc, kmod-nft-bridge, xtables-nft, kmod-ebtables
+Provides: ebtables
+Alternatives: 300:/usr/sbin/ebtables:/usr/sbin/xtables-nft-multi, 300:/usr/sbin/ebtables-restore:/usr/sbin/xtables-nft-multi, 300:/usr/sbin/ebtables-save:/usr/sbin/xtables-nft-multi
+Source: feeds/base/network/utils/iptables
+SourceName: iptables
+License: GPL-2.0
+Section: net
+SourceDateEpoch: 1784937259
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_generic
+Installed-Size: 1003520
+Filename: ebtables-nft_1.8.10-r1_aarch64_generic.ipk
+Size: 41283
+SHA256sum: 60b304fc90ffcc44fdcb8af63b2b4d3ec78756b97a33370dc79d2f3e10908889
+Description:  Bridge firewall administration tool nft
+
+Package: fstools
+Version: 2024.07.14~408c2cc4-r1
+Depends: libc, ubox
+Source: feeds/base/system/fstools
+SourceName: fstools
+License: GPL-2.0
+Section: base
+SourceDateEpoch: 1784937259
+Maintainer: John Crispin <john@phrozen.org>
+Architecture: aarch64_generic
+Installed-Size: 204800
+Filename: fstools_2024.07.14~408c2cc4-r1_aarch64_generic.ipk
+Size: 22009
+SHA256sum: 62bd72c7633cb26e4bc6e64d3d7641e136a0377eadb19df3358687de7c7c8cba
+Description:  OpenWrt filesystem tools
+
+Package: fwtool
+Version: 2019.11.12~8f7fe925-r1
+Depends: libc
+Source: feeds/base/system/fwtool
+SourceName: fwtool
+License: GPL-2.0
+Section: utils
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: fwtool_2019.11.12~8f7fe925-r1_aarch64_generic.ipk
+Size: 5057
+SHA256sum: b18992f7760b1db5b8073c6396fe5eee51982ce5e830eab577f84c62347442c1
+Description:  Utility for appending and extracting firmware metadata and signatures
+
+Package: ip6tables-extra
+Version: 1.8.10-r1
+Depends: libc, libxtables12, kmod-ip6tables-extra
+Source: feeds/base/network/utils/iptables
+SourceName: iptables
+License: GPL-2.0
+Section: net
+SourceDateEpoch: 1784937259
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_generic
+Installed-Size: 471040
+Filename: ip6tables-extra_1.8.10-r1_aarch64_generic.ipk
+Size: 17091
+SHA256sum: 7f22825598854319446b8a374c9707f283e0588bc19e9b7a06902a5780ed37a4
+Description:  iptables header matching modules for IPv6
+
+Package: ip6tables-mod-nat
+Version: 1.8.10-r1
+Depends: libc, libxtables12, kmod-ipt-nat6
+Source: feeds/base/network/utils/iptables
+SourceName: iptables
+License: GPL-2.0
+Section: net
+SourceDateEpoch: 1784937259
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_generic
+Installed-Size: 143360
+Filename: ip6tables-mod-nat_1.8.10-r1_aarch64_generic.ipk
+Size: 3996
+SHA256sum: e764050ad5119274e14c5f41c0aff23deacc17c74fefb5a47dbb3c5c9811437c
+Description:  iptables extensions for IPv6-NAT targets.
+
+Package: ip6tables-nft
+Version: 1.8.10-r1
+Depends: libc, kmod-ip6tables, xtables-nft
+Provides: ip6tables
+Alternatives: 300:/usr/sbin/ip6tables:/usr/sbin/xtables-nft-multi, 300:/usr/sbin/ip6tables-restore:/usr/sbin/xtables-nft-multi, 300:/usr/sbin/ip6tables-save:/usr/sbin/xtables-nft-multi
+Source: feeds/base/network/utils/iptables
+SourceName: iptables
+License: GPL-2.0
+Section: net
+SourceDateEpoch: 1784937259
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_generic
+Installed-Size: 10240
+Filename: ip6tables-nft_1.8.10-r1_aarch64_generic.ipk
+Size: 1093
+SHA256sum: 7db7a9a042f9ad4ac060278553f4c2f2bb8da376a915cc76364efdc0cdfb5a29
+Description:  Extra ip6tables nftables nft binaries.
+ ip6tables-nft
+ ip6tables-nft-restore
+ ip6tables-nft-save
+ ip6tables-translate
+ ip6tables-restore-translate
+
+Package: ip6tables-zz-legacy
+Version: 1.8.10-r1
+Depends: libc, kmod-ip6tables, xtables-legacy
+Provides: ip6tables, ip6tables-legacy
+Alternatives: 200:/usr/sbin/ip6tables:/usr/sbin/xtables-legacy-multi, 200:/usr/sbin/ip6tables-restore:/usr/sbin/xtables-legacy-multi, 200:/usr/sbin/ip6tables-save:/usr/sbin/xtables-legacy-multi
+Source: feeds/base/network/utils/iptables
+SourceName: iptables
+License: GPL-2.0
+Section: net
+SourceDateEpoch: 1784937259
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_generic
+Installed-Size: 10240
+Filename: ip6tables-zz-legacy_1.8.10-r1_aarch64_generic.ipk
+Size: 1046
+SHA256sum: c5fbe3233761e0628035f12b9342c98a5b525c1b64725be9d71fe3563b117e73
+Description:  IPv6 firewall administration tool
+
+Package: iptables-mod-checksum
+Version: 1.8.10-r1
+Depends: libc, libxtables12, kmod-ipt-checksum
+Source: feeds/base/network/utils/iptables
+SourceName: iptables
+License: GPL-2.0
+Section: net
+SourceDateEpoch: 1784937259
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: iptables-mod-checksum_1.8.10-r1_aarch64_generic.ipk
+Size: 2190
+SHA256sum: 4950f3c8e555ff35836fe6186c81cf8692fa351be4fb158876171666e22db070
+Description:  iptables extension for the CHECKSUM calculation target
+
+Package: iptables-mod-cluster
+Version: 1.8.10-r1
+Depends: libc, libxtables12, kmod-ipt-cluster
+Source: feeds/base/network/utils/iptables
+SourceName: iptables
+License: GPL-2.0
+Section: net
+SourceDateEpoch: 1784937259
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: iptables-mod-cluster_1.8.10-r1_aarch64_generic.ipk
+Size: 3379
+SHA256sum: 0f5809facfe468e6ecc6d48febf258ffc0c28cabc09c69f44133bc3cf20e5726
+Description:  iptables extensions for matching cluster.
+ 
+ Netfilter (IPv4/IPv6) module for matching cluster
+ This option allows you to build work-load-sharing clusters of
+ network servers/stateful firewalls without having a dedicated
+ load-balancing router/server/switch. Basically, this match returns
+ true when the packet must be handled by this cluster node. Thus,
+ all nodes see all packets and this match decides which node handles
+ what packets. The work-load sharing algorithm is based on source
+ address hashing.
+ 
+ This module is usable for ipv4 and ipv6.
+ 
+ If you select it, it enables kmod-ipt-cluster.
+ 
+ see `iptables -m cluster --help` for more information.
+
+Package: iptables-mod-conntrack-extra
+Version: 1.8.10-r1
+Depends: libc, libxtables12, kmod-ipt-conntrack-extra
+Source: feeds/base/network/utils/iptables
+SourceName: iptables
+License: GPL-2.0
+Section: net
+SourceDateEpoch: 1784937259
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_generic
+Installed-Size: 409600
+Filename: iptables-mod-conntrack-extra_1.8.10-r1_aarch64_generic.ipk
+Size: 17214
+SHA256sum: 508ac7f587931502433a9c24aae3c3015755028558c8a0c0fd87633ecb03dff1
+Description:  Extra iptables extensions for connection tracking.
+ 
+ Matches:
+ - connbytes
+ - connlimit
+ - connmark
+ - recent
+ - helper
+ 
+ Targets:
+ - CONNMARK
+ 
+
+Package: iptables-mod-extra
+Version: 1.8.10-r1
+Depends: libc, libxtables12, kmod-ipt-extra
+Source: feeds/base/network/utils/iptables
+SourceName: iptables
+License: GPL-2.0
+Section: net
+SourceDateEpoch: 1784937259
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_generic
+Installed-Size: 337920
+Filename: iptables-mod-extra_1.8.10-r1_aarch64_generic.ipk
+Size: 13502
+SHA256sum: d3ec7c6bfa4f68736e846d49ac00f8514dcf37b978b7c039bf1c88d5ceb5a408
+Description:  Other extra iptables extensions.
+ 
+ Matches:
+ - addrtype
+ - condition
+ - owner
+ - pkttype
+ - quota
+ 
+
+Package: iptables-mod-filter
+Version: 1.8.10-r1
+Depends: libc, libxtables12, kmod-ipt-filter
+Source: feeds/base/network/utils/iptables
+SourceName: iptables
+License: GPL-2.0
+Section: net
+SourceDateEpoch: 1784937259
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_generic
+Installed-Size: 143360
+Filename: iptables-mod-filter_1.8.10-r1_aarch64_generic.ipk
+Size: 6921
+SHA256sum: 3b55c5e9d953ab1cad5a4b46d91a15764cd9452e2feffe14359ca81251a63a68
+Description:  iptables extensions for packet content inspection.
+ Includes support for:
+ 
+ Matches:
+ - string
+ - bpf
+ 
+
+Package: iptables-mod-hashlimit
+Version: 1.8.10-r1
+Depends: libc, libxtables12, kmod-ipt-hashlimit
+Source: feeds/base/network/utils/iptables
+SourceName: iptables
+License: GPL-2.0
+Section: net
+SourceDateEpoch: 1784937259
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: iptables-mod-hashlimit_1.8.10-r1_aarch64_generic.ipk
+Size: 9527
+SHA256sum: 4e7c5f9de0c1e42c33464be97167d1f7f5ff465c20494d4438f96395094fdeb7
+Description:  iptables extensions for hashlimit matching
+ 
+ Matches:
+ - hashlimit
+ 
+
+Package: iptables-mod-ipopt
+Version: 1.8.10-r1
+Depends: libc, libxtables12, kmod-ipt-ipopt
+Source: feeds/base/network/utils/iptables
+SourceName: iptables
+License: GPL-2.0
+Section: net
+SourceDateEpoch: 1784937259
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_generic
+Installed-Size: 942080
+Filename: iptables-mod-ipopt_1.8.10-r1_aarch64_generic.ipk
+Size: 26866
+SHA256sum: 5167aca947208afd5182aec2faba2194e4371255aa10b78a294762161fbc4b33
+Description:  iptables extensions for matching/changing IP packet options.
+ 
+ Matches:
+ - dscp
+ - ecn
+ - length
+ - statistic
+ - tcpmss
+ - unclean
+ - hl
+ 
+ Targets:
+ - DSCP
+ - CLASSIFY
+ - ECN
+ - HL
+ 
+
+Package: iptables-mod-iprange
+Version: 1.8.10-r1
+Depends: libc, libxtables12, kmod-ipt-iprange
+Source: feeds/base/network/utils/iptables
+SourceName: iptables
+License: GPL-2.0
+Section: net
+SourceDateEpoch: 1784937259
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: iptables-mod-iprange_1.8.10-r1_aarch64_generic.ipk
+Size: 4324
+SHA256sum: a1eb18bc787244b5449dace790017ccd968ab0c790aaf0e1d4ba20ba9af906a0
+Description:  iptables extensions for matching ip ranges.
+ 
+ Matches:
+ - iprange
+ 
+
+Package: iptables-mod-ipsec
+Version: 1.8.10-r1
+Depends: libc, libxtables12, kmod-ipt-ipsec
+Source: feeds/base/network/utils/iptables
+SourceName: iptables
+License: GPL-2.0
+Section: net
+SourceDateEpoch: 1784937259
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_generic
+Installed-Size: 204800
+Filename: iptables-mod-ipsec_1.8.10-r1_aarch64_generic.ipk
+Size: 8371
+SHA256sum: 3735bd7a194f8a40180009b3247c2e3022079aa5ff79b5bc39eee1a2e7540da1
+Description:  iptables extensions for matching ipsec traffic.
+ 
+ Matches:
+ - ah
+ - esp
+ - policy
+ 
+
+Package: iptables-mod-led
+Version: 1.8.10-r1
+Depends: libc, libxtables12, kmod-ipt-led
+Source: feeds/base/network/utils/iptables
+SourceName: iptables
+License: GPL-2.0
+Section: net
+SourceDateEpoch: 1784937259
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: iptables-mod-led_1.8.10-r1_aarch64_generic.ipk
+Size: 2831
+SHA256sum: cc13a0c78cc65bf09bc5a47acc0d197f2564d760a56094a7887b5e5e718efb25
+Description:  iptables extension for triggering a LED.
+ 
+ Targets:
+ - LED
+ 
+
+Package: iptables-mod-nat-extra
+Version: 1.8.10-r1
+Depends: libc, libxtables12, kmod-ipt-nat-extra
+Source: feeds/base/network/utils/iptables
+SourceName: iptables
+License: GPL-2.0
+Section: net
+SourceDateEpoch: 1784937259
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_generic
+Installed-Size: 143360
+Filename: iptables-mod-nat-extra_1.8.10-r1_aarch64_generic.ipk
+Size: 3977
+SHA256sum: 9e4468e1039635ff263e37664cddf2c851531e602e760ee27bdfb10c6280770b
+Description:  iptables extensions for extra NAT targets.
+ 
+ Targets:
+ - MIRROR
+ - NETMAP
+
+Package: iptables-mod-nflog
+Version: 1.8.10-r1
+Depends: libc, libxtables12, kmod-nfnetlink-log, kmod-ipt-nflog
+Source: feeds/base/network/utils/iptables
+SourceName: iptables
+License: GPL-2.0
+Section: net
+SourceDateEpoch: 1784937259
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: iptables-mod-nflog_1.8.10-r1_aarch64_generic.ipk
+Size: 3098
+SHA256sum: 8206f8016927e58606102101c6bddb2a4eedfa99d994cb4eab76a2ff51db85c1
+Description:  iptables extension for user-space logging via NFNETLINK.
+ 
+ Includes:
+ - libxt_NFLOG
+ 
+
+Package: iptables-mod-nfqueue
+Version: 1.8.10-r1
+Depends: libc, libxtables12, kmod-nfnetlink-queue, kmod-ipt-nfqueue
+Source: feeds/base/network/utils/iptables
+SourceName: iptables
+License: GPL-2.0
+Section: net
+SourceDateEpoch: 1784937259
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: iptables-mod-nfqueue_1.8.10-r1_aarch64_generic.ipk
+Size: 3642
+SHA256sum: 036a4d6ab411a4fc6b64e9aee2bc81b2469c37c58b1a8b5b91cab5a0bc6bfb38
+Description:  iptables extension for user-space queuing via NFNETLINK.
+ 
+ Includes:
+ - libxt_NFQUEUE
+ 
+
+Package: iptables-mod-physdev
+Version: 1.8.10-r1
+Depends: libc, libxtables12, kmod-ipt-physdev
+Source: feeds/base/network/utils/iptables
+SourceName: iptables
+License: GPL-2.0
+Section: net
+SourceDateEpoch: 1784937259
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: iptables-mod-physdev_1.8.10-r1_aarch64_generic.ipk
+Size: 2814
+SHA256sum: 695bfd4e263f9c3afe7f44dcd4272cd1fd58094f03988dd8d47286e4fd94e4d7
+Description:  The iptables physdev match.
+
+Package: iptables-mod-rpfilter
+Version: 1.8.10-r1
+Depends: libc, libxtables12, kmod-ipt-rpfilter
+Source: feeds/base/network/utils/iptables
+SourceName: iptables
+License: GPL-2.0
+Section: net
+SourceDateEpoch: 1784937259
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: iptables-mod-rpfilter_1.8.10-r1_aarch64_generic.ipk
+Size: 2799
+SHA256sum: c3789bfc072d285130b8ef81072f08b83b59e3fb8d72fa76e92ffc381e6bc23f
+Description:  iptables extensions for reverse path filter test on a packet
+ 
+ Matches:
+ - rpfilter
+ 
+
+Package: iptables-mod-socket
+Version: 1.8.10-r1
+Depends: libc, libxtables12, kmod-ipt-socket
+Source: feeds/base/network/utils/iptables
+SourceName: iptables
+License: GPL-2.0
+Section: net
+SourceDateEpoch: 1784937259
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: iptables-mod-socket_1.8.10-r1_aarch64_generic.ipk
+Size: 2738
+SHA256sum: a2fb3b49030ad93fc27bdaead8394523348629b8ea834646a2c5643d07a18b61
+Description:  Socket match iptables extensions.
+ 
+ Matches:
+ - socket
+ 
+
+Package: iptables-mod-tee
+Version: 1.8.10-r1
+Depends: libc, libxtables12, kmod-ipt-tee
+Source: feeds/base/network/utils/iptables
+SourceName: iptables
+License: GPL-2.0
+Section: net
+SourceDateEpoch: 1784937259
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: iptables-mod-tee_1.8.10-r1_aarch64_generic.ipk
+Size: 2760
+SHA256sum: 43655871ea61deef4357a6d57ccf55110bb5ca1abfeae7fd91d2ec3586c0b084
+Description:  TEE iptables extensions.
+ 
+ Targets:
+ - TEE
+ 
+
+Package: iptables-mod-tproxy
+Version: 1.8.10-r1
+Depends: libc, libxtables12, kmod-ipt-tproxy
+Source: feeds/base/network/utils/iptables
+SourceName: iptables
+License: GPL-2.0
+Section: net
+SourceDateEpoch: 1784937259
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: iptables-mod-tproxy_1.8.10-r1_aarch64_generic.ipk
+Size: 2811
+SHA256sum: 560d34268fd88f950c23bfcc40da1d966bdd82d1ba0e61d64a16143738037339
+Description:  Transparent proxy iptables extensions.
+ 
+ Targets:
+ - TPROXY
+ 
+
+Package: iptables-mod-trace
+Version: 1.8.10-r1
+Depends: libc, libxtables12, kmod-ipt-debug
+Source: feeds/base/network/utils/iptables
+SourceName: iptables
+License: GPL-2.0
+Section: net
+SourceDateEpoch: 1784937259
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: iptables-mod-trace_1.8.10-r1_aarch64_generic.ipk
+Size: 1910
+SHA256sum: 821032ef08e5af521d13019bcfbc546997ec1c0627ee088311ebbcfe013d5904
+Description:  iptables extension for TRACE target
+ 
+ Includes:
+ - libxt_TRACE
+ 
+
+Package: iptables-mod-u32
+Version: 1.8.10-r1
+Depends: libc, libxtables12, kmod-ipt-u32
+Source: feeds/base/network/utils/iptables
+SourceName: iptables
+License: GPL-2.0
+Section: net
+SourceDateEpoch: 1784937259
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: iptables-mod-u32_1.8.10-r1_aarch64_generic.ipk
+Size: 3526
+SHA256sum: 75c19a9c745eaacbe962162890409e069593cfe049bbe242019ddd2f255dda9e
+Description:  U32 iptables extensions.
+ 
+ Matches:
+ - u32
+ 
+
+Package: iptables-nft
+Version: 1.8.10-r1
+Depends: libc, kmod-ipt-core, xtables-nft
+Provides: iptables
+Alternatives: 300:/usr/sbin/iptables:/usr/sbin/xtables-nft-multi, 300:/usr/sbin/iptables-restore:/usr/sbin/xtables-nft-multi, 300:/usr/sbin/iptables-save:/usr/sbin/xtables-nft-multi
+Source: feeds/base/network/utils/iptables
+SourceName: iptables
+License: GPL-2.0
+Section: net
+SourceDateEpoch: 1784937259
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_generic
+Installed-Size: 10240
+Filename: iptables-nft_1.8.10-r1_aarch64_generic.ipk
+Size: 1086
+SHA256sum: a3f127462e606f2e52e1ba7a97c6ca0ad269dba59ae942cbf10a5e39ab9b8881
+Description:  Extra iptables nftables nft binaries.
+ iptables-nft
+ iptables-nft-restore
+ iptables-nft-save
+ iptables-translate
+ iptables-restore-translate
+
+Package: iptables-zz-legacy
+Version: 1.8.10-r1
+Depends: libc, xtables-legacy
+Provides: iptables, iptables-legacy
+Alternatives: 200:/usr/sbin/iptables:/usr/sbin/xtables-legacy-multi, 200:/usr/sbin/iptables-restore:/usr/sbin/xtables-legacy-multi, 200:/usr/sbin/iptables-save:/usr/sbin/xtables-legacy-multi
+Source: feeds/base/network/utils/iptables
+SourceName: iptables
+License: GPL-2.0
+Section: net
+SourceDateEpoch: 1784937259
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_generic
+Installed-Size: 10240
+Filename: iptables-zz-legacy_1.8.10-r1_aarch64_generic.ipk
+Size: 1231
+SHA256sum: 03657eb293f71c3aafc169e784a3d3b2a20b56560ee20d2aa2003478f77c31be
+Description:  IP firewall administration tool.
+ 
+ Matches:
+ - icmp
+ - tcp
+ - udp
+ - comment
+ - conntrack
+ - limit
+ - mac
+ - mark
+ - multiport
+ - set
+ - state
+ - time
+ 
+ Targets:
+ - ACCEPT
+ - CT
+ - DNAT
+ - DROP
+ - REJECT
+ - FLOWOFFLOAD
+ - LOG
+ - MARK
+ - MASQUERADE
+ - REDIRECT
+ - SET
+ - SNAT
+ - TCPMSS
+ 
+ Tables:
+ - filter
+ - mangle
+ - nat
+ - raw
+ 
+
+Package: kselftests-bpf
+Version: 6.6.144-r1
+Depends: libc, libelf1, zlib, libpthread, librt
+Source: feeds/base/devel/kselftests-bpf
+SourceName: kselftests-bpf
+Section: devel
+SourceDateEpoch: 1784937259
+URL: http://www.kernel.org
+Maintainer: Tony Ambardar <itugrok@yahoo.com>
+Architecture: aarch64_generic
+Installed-Size: 19578880
+Filename: kselftests-bpf_6.6.144-r1_aarch64_generic.ipk
+Size: 213573
+SHA256sum: 6333c15aa6ce9cff5b06700acbff92163d43203b22f36173e3fe0eb5b4f87978
+Description:  kselftests-bpf is the Linux kernel BPF test suite
+
+Package: libatomic1
+Version: 13.3.0-r4
+Depends: libgcc1
+Provides: libatomic
+Source: feeds/base/libs/toolchain
+SourceName: toolchain
+License: GPL-3.0-with-GCC-exception
+Section: libs
+SourceDateEpoch: 1784937259
+URL: http://gcc.gnu.org/
+ABIVersion: 1
+Status: unknown hold not-installed
+Essential: yes
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: libatomic1_13.3.0-r4_aarch64_generic.ipk
+Size: 8047
+SHA256sum: b99581d9010ff05c355854d194c892f4d4aa6f001f7062f716a4396d730a1e0c
+Description:  Atomic support library
+
+Package: libgcc1
+Version: 13.3.0-r4
+Provides: libgcc
+Source: feeds/base/libs/toolchain
+SourceName: toolchain
+License: GPL-3.0-with-GCC-exception
+Section: libs
+SourceDateEpoch: 1784937259
+URL: http://gcc.gnu.org/
+ABIVersion: 1
+Status: unknown hold not-installed
+Essential: yes
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 143360
+Filename: libgcc1_13.3.0-r4_aarch64_generic.ipk
+Size: 41384
+SHA256sum: 501061c6a0227a90602fbc45e280b415b879a76a7fbf461e53f8a44d9669da81
+Description:  GCC support library
+
+Package: libip4tc2
+Version: 1.8.10-r1
+Depends: libc
+Provides: libip4tc
+Source: feeds/base/network/utils/iptables
+SourceName: iptables
+License: GPL-2.0
+Section: libs
+SourceDateEpoch: 1784937259
+URL: https://netfilter.org/
+ABIVersion: 2
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: libip4tc2_1.8.10-r1_aarch64_generic.ipk
+Size: 12107
+SHA256sum: 4d4e97844b9c3070802d312e82650f40f93753eaab2c64eaf0d58bb0a1a57725
+Description:  IPv4 firewall - shared libiptc library
+
+Package: libip6tc2
+Version: 1.8.10-r1
+Depends: libc
+Provides: libip6tc
+Source: feeds/base/network/utils/iptables
+SourceName: iptables
+License: GPL-2.0
+Section: libs
+SourceDateEpoch: 1784937259
+URL: https://netfilter.org/
+ABIVersion: 2
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: libip6tc2_1.8.10-r1_aarch64_generic.ipk
+Size: 12279
+SHA256sum: 5e2a8120f5a33bb5c0e638a8384485dd758d548f354545ec16fa4b8fd2f24263
+Description:  IPv6 firewall - shared libiptc library
+
+Package: libiptext-nft0
+Version: 1.8.10-r1
+Depends: libc, libxtables12
+Provides: libiptext-nft
+Source: feeds/base/network/utils/iptables
+SourceName: iptables
+License: GPL-2.0
+Section: libs
+SourceDateEpoch: 1784937259
+URL: https://netfilter.org/
+ABIVersion: 0
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_generic
+Installed-Size: 143360
+Filename: libiptext-nft0_1.8.10-r1_aarch64_generic.ipk
+Size: 4170
+SHA256sum: dc9caf69de2b49f1c8201c0c909b4b57930d9006ee1ab37e572e2f7bc42634a5
+Description:  IPv4/IPv6 firewall - shared libiptext nft library
+
+Package: libiptext0
+Version: 1.8.10-r1
+Depends: libc, libxtables12
+Provides: libiptext
+Source: feeds/base/network/utils/iptables
+SourceName: iptables
+License: GPL-2.0
+Section: libs
+SourceDateEpoch: 1784937259
+URL: https://netfilter.org/
+ABIVersion: 0
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_generic
+Installed-Size: 215040
+Filename: libiptext0_1.8.10-r1_aarch64_generic.ipk
+Size: 39905
+SHA256sum: b18f5bc75aaf417e54fd7e1ce7e679240721888f14fc587a1077cfd5e522ce5f
+Description:  IPv4 firewall - shared libiptext library
+
+Package: libiptext6-0
+Version: 1.8.10-r1
+Depends: libc, libxtables12
+Provides: libiptext6
+Source: feeds/base/network/utils/iptables
+SourceName: iptables
+License: GPL-2.0
+Section: libs
+SourceDateEpoch: 1784937259
+URL: https://netfilter.org/
+ABIVersion: -0
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: libiptext6-0_1.8.10-r1_aarch64_generic.ipk
+Size: 5392
+SHA256sum: 9aa545d64175d26b4979ba488d18750cc7c04cca1e00cfd394dca8dd9a20c4c2
+Description:  IPv6 firewall - shared libiptext library
+
+Package: libpthread
+Version: 1.2.5-r4
+Depends: libgcc1
+Source: feeds/base/libs/toolchain
+SourceName: toolchain
+License: GPL-3.0-with-GCC-exception
+Section: libs
+SourceDateEpoch: 1784937259
+URL: http://www.musl-libc.org/
+Status: unknown hold not-installed
+Essential: yes
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 10240
+Filename: libpthread_1.2.5-r4_aarch64_generic.ipk
+Size: 917
+SHA256sum: f5fe1f12cb14d196e4fbda2f953eb4695ff019b525bafba9dcf53817dd30312d
+Description:  POSIX thread library
+
+Package: librt
+Version: 1.2.5-r4
+Depends: libpthread
+Source: feeds/base/libs/toolchain
+SourceName: toolchain
+License: GPL-3.0-with-GCC-exception
+Section: libs
+SourceDateEpoch: 1784937259
+URL: http://www.musl-libc.org/
+Status: unknown hold not-installed
+Essential: yes
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 10240
+Filename: librt_1.2.5-r4_aarch64_generic.ipk
+Size: 921
+SHA256sum: 2daee1ee51b9c7f8e27fb3e1d004ff1ec6740748836f025da52f93fd97344f49
+Description:  POSIX.1b RealTime extension library
+
+Package: libstdcpp6
+Version: 13.3.0-r4
+Provides: libstdcpp
+Source: feeds/base/libs/toolchain
+SourceName: toolchain
+License: GPL-3.0-with-GCC-exception
+Section: libs
+SourceDateEpoch: 1784937259
+URL: http://gcc.gnu.org/
+ABIVersion: 6
+Status: unknown hold not-installed
+Essential: yes
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 2109440
+Filename: libstdcpp6_13.3.0-r4_aarch64_generic.ipk
+Size: 653642
+SHA256sum: 80b67c17545fc8a72d00230dcd46706bf516cfe04f3017782c6ab67c28b04c97
+Description:  GNU Standard C++ Library v3
+
+Package: libxdp143
+Version: 1.4.3-r1
+Depends: libc, libbpf1
+Provides: libxdp
+Source: feeds/base/network/utils/xdp-tools
+SourceName: xdp-tools
+License: LGPL-2.1 OR BSD-2-Clause
+Section: libs
+SourceDateEpoch: 1784937259
+URL: https://github.com/xdp-project/xdp-tools/
+ABIVersion: 143
+Maintainer: Daniel Golle <daniel@makrotopia.org>
+Architecture: aarch64_generic
+Installed-Size: 440320
+Filename: libxdp143_1.4.3-r1_aarch64_generic.ipk
+Size: 103712
+SHA256sum: 98aaff5e64e9dc7beb3cfd7cd3f192d84987d2a25b6c7ccac4c87b1e4dc55ba5
+Description:  libxdp - library for attaching XDP programs and using AF_XDP sockets
+
+Package: libxtables12
+Version: 1.8.10-r1
+Depends: libc
+Provides: libxtables
+Source: feeds/base/network/utils/iptables
+SourceName: iptables
+License: GPL-2.0
+Section: libs
+SourceDateEpoch: 1784937259
+URL: https://netfilter.org/
+ABIVersion: 12
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: libxtables12_1.8.10-r1_aarch64_generic.ipk
+Size: 24285
+SHA256sum: 1a4b0b064fcf25c9f425084d3245765d1078954d9f3804bf3eecbecaa4e4501b
+Description:  IPv4/IPv6 firewall - shared xtables library
+
+Package: linux-atm
+Version: 2.5.2-r8
+Depends: libc
+Source: feeds/base/network/utils/linux-atm
+SourceName: linux-atm
+License: GPL-2.0+
+Section: libs
+SourceDateEpoch: 1784937259
+URL: http://linux-atm.sourceforge.net/
+CPE-ID: cpe:/a:linux-atm:linux-atm
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: linux-atm_2.5.2-r8_aarch64_generic.ipk
+Size: 18053
+SHA256sum: 0a18a9cc89f462cca5b9278f12a74907ea916c3f105f831639cd4328c35cb83f
+Description:  This package contains a library for accessing the Linux ATM subsystem.
+
+Package: mtd
+Version: 26
+Depends: libc, libubox20240329
+Source: feeds/base/system/mtd
+SourceName: mtd
+License: GPL-2.0+
+Section: utils
+SourceDateEpoch: 1784937259
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: mtd_26_aarch64_generic.ipk
+Size: 11246
+SHA256sum: 4db4ddb9ce80a622ece55e2299b1d9f7103c0fded8215c64c45e47e7aefb978a
+Description:  This package contains an utility useful to upgrade from other firmware or 
+ older OpenWrt releases.
+
+Package: perf
+Version: 6.6.144-6
+Depends: libc, libelf1, libdw1, libpthread, librt, objdump, libbfd, libopcodes, libtraceevent0
+Source: feeds/base/devel/perf
+SourceName: perf
+Section: devel
+SourceDateEpoch: 1784937259
+URL: http://www.kernel.org
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 4669440
+Filename: perf_6.6.144-6_aarch64_generic.ipk
+Size: 1841290
+SHA256sum: c36b427e1ce93612b7fbe8c74e90925d19694fae6856a94f90461355f55445cd
+Description:  perf is the Linux performance monitoring tool
+
+Package: qosify
+Version: 2024.09.20~1501e093-r1
+Depends: libc, libbpf1, libubox20240329, libubus20250102, libnl-tiny1, kmod-sched-cake, kmod-sched-bpf, kmod-ifb, tc
+Source: feeds/base/network/config/qosify
+SourceName: qosify
+License: GPL-2.0
+Section: utils
+SourceDateEpoch: 1784937259
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 112640
+Filename: qosify_2024.09.20~1501e093-r1_aarch64_generic.ipk
+Size: 28024
+SHA256sum: 7355251a349779ab663447de2b80f3332309435856487024e86ab749f8f5f692
+Description:  A simple QoS solution based eBPF + CAKE
+
+Package: snapshot-tool
+Version: 2024.07.14~408c2cc4-r1
+Depends: libc, libubox20240329, fstools
+Source: feeds/base/system/fstools
+SourceName: fstools
+License: GPL-2.0
+Section: base
+SourceDateEpoch: 1784937259
+Maintainer: John Crispin <john@phrozen.org>
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: snapshot-tool_2024.07.14~408c2cc4-r1_aarch64_generic.ipk
+Size: 4468
+SHA256sum: 22abe713aef8321fc36b10449b57b31d090ae5c66b22fb83fba3be7b1f1b691c
+Description:  rootfs snapshoting tool
+
+Package: uboot-envtools
+Version: 2024.07-r1
+Depends: libc
+Source: feeds/base/boot/uboot-envtools
+SourceName: uboot-envtools
+License: GPL-2.0 GPL-2.0+
+LicenseFiles: Licenses/README
+Section: utils
+SourceDateEpoch: 1784937259
+URL: http://www.denx.de/wiki/U-Boot
+Architecture: aarch64_generic
+Installed-Size: 81920
+Filename: uboot-envtools_2024.07-r1_aarch64_generic.ipk
+Size: 16146
+SHA256sum: 330c0c68535a924b78814701d21bab3f2ccd8aad53c43f570e9e6086a40fe2db
+Description:  This package includes tools to read and modify U-Boot bootloader environment.
+
+Package: umbim
+Version: 2022.08.13~146bc77c-r25
+Depends: libc, libubox20240329, kmod-usb-net, kmod-usb-net-cdc-mbim, wwan
+Source: feeds/base/network/utils/umbim
+SourceName: umbim
+License: GPL-2.0
+Section: net
+SourceDateEpoch: 1784937259
+Maintainer: John Crispin <john@phrozen.org>
+Architecture: aarch64_generic
+Installed-Size: 92160
+Filename: umbim_2022.08.13~146bc77c-r25_aarch64_generic.ipk
+Size: 15134
+SHA256sum: a86f40199d2f42fe1fbc848481052ae18c0aadf93ec60125794a11c3efc9b8d6
+Description:  umbim is a command line tool for controlling mobile broadband modems using
+ the MBIM-protocol.
+
+Package: uqmi
+Version: 2025.07.30~7914da43-r2
+Depends: libc, libubox20240329, libblobmsg-json20240329, kmod-usb-net, kmod-usb-net-qmi-wwan, wwan
+Source: feeds/base/network/utils/uqmi
+SourceName: uqmi
+License: GPL-2.0
+Section: net
+SourceDateEpoch: 1784937259
+Maintainer: Matti Laakso <malaakso@elisanet.fi>
+Architecture: aarch64_generic
+Installed-Size: 153600
+Filename: uqmi_2025.07.30~7914da43-r2_aarch64_generic.ipk
+Size: 54178
+SHA256sum: 3c91fc997dd8d0752d43651ef8280d431b0dec8e56ddf0839bd564fe10289837
+Description:  uqmi is a command line tool for controlling mobile broadband modems using
+ the QMI-protocol.
+
+Package: xdp-filter
+Version: 1.4.3-r1
+Depends: libc, libxdp143
+Source: feeds/base/network/utils/xdp-tools
+SourceName: xdp-tools
+License: GPL-2.0-only
+Section: net
+SourceDateEpoch: 1784937259
+URL: https://github.com/xdp-project/xdp-tools/
+Maintainer: Daniel Golle <daniel@makrotopia.org>
+Architecture: aarch64_generic
+Installed-Size: 143360
+Filename: xdp-filter_1.4.3-r1_aarch64_generic.ipk
+Size: 46771
+SHA256sum: 4a5d2f0d6f729d3de74a216da81db04cbba2199d3a217639b0fb959319dc9d04
+Description:  xdp-filter is a packet filtering utility powered by XDP. It is deliberately
+ simple and so does not have the same matching capabilities as, e.g.,
+ netfilter. Instead, thanks to XDP, it can achieve very high drop rates:
+ tens of millions of packets per second on a single CPU core.
+
+Package: xdp-loader
+Version: 1.4.3-r1
+Depends: libc, libxdp143
+Source: feeds/base/network/utils/xdp-tools
+SourceName: xdp-tools
+License: GPL-2.0-only
+Section: net
+SourceDateEpoch: 1784937259
+URL: https://github.com/xdp-project/xdp-tools/
+Maintainer: Daniel Golle <daniel@makrotopia.org>
+Architecture: aarch64_generic
+Installed-Size: 143360
+Filename: xdp-loader_1.4.3-r1_aarch64_generic.ipk
+Size: 43284
+SHA256sum: 0377a4083b8794f8b03946c6b6590df2e983c9387cd627c3c2aaad5adacd4306
+Description:  xdp-loader is a simple loader for XDP programs with support for attaching
+ multiple programs to the same interface. To achieve this it exposes the same
+ load and unload semantics exposed by the libxdp library.
+
+Package: xdpdump
+Version: 1.4.3-r1
+Depends: libc, libxdp143, libpcap1
+Source: feeds/base/network/utils/xdp-tools
+SourceName: xdp-tools
+License: GPL-2.0-only
+Section: net
+SourceDateEpoch: 1784937259
+URL: https://github.com/xdp-project/xdp-tools/
+Maintainer: Daniel Golle <daniel@makrotopia.org>
+Architecture: aarch64_generic
+Installed-Size: 143360
+Filename: xdpdump_1.4.3-r1_aarch64_generic.ipk
+Size: 49280
+SHA256sum: e7a98bf6ebb680731e021446e371787ad9c0688a4e6cbaa200f6e8f9ed562229
+Description:  xdpdump - a simple tcpdump like tool for capturing packets at the XDP layer
+
+Package: xtables-legacy
+Version: 1.8.10-r1
+Depends: libc, kmod-ipt-core, libip4tc2, libip6tc2, libiptext0, libiptext6-0, libxtables12
+Source: feeds/base/network/utils/iptables
+SourceName: iptables
+License: GPL-2.0
+Section: net
+SourceDateEpoch: 1784937259
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_generic
+Installed-Size: 71680
+Filename: xtables-legacy_1.8.10-r1_aarch64_generic.ipk
+Size: 26119
+SHA256sum: 6de816127c42af33e66b3ebc60aa53313afc84c36ba3142d5a0d63ae394b7213
+Description:  IP firewall administration tool
+
+Package: xtables-nft
+Version: 1.8.10-r1
+Depends: libc, libnftnl11, libiptext0, libiptext6-0, libiptext-nft0, kmod-nft-compat
+Source: feeds/base/network/utils/iptables
+SourceName: iptables
+License: GPL-2.0
+Section: net
+SourceDateEpoch: 1784937259
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_generic
+Installed-Size: 204800
+Filename: xtables-nft_1.8.10-r1_aarch64_generic.ipk
+Size: 79579
+SHA256sum: bc0226bf023a49649ed6a5399e16563d4629d76e883adfda9a12677c2576756b
+Description:  IP firewall administration tool nft
+
