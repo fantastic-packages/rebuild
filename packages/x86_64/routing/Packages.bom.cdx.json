@@ -1,0 +1,1 @@
+{"version":1,"serialNumber":"urn:uuid:d48e15bd-b0f1-4a0d-9f9c-1f6497160cd8","specVersion":"1.4","bomFormat":"CycloneDX","metadata":{"timestamp":"2026-12-03T15:01:03Z"},"components":[{"name":"batctl-default","licenses":[{"license":{"name":"GPL-2.0-only"}},{"license":{"name":"ISC"}},{"license":{"name":"MIT"}}],"type":"application","version":"2024.3"}]}
