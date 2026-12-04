@@ -114,7 +114,7 @@ env:
 jobs:
   build_image:
     name: build_image ${{ inputs.version }}-${{ inputs.board }}-${{ inputs.subtarget }}-${{ inputs.profile }}
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
 
     env:
       MIRROR_URL: 'https://downloads.openwrt.org'
