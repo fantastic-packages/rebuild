@@ -1,15 +1,15 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.4",
-  "serialNumber": "urn:uuid:e3f786f2-0cdd-5cff-9a87-786c026214bc",
+  "serialNumber": "urn:uuid:1d6dafcd-238c-5564-a8e8-de7189c0eeb7",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-11-05T22:59:22Z"
+    "timestamp": "2026-12-04T10:58:09Z"
   },
   "components": [
     {
       "name": "aeonsemi-as21xxx-firmware",
-      "version": "20261019-r1",
+      "version": "20261124-r4",
       "type": "firmware"
     },
     {
@@ -352,7 +352,7 @@
     },
     {
       "name": "base-files",
-      "version": "1~bb8054e",
+      "version": "1~a396f38",
       "type": "application",
       "licenses": [
         {
@@ -369,7 +369,7 @@
     },
     {
       "name": "bcm27xx-utils",
-      "version": "2026.09.17-r1",
+      "version": "2026.11.16-r1",
       "type": "application",
       "licenses": [
         {
@@ -381,7 +381,7 @@
     },
     {
       "name": "bcm27xx-utils-rpi-fw-crypto",
-      "version": "2026.09.17-r1",
+      "version": "2026.11.16-r1",
       "type": "application",
       "licenses": [
         {
@@ -393,7 +393,7 @@
     },
     {
       "name": "block-mount",
-      "version": "2026.10.18~907cf449-r1",
+      "version": "2026.11.28~b5f65a44-r1",
       "type": "application",
       "licenses": [
         {
@@ -405,7 +405,7 @@
     },
     {
       "name": "blockd",
-      "version": "2026.10.18~907cf449-r1",
+      "version": "2026.11.28~b5f65a44-r1",
       "type": "application",
       "licenses": [
         {
@@ -505,7 +505,7 @@
     },
     {
       "name": "fstools",
-      "version": "2026.10.18~907cf449-r1",
+      "version": "2026.11.28~b5f65a44-r1",
       "type": "application",
       "licenses": [
         {
@@ -880,7 +880,7 @@
     },
     {
       "name": "kernel",
-      "version": "6.18.60~bba72c9a26c87f26f04cc96a40cb725b-r1",
+      "version": "6.18.66~46a8838cf7e1f42fe5687ae810b70be0-r1",
       "cpe": "cpe:/o:linux:linux_kernel",
       "type": "application",
       "licenses": [
@@ -893,12 +893,12 @@
     },
     {
       "name": "kselftests-bpf",
-      "version": "6.18.60-r1",
+      "version": "6.18.66-r1",
       "type": "application"
     },
     {
       "name": "libatomic1",
-      "version": "14.4.0-r5",
+      "version": "15.3.0-r5",
       "type": "library",
       "licenses": [
         {
@@ -922,7 +922,7 @@
     },
     {
       "name": "libgcc1",
-      "version": "14.4.0-r5",
+      "version": "15.3.0-r5",
       "type": "library",
       "licenses": [
         {
@@ -1023,7 +1023,7 @@
     },
     {
       "name": "libstdcpp6",
-      "version": "14.4.0-r5",
+      "version": "15.3.0-r5",
       "type": "library",
       "licenses": [
         {
@@ -1073,12 +1073,12 @@
     },
     {
       "name": "perf",
-      "version": "6.18.60-r7",
+      "version": "6.18.66-r8",
       "type": "application"
     },
     {
       "name": "procd-ujail",
-      "version": "2026.11.03~fb611687-r1",
+      "version": "2026.11.03~fb611687-r3",
       "type": "application",
       "licenses": [
         {
@@ -1102,7 +1102,7 @@
     },
     {
       "name": "snapshot-tool",
-      "version": "2026.10.18~907cf449-r1",
+      "version": "2026.11.28~b5f65a44-r1",
       "type": "application",
       "licenses": [
         {
@@ -1114,7 +1114,7 @@
     },
     {
       "name": "uboot-envtools",
-      "version": "2026.10-r2",
+      "version": "2026.10-r5",
       "type": "application",
       "licenses": [
         {
@@ -1131,7 +1131,7 @@
     },
     {
       "name": "umbim",
-      "version": "2025.10.04~2939b7d0-r1",
+      "version": "2025.10.04~2939b7d0-r2",
       "type": "application",
       "licenses": [
         {

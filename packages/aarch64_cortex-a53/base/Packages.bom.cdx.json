@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.4",
-  "serialNumber": "urn:uuid:fe214367-533b-5d8b-9f2b-c336f89be485",
+  "serialNumber": "urn:uuid:1b839c6b-ded0-5b96-9218-3d93796a783d",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-11-05T22:59:22Z"
+    "timestamp": "2026-12-04T10:58:09Z"
   },
   "components": [
     {
@@ -21,7 +21,7 @@
     },
     {
       "name": "airoha-en8811h-firmware",
-      "version": "20261019-r1",
+      "version": "20261124-r4",
       "type": "firmware"
     },
     {
@@ -38,12 +38,12 @@
     },
     {
       "name": "ar3k-firmware",
-      "version": "20261019-r1",
+      "version": "20261124-r4",
       "type": "firmware"
     },
     {
       "name": "ath9k-htc-firmware",
-      "version": "20261019-r1",
+      "version": "20261124-r4",
       "type": "firmware"
     },
     {
@@ -60,32 +60,32 @@
     },
     {
       "name": "bnx2-firmware",
-      "version": "20261019-r1",
+      "version": "20261124-r4",
       "type": "firmware"
     },
     {
       "name": "bnx2x-firmware",
-      "version": "20261019-r1",
+      "version": "20261124-r4",
       "type": "firmware"
     },
     {
       "name": "brcmfmac-firmware-usb",
-      "version": "20261019-r1",
+      "version": "20261124-r4",
       "type": "firmware"
     },
     {
       "name": "brcmfmac-nvram-43430-sdio",
-      "version": "20261019-r1",
+      "version": "20261124-r4",
       "type": "firmware"
     },
     {
       "name": "brcmfmac-nvram-43455-sdio",
-      "version": "20261019-r1",
+      "version": "20261124-r4",
       "type": "firmware"
     },
     {
       "name": "busybox",
-      "version": "1.38.0-r5",
+      "version": "1.38.0-r6",
       "cpe": "cpe:/a:busybox:busybox",
       "type": "application",
       "licenses": [
@@ -115,12 +115,12 @@
     },
     {
       "name": "carl9170-firmware",
-      "version": "20261019-r1",
+      "version": "20261124-r4",
       "type": "firmware"
     },
     {
       "name": "chat",
-      "version": "2.5.4-r7",
+      "version": "2.5.5-r2",
       "cpe": "cpe:/a:point-to-point_protocol_project:point-to-point_protocol",
       "type": "application",
       "licenses": [
@@ -143,7 +143,7 @@
     },
     {
       "name": "dnsmasq",
-      "version": "2.93-r12",
+      "version": "2.93-r16",
       "cpe": "cpe:/a:thekelleys:dnsmasq",
       "type": "application",
       "licenses": [
@@ -168,7 +168,7 @@
     },
     {
       "name": "e100-firmware",
-      "version": "20261019-r1",
+      "version": "20261124-r4",
       "type": "firmware"
     },
     {
@@ -186,7 +186,7 @@
     },
     {
       "name": "edgeport-firmware",
-      "version": "20261019-r1",
+      "version": "20261124-r4",
       "type": "firmware"
     },
     {
@@ -204,7 +204,7 @@
     },
     {
       "name": "firewall4",
-      "version": "2026.10.29~e6f600c4-r1",
+      "version": "2026.11.08~3722eadc-r1",
       "type": "application",
       "licenses": [
         {
@@ -216,7 +216,7 @@
     },
     {
       "name": "getrandom",
-      "version": "2025.10.30~6f78fa49-r1",
+      "version": "2026.11.15~b0635f42-r1",
       "type": "application",
       "licenses": [
         {
@@ -240,7 +240,7 @@
     },
     {
       "name": "hostapd-common",
-      "version": "2026.08.07~831364bf-r6",
+      "version": "2026.08.07~831364bf-r10",
       "cpe": "cpe:/a:w1.fi:hostapd",
       "type": "application",
       "licenses": [
@@ -291,7 +291,7 @@
     },
     {
       "name": "jshn",
-      "version": "2026.11.03~a396f38a-r1",
+      "version": "2026.11.27~18441876-r1",
       "type": "application",
       "licenses": [
         {
@@ -352,8 +352,8 @@
       ]
     },
     {
-      "name": "libblobmsg-json20261103",
-      "version": "2026.11.03~a396f38a-r1",
+      "name": "libblobmsg-json20261127",
+      "version": "2026.11.27~18441876-r1",
       "type": "library",
       "licenses": [
         {
@@ -388,7 +388,7 @@
     },
     {
       "name": "libbz2-1.0",
-      "version": "1.0.8-r1",
+      "version": "1.0.8-r2",
       "cpe": "cpe:/a:bzip:bzip2",
       "type": "library",
       "licenses": [
@@ -527,8 +527,8 @@
       ]
     },
     {
-      "name": "libjson-script20261103",
-      "version": "2026.11.03~a396f38a-r1",
+      "name": "libjson-script20261127",
+      "version": "2026.11.27~18441876-r1",
       "type": "application",
       "licenses": [
         {
@@ -540,7 +540,7 @@
     },
     {
       "name": "libmbedtls21",
-      "version": "3.6.7-r1",
+      "version": "3.6.8-r2",
       "cpe": "cpe:/a:arm:mbed_tls",
       "type": "library",
       "licenses": [
@@ -751,8 +751,8 @@
       "type": "library"
     },
     {
-      "name": "libubox20261103",
-      "version": "2026.11.03~a396f38a-r1",
+      "name": "libubox20261127",
+      "version": "2026.11.27~18441876-r1",
       "type": "library",
       "licenses": [
         {
@@ -763,8 +763,8 @@
       ]
     },
     {
-      "name": "libubus20261028",
-      "version": "2026.10.28~db20eff5-r1",
+      "name": "libubus20261123",
+      "version": "2026.11.23~faa929a7-r1",
       "type": "library",
       "licenses": [
         {
@@ -788,7 +788,7 @@
     },
     {
       "name": "libuclient20201210",
-      "version": "2026.06.07~daad21fa-r1",
+      "version": "2026.11.27~bdfafcd6-r1",
       "type": "library",
       "licenses": [
         {
@@ -871,7 +871,7 @@
     },
     {
       "name": "logd",
-      "version": "2025.10.30~6f78fa49-r1",
+      "version": "2026.11.15~b0635f42-r1",
       "type": "application",
       "licenses": [
         {
@@ -896,7 +896,7 @@
     },
     {
       "name": "mt7601u-firmware",
-      "version": "20261019-r1",
+      "version": "20261124-r4",
       "type": "firmware"
     },
     {
@@ -913,22 +913,22 @@
     },
     {
       "name": "mwifiex-pcie-firmware",
-      "version": "20261019-r1",
+      "version": "20261124-r4",
       "type": "firmware"
     },
     {
       "name": "mwifiex-sdio-firmware",
-      "version": "20261019-r1",
+      "version": "20261124-r4",
       "type": "firmware"
     },
     {
       "name": "mwl8k-firmware",
-      "version": "20261019-r1",
+      "version": "20261124-r4",
       "type": "firmware"
     },
     {
       "name": "netifd",
-      "version": "2026.10.28~a1e39a45-r1",
+      "version": "2026.11.23~bd6f4d48-r1",
       "type": "application",
       "licenses": [
         {
@@ -965,7 +965,7 @@
     },
     {
       "name": "odhcp6c",
-      "version": "2026.06.27~10a52220-r4",
+      "version": "2026.06.27~10a52220-r5",
       "type": "application",
       "licenses": [
         {
@@ -977,7 +977,7 @@
     },
     {
       "name": "odhcpd-ipv6only",
-      "version": "2026.10.28~26aa64a0-r1",
+      "version": "2026.11.28~bbba3f7c-r1",
       "type": "application",
       "licenses": [
         {
@@ -1014,7 +1014,7 @@
     },
     {
       "name": "ppp",
-      "version": "2.5.4-r7",
+      "version": "2.5.5-r2",
       "cpe": "cpe:/a:point-to-point_protocol_project:point-to-point_protocol",
       "type": "application",
       "licenses": [
@@ -1027,7 +1027,7 @@
     },
     {
       "name": "ppp-mod-pppoe",
-      "version": "2.5.4-r7",
+      "version": "2.5.5-r2",
       "cpe": "cpe:/a:point-to-point_protocol_project:point-to-point_protocol",
       "type": "application",
       "licenses": [
@@ -1052,7 +1052,7 @@
     },
     {
       "name": "procd",
-      "version": "2026.11.03~fb611687-r1",
+      "version": "2026.11.03~fb611687-r3",
       "type": "application",
       "licenses": [
         {
@@ -1064,7 +1064,7 @@
     },
     {
       "name": "procd-seccomp",
-      "version": "2026.11.03~fb611687-r1",
+      "version": "2026.11.03~fb611687-r3",
       "type": "application",
       "licenses": [
         {
@@ -1076,12 +1076,12 @@
     },
     {
       "name": "r8152-firmware",
-      "version": "20261019-r1",
+      "version": "20261124-r4",
       "type": "firmware"
     },
     {
       "name": "r8169-firmware",
-      "version": "20261019-r1",
+      "version": "20261124-r4",
       "type": "firmware"
     },
     {
@@ -1122,122 +1122,122 @@
     },
     {
       "name": "rs9113-firmware",
-      "version": "20261019-r1",
+      "version": "20261124-r4",
       "type": "firmware"
     },
     {
       "name": "rt2800-pci-firmware",
-      "version": "20261019-r1",
+      "version": "20261124-r4",
       "type": "firmware"
     },
     {
       "name": "rt2800-usb-firmware",
-      "version": "20261019-r1",
+      "version": "20261124-r4",
       "type": "firmware"
     },
     {
       "name": "rt61-pci-firmware",
-      "version": "20261019-r1",
+      "version": "20261124-r4",
       "type": "firmware"
     },
     {
       "name": "rt73-usb-firmware",
-      "version": "20261019-r1",
+      "version": "20261124-r4",
       "type": "firmware"
     },
     {
       "name": "rtl8192ce-firmware",
-      "version": "20261019-r1",
+      "version": "20261124-r4",
       "type": "firmware"
     },
     {
       "name": "rtl8192cu-firmware",
-      "version": "20261019-r1",
+      "version": "20261124-r4",
       "type": "firmware"
     },
     {
       "name": "rtl8192de-firmware",
-      "version": "20261019-r1",
+      "version": "20261124-r4",
       "type": "firmware"
     },
     {
       "name": "rtl8192du-firmware",
-      "version": "20261019-r1",
+      "version": "20261124-r4",
       "type": "firmware"
     },
     {
       "name": "rtl8192se-firmware",
-      "version": "20261019-r1",
+      "version": "20261124-r4",
       "type": "firmware"
     },
     {
       "name": "rtl8723be-firmware",
-      "version": "20261019-r1",
+      "version": "20261124-r4",
       "type": "firmware"
     },
     {
       "name": "rtl8723de-firmware",
-      "version": "20261019-r1",
+      "version": "20261124-r4",
       "type": "firmware"
     },
     {
       "name": "rtl8812a-firmware",
-      "version": "20261019-r1",
+      "version": "20261124-r4",
       "type": "firmware"
     },
     {
       "name": "rtl8814a-firmware",
-      "version": "20261019-r1",
+      "version": "20261124-r4",
       "type": "firmware"
     },
     {
       "name": "rtl8821a-firmware",
-      "version": "20261019-r1",
+      "version": "20261124-r4",
       "type": "firmware"
     },
     {
       "name": "rtl8821ae-firmware",
-      "version": "20261019-r1",
+      "version": "20261124-r4",
       "type": "firmware"
     },
     {
       "name": "rtl8821ce-firmware",
-      "version": "20261019-r1",
+      "version": "20261124-r4",
       "type": "firmware"
     },
     {
       "name": "rtl8822be-firmware",
-      "version": "20261019-r1",
+      "version": "20261124-r4",
       "type": "firmware"
     },
     {
       "name": "rtl8822ce-firmware",
-      "version": "20261019-r1",
+      "version": "20261124-r4",
       "type": "firmware"
     },
     {
       "name": "rtl8851be-firmware",
-      "version": "20261019-r1",
+      "version": "20261124-r4",
       "type": "firmware"
     },
     {
       "name": "rtl8852ae-firmware",
-      "version": "20261019-r1",
+      "version": "20261124-r4",
       "type": "firmware"
     },
     {
       "name": "rtl8852be-firmware",
-      "version": "20261019-r1",
+      "version": "20261124-r4",
       "type": "firmware"
     },
     {
       "name": "rtl8852ce-firmware",
-      "version": "20261019-r1",
+      "version": "20261124-r4",
       "type": "firmware"
     },
     {
       "name": "rtl8922ae-firmware",
-      "version": "20261019-r1",
+      "version": "20261124-r4",
       "type": "firmware"
     },
     {
@@ -1280,7 +1280,7 @@
     },
     {
       "name": "ubox",
-      "version": "2025.10.30~6f78fa49-r1",
+      "version": "2026.11.15~b0635f42-r1",
       "type": "application",
       "licenses": [
         {
@@ -1292,7 +1292,7 @@
     },
     {
       "name": "ubus",
-      "version": "2026.10.28~db20eff5-r1",
+      "version": "2026.11.23~faa929a7-r1",
       "type": "application",
       "licenses": [
         {
@@ -1304,7 +1304,7 @@
     },
     {
       "name": "ubusd",
-      "version": "2026.10.28~db20eff5-r1",
+      "version": "2026.11.23~faa929a7-r1",
       "type": "application",
       "licenses": [
         {
@@ -1328,7 +1328,7 @@
     },
     {
       "name": "uclient-fetch",
-      "version": "2026.06.07~daad21fa-r1",
+      "version": "2026.11.27~bdfafcd6-r1",
       "type": "application",
       "licenses": [
         {
@@ -1424,7 +1424,7 @@
     },
     {
       "name": "ucode-mod-uclient",
-      "version": "2026.06.07~daad21fa-r1",
+      "version": "2026.11.27~bdfafcd6-r1",
       "type": "application",
       "licenses": [
         {
@@ -1471,6 +1471,18 @@
       ]
     },
     {
+      "name": "ustp",
+      "version": "2026.10.28~1be05eb1-r1",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0"
+          }
+        }
+      ]
+    },
+    {
       "name": "video-support",
       "version": "3",
       "type": "application",
@@ -1484,7 +1496,7 @@
     },
     {
       "name": "wifi-scripts",
-      "version": "1.0-r4",
+      "version": "1.0-r6",
       "type": "application",
       "licenses": [
         {
@@ -1496,7 +1508,7 @@
     },
     {
       "name": "wil6210-firmware",
-      "version": "20261019-r1",
+      "version": "20261124-r4",
       "type": "firmware"
     },
     {
@@ -1513,17 +1525,17 @@
     },
     {
       "name": "wl12xx-firmware",
-      "version": "20261019-r1",
+      "version": "20261124-r4",
       "type": "firmware"
     },
     {
       "name": "wl18xx-firmware",
-      "version": "20261019-r1",
+      "version": "20261124-r4",
       "type": "firmware"
     },
     {
       "name": "wpad-basic-mbedtls",
-      "version": "2026.08.07~831364bf-r6",
+      "version": "2026.08.07~831364bf-r10",
       "cpe": "cpe:/a:w1.fi:hostapd",
       "type": "application",
       "licenses": [
