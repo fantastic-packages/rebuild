@@ -1,0 +1,992 @@
+Package: arptables-nft
+Version: 1.8.10-r3
+Depends: kmod-arptables, kmod-nft-arp, libc, xtables-nft
+Provides: arptables=1.8.10-r3, arptables-nft-any
+Source: feeds/base/network/utils/iptables
+License: GPL-2.0
+URL: https://netfilter.org/
+Architecture: aarch64_generic
+Installed-Size: 8685
+Description: ARP firewall administration tool nft
+
+Package: atm-aread
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Provides: atm-aread-any
+Source: feeds/base/network/utils/linux-atm
+License: GPL-2.0+
+URL: http://linux-atm.sourceforge.net/
+Architecture: aarch64_generic
+Installed-Size: 8170
+Description: Linux ATM tool aread.
+
+Package: atm-atmaddr
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Provides: atm-atmaddr-any
+Source: feeds/base/network/utils/linux-atm
+License: GPL-2.0+
+URL: http://linux-atm.sourceforge.net/
+Architecture: aarch64_generic
+Installed-Size: 8173
+Description: Linux ATM tool atmaddr.
+
+Package: atm-atmdiag
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Provides: atm-atmdiag-any
+Source: feeds/base/network/utils/linux-atm
+License: GPL-2.0+
+URL: http://linux-atm.sourceforge.net/
+Architecture: aarch64_generic
+Installed-Size: 4122
+Description: Linux ATM tool atmdiag.
+
+Package: atm-atmdump
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Provides: atm-atmdump-any
+Source: feeds/base/network/utils/linux-atm
+License: GPL-2.0+
+URL: http://linux-atm.sourceforge.net/
+Architecture: aarch64_generic
+Installed-Size: 8218
+Description: Linux ATM tool atmdump.
+
+Package: atm-atmloop
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Provides: atm-atmloop-any
+Source: feeds/base/network/utils/linux-atm
+License: GPL-2.0+
+URL: http://linux-atm.sourceforge.net/
+Architecture: aarch64_generic
+Installed-Size: 8173
+Description: Linux ATM tool atmloop.
+
+Package: atm-atmsigd
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Provides: atm-atmsigd-any
+Source: feeds/base/network/utils/linux-atm
+License: GPL-2.0+
+URL: http://linux-atm.sourceforge.net/
+Architecture: aarch64_generic
+Installed-Size: 237123
+Description: Linux ATM tool atmsigd.
+
+Package: atm-atmswitch
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Provides: atm-atmswitch-any
+Source: feeds/base/network/utils/linux-atm
+License: GPL-2.0+
+URL: http://linux-atm.sourceforge.net/
+Architecture: aarch64_generic
+Installed-Size: 8174
+Description: Linux ATM tool atmswitch.
+
+Package: atm-atmtcp
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Provides: atm-atmtcp-any
+Source: feeds/base/network/utils/linux-atm
+License: GPL-2.0+
+URL: http://linux-atm.sourceforge.net/
+Architecture: aarch64_generic
+Installed-Size: 20612
+Description: Linux ATM tool atmtcp.
+
+Package: atm-awrite
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Provides: atm-awrite-any
+Source: feeds/base/network/utils/linux-atm
+License: GPL-2.0+
+URL: http://linux-atm.sourceforge.net/
+Architecture: aarch64_generic
+Installed-Size: 8171
+Description: Linux ATM tool awrite.
+
+Package: atm-bus
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Provides: atm-bus-any
+Source: feeds/base/network/utils/linux-atm
+License: GPL-2.0+
+URL: http://linux-atm.sourceforge.net/
+Architecture: aarch64_generic
+Installed-Size: 45327
+Description: Linux ATM tool bus.
+
+Package: atm-debug-tools
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Provides: atm-debug-tools-any
+Source: feeds/base/network/utils/linux-atm
+License: GPL-2.0+
+URL: http://linux-atm.sourceforge.net/
+Architecture: aarch64_generic
+Installed-Size: 730565
+Description: This package contains the Linux ATM debugging tools.
+
+Package: atm-diagnostics
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Provides: atm-diagnostics-any
+Source: feeds/base/network/utils/linux-atm
+License: GPL-2.0+
+URL: http://linux-atm.sourceforge.net/
+Architecture: aarch64_generic
+Installed-Size: 28681
+Description: This package contains the Linux ATM diagnostics.
+
+Package: atm-esi
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Provides: atm-esi-any
+Source: feeds/base/network/utils/linux-atm
+License: GPL-2.0+
+URL: http://linux-atm.sourceforge.net/
+Architecture: aarch64_generic
+Installed-Size: 8169
+Description: Linux ATM tool esi.
+
+Package: atm-ilmid
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Provides: atm-ilmid-any
+Source: feeds/base/network/utils/linux-atm
+License: GPL-2.0+
+URL: http://linux-atm.sourceforge.net/
+Architecture: aarch64_generic
+Installed-Size: 63225
+Description: Linux ATM tool ilmid.
+
+Package: atm-ilmidiag
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Provides: atm-ilmidiag-any
+Source: feeds/base/network/utils/linux-atm
+License: GPL-2.0+
+URL: http://linux-atm.sourceforge.net/
+Architecture: aarch64_generic
+Installed-Size: 8174
+Description: Linux ATM tool ilmidiag.
+
+Package: atm-lecs
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Provides: atm-lecs-any
+Source: feeds/base/network/utils/linux-atm
+License: GPL-2.0+
+URL: http://linux-atm.sourceforge.net/
+Architecture: aarch64_generic
+Installed-Size: 24608
+Description: Linux ATM tool lecs.
+
+Package: atm-les
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Provides: atm-les-any
+Source: feeds/base/network/utils/linux-atm
+License: GPL-2.0+
+URL: http://linux-atm.sourceforge.net/
+Architecture: aarch64_generic
+Installed-Size: 53967
+Description: Linux ATM tool les.
+
+Package: atm-mpcd
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Provides: atm-mpcd-any
+Source: feeds/base/network/utils/linux-atm
+License: GPL-2.0+
+URL: http://linux-atm.sourceforge.net/
+Architecture: aarch64_generic
+Installed-Size: 32799
+Description: Linux ATM tool mpcd.
+
+Package: atm-saaldump
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Provides: atm-saaldump-any
+Source: feeds/base/network/utils/linux-atm
+License: GPL-2.0+
+URL: http://linux-atm.sourceforge.net/
+Architecture: aarch64_generic
+Installed-Size: 95949
+Description: Linux ATM tool saaldump.
+
+Package: atm-sonetdiag
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Provides: atm-sonetdiag-any
+Source: feeds/base/network/utils/linux-atm
+License: GPL-2.0+
+URL: http://linux-atm.sourceforge.net/
+Architecture: aarch64_generic
+Installed-Size: 8340
+Description: Linux ATM tool sonetdiag.
+
+Package: atm-svc_recv
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Provides: atm-svc_recv-any
+Source: feeds/base/network/utils/linux-atm
+License: GPL-2.0+
+URL: http://linux-atm.sourceforge.net/
+Architecture: aarch64_generic
+Installed-Size: 8173
+Description: Linux ATM tool svc_recv.
+
+Package: atm-svc_send
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Provides: atm-svc_send-any
+Source: feeds/base/network/utils/linux-atm
+License: GPL-2.0+
+URL: http://linux-atm.sourceforge.net/
+Architecture: aarch64_generic
+Installed-Size: 8173
+Description: Linux ATM tool svc_send.
+
+Package: atm-tools
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Provides: atm-tools-any
+Source: feeds/base/network/utils/linux-atm
+License: GPL-2.0+
+URL: http://linux-atm.sourceforge.net/
+Architecture: aarch64_generic
+Installed-Size: 45097
+Description: This package contains the Linux ATM tools.
+
+Package: atm-ttcp_atm
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Provides: atm-ttcp_atm-any
+Source: feeds/base/network/utils/linux-atm
+License: GPL-2.0+
+URL: http://linux-atm.sourceforge.net/
+Architecture: aarch64_generic
+Installed-Size: 17616
+Description: Linux ATM tool ttcp_atm.
+
+Package: atm-zeppelin
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Provides: atm-zeppelin-any
+Source: feeds/base/network/utils/linux-atm
+License: GPL-2.0+
+URL: http://linux-atm.sourceforge.net/
+Architecture: aarch64_generic
+Installed-Size: 45109
+Description: Linux ATM tool zeppelin.
+
+Package: base-files
+Version: 1~be3d18fc70
+Depends: busybox, fstools, fwtool, jsonfilter, libc, netifd, openwrt-keyring, procd, procd-seccomp, usign
+Provides: base-files-any
+Source: feeds/base/base-files
+License: GPL-2.0
+URL: http://openwrt.org/
+Architecture: aarch64_generic
+Installed-Size: 174549
+Description: This package contains a base filesystem and system scripts for OpenWrt.
+
+Package: block-mount
+Version: 2026.05.23~16718b6e-r1
+Depends: libblobmsg-json20260213, libc, libjson-c5, libubox20260213, libuci20250120, ubox
+Provides: block-mount-any
+Source: feeds/base/system/fstools
+License: GPL-2.0
+Maintainer: John Crispin <john@phrozen.org>
+Architecture: aarch64_generic
+Installed-Size: 58198
+Description: Block device mounting and checking
+
+Package: blockd
+Version: 2026.05.23~16718b6e-r1
+Depends: block-mount, fstools, kmod-fs-autofs4, libblobmsg-json20260213, libc, libjson-c5, libubus20251202
+Provides: blockd-any
+Source: feeds/base/system/fstools
+License: GPL-2.0
+Maintainer: John Crispin <john@phrozen.org>
+Architecture: aarch64_generic
+Installed-Size: 17086
+Description: Block device automounting
+
+Package: br2684ctl
+Version: 2.5.2-r8
+Depends: libc, linux-atm
+Provides: br2684ctl-any
+Source: feeds/base/network/utils/linux-atm
+License: GPL-2.0+
+URL: http://linux-atm.sourceforge.net/
+Architecture: aarch64_generic
+Installed-Size: 14293
+Description: Support for AAL5 encapsulation (RFC-1483/RFC-2684) over ATM.
+
+Package: comgt
+Version: 0.32-r37
+Depends: chat, libc
+Provides: comgt-any
+Source: feeds/base/network/utils/comgt
+License: GPL-2.0+
+URL: http://manpages.ubuntu.com/manpages/trusty/man1/comgt.1.html
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 52249
+Description: comgt is a scripting language interpreter useful for establishing communications on serial lines and through PCMCIA modems as well as GPRS and 3G datacards.
+
+Package: comgt-directip
+Version: 0.32-r37
+Depends: comgt, kmod-usb-net, kmod-usb-net-sierrawireless, kmod-usb-serial, kmod-usb-serial-sierrawireless, libc
+Provides: comgt-directip-any
+Source: feeds/base/network/utils/comgt
+License: GPL-2.0+
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 4341
+Description: Sierra Wireless Direct-IP support
+
+Package: comgt-ncm
+Version: 0.32-r37
+Depends: comgt, kmod-usb-net-huawei-cdc-ncm, kmod-usb-serial-option, libc, wwan
+Provides: comgt-ncm-any
+Source: feeds/base/network/utils/comgt
+License: GPL-2.0+
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 12045
+Description: NCM 3G/4G Support
+
+Package: dropbear
+Version: 2026.95-r2
+Depends: libc
+Provides: dropbear-any
+Source: feeds/base/network/services/dropbear
+License: MIT
+URL: https://matt.ucc.asn.au/dropbear/
+Architecture: aarch64_generic
+Installed-Size: 253898
+Description: A small SSH2 server/client designed for small memory environments.
+
+Package: dropbearconvert
+Version: 2026.95-r2
+Depends: libc
+Provides: dropbearconvert-any
+Source: feeds/base/network/services/dropbear
+License: MIT
+URL: https://matt.ucc.asn.au/dropbear/
+Architecture: aarch64_generic
+Installed-Size: 82107
+Description: Utility for converting SSH keys
+
+Package: ebtables-nft
+Version: 1.8.10-r3
+Depends: kmod-ebtables, kmod-nft-bridge, libc, xtables-nft
+Provides: ebtables=1.8.10-r3, ebtables-nft-any
+Source: feeds/base/network/utils/iptables
+License: GPL-2.0
+URL: https://netfilter.org/
+Architecture: aarch64_generic
+Installed-Size: 113575
+Description: Bridge firewall administration tool nft
+
+Package: fstools
+Version: 2026.05.23~16718b6e-r1
+Depends: libc, ubox
+Provides: fstools-any
+Source: feeds/base/system/fstools
+License: GPL-2.0
+Maintainer: John Crispin <john@phrozen.org>
+Architecture: aarch64_generic
+Installed-Size: 57864
+Description: OpenWrt filesystem tools
+
+Package: fwtool
+Version: 2025.10.03~04cd252e-r1
+Depends: libc
+Provides: fwtool-any
+Source: feeds/base/system/fwtool
+License: GPL-2.0
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 8220
+Description: Utility for appending and extracting firmware metadata and signatures
+
+Package: ip6tables-extra
+Version: 1.8.10-r3
+Depends: kmod-ip6tables-extra, libc, libxtables12
+Provides: ip6tables-extra-any
+Source: feeds/base/network/utils/iptables
+License: GPL-2.0
+URL: https://netfilter.org/
+Architecture: aarch64_generic
+Installed-Size: 54459
+Description: iptables header matching modules for IPv6
+
+Package: ip6tables-mod-nat
+Version: 1.8.10-r3
+Depends: kmod-ipt-nat6, libc, libxtables12
+Provides: ip6tables-mod-nat-any
+Source: feeds/base/network/utils/iptables
+License: GPL-2.0
+URL: https://netfilter.org/
+Architecture: aarch64_generic
+Installed-Size: 8552
+Description: iptables extensions for IPv6-NAT targets.
+
+Package: ip6tables-nft
+Version: 1.8.10-r3
+Depends: kmod-ip6tables, libc, xtables-nft
+Provides: ip6tables=1.8.10-r3, ip6tables-nft-any
+Source: feeds/base/network/utils/iptables
+License: GPL-2.0
+URL: https://netfilter.org/
+Architecture: aarch64_generic
+Installed-Size: 447
+Description: Extra ip6tables nftables nft binaries. ip6tables-nft ip6tables-nft-restore ip6tables-nft-save ip6tables-translate ip6tables-restore-translate
+
+Package: ip6tables-zz-legacy
+Version: 1.8.10-r3
+Depends: kmod-ip6tables, libc, xtables-legacy
+Provides: ip6tables=1.8.10-r3, ip6tables-legacy=1.8.10-r3, ip6tables-zz-legacy-any
+Source: feeds/base/network/utils/iptables
+License: GPL-2.0
+URL: https://netfilter.org/
+Architecture: aarch64_generic
+Installed-Size: 368
+Description: IPv6 firewall administration tool
+
+Package: iptables-mod-checksum
+Version: 1.8.10-r3
+Depends: kmod-ipt-checksum, libc, libxtables12
+Provides: iptables-mod-checksum-any
+Source: feeds/base/network/utils/iptables
+License: GPL-2.0
+URL: https://netfilter.org/
+Architecture: aarch64_generic
+Installed-Size: 4278
+Description: iptables extension for the CHECKSUM calculation target
+
+Package: iptables-mod-cluster
+Version: 1.8.10-r3
+Depends: kmod-ipt-cluster, libc, libxtables12
+Provides: iptables-mod-cluster-any
+Source: feeds/base/network/utils/iptables
+License: GPL-2.0
+URL: https://netfilter.org/
+Architecture: aarch64_generic
+Installed-Size: 8381
+Description: iptables extensions for matching cluster. Netfilter (IPv4/IPv6) module for matching cluster This option allows you to build work-load-sharing clusters of network servers/stateful firewalls without having a dedicated load-balancing router/server/switch. Basically, this match returns true when the packet must be handled by this cluster node. Thus, all nodes see all packets and this match decides which node handles what packets. The work-load sharing algorithm is based on source address hashing. This module is usable for ipv4 and ipv6. If you select it, it enables kmod-ipt-cluster. see `iptables -m cluster --help` for more information.
+
+Package: iptables-mod-conntrack-extra
+Version: 1.8.10-r3
+Depends: kmod-ipt-conntrack-extra, libc, libxtables12
+Provides: iptables-mod-conntrack-extra-any
+Source: feeds/base/network/utils/iptables
+License: GPL-2.0
+URL: https://netfilter.org/
+Architecture: aarch64_generic
+Installed-Size: 52034
+Description: Extra iptables extensions for connection tracking. Matches: - connbytes - connlimit - connmark - recent - helper Targets: - CONNMARK
+
+Package: iptables-mod-extra
+Version: 1.8.10-r3
+Depends: kmod-ipt-extra, libc, libxtables12
+Provides: iptables-mod-extra-any
+Source: feeds/base/network/utils/iptables
+License: GPL-2.0
+URL: https://netfilter.org/
+Architecture: aarch64_generic
+Installed-Size: 42861
+Description: Other extra iptables extensions. Matches: - addrtype - condition - owner - pkttype - quota
+
+Package: iptables-mod-filter
+Version: 1.8.10-r3
+Depends: kmod-ipt-filter, libc, libxtables12
+Provides: iptables-mod-filter-any
+Source: feeds/base/network/utils/iptables
+License: GPL-2.0
+URL: https://netfilter.org/
+Architecture: aarch64_generic
+Installed-Size: 17125
+Description: iptables extensions for packet content inspection. Includes support for: Matches: - string - bpf
+
+Package: iptables-mod-hashlimit
+Version: 1.8.10-r3
+Depends: kmod-ipt-hashlimit, libc, libxtables12
+Provides: iptables-mod-hashlimit-any
+Source: feeds/base/network/utils/iptables
+License: GPL-2.0
+URL: https://netfilter.org/
+Architecture: aarch64_generic
+Installed-Size: 26023
+Description: iptables extensions for hashlimit matching Matches: - hashlimit
+
+Package: iptables-mod-ipopt
+Version: 1.8.10-r3
+Depends: kmod-ipt-ipopt, libc, libxtables12
+Provides: iptables-mod-ipopt-any
+Source: feeds/base/network/utils/iptables
+License: GPL-2.0
+URL: https://netfilter.org/
+Architecture: aarch64_generic
+Installed-Size: 85486
+Description: iptables extensions for matching/changing IP packet options. Matches: - dscp - ecn - length - statistic - tcpmss - unclean - hl Targets: - DSCP - CLASSIFY - ECN - HL
+
+Package: iptables-mod-iprange
+Version: 1.8.10-r3
+Depends: kmod-ipt-iprange, libc, libxtables12
+Provides: iptables-mod-iprange-any
+Source: feeds/base/network/utils/iptables
+License: GPL-2.0
+URL: https://netfilter.org/
+Architecture: aarch64_generic
+Installed-Size: 12861
+Description: iptables extensions for matching ip ranges. Matches: - iprange
+
+Package: iptables-mod-ipsec
+Version: 1.8.10-r3
+Depends: kmod-ipt-ipsec, libc, libxtables12
+Provides: iptables-mod-ipsec-any
+Source: feeds/base/network/utils/iptables
+License: GPL-2.0
+URL: https://netfilter.org/
+Architecture: aarch64_generic
+Installed-Size: 21230
+Description: iptables extensions for matching ipsec traffic. Matches: - ah - esp - policy
+
+Package: iptables-mod-led
+Version: 1.8.10-r3
+Depends: kmod-ipt-led, libc, libxtables12
+Provides: iptables-mod-led-any
+Source: feeds/base/network/utils/iptables
+License: GPL-2.0
+URL: https://netfilter.org/
+Architecture: aarch64_generic
+Installed-Size: 8369
+Description: iptables extension for triggering a LED. Targets: - LED
+
+Package: iptables-mod-nat-extra
+Version: 1.8.10-r3
+Depends: kmod-ipt-nat-extra, libc, libxtables12
+Provides: iptables-mod-nat-extra-any
+Source: feeds/base/network/utils/iptables
+License: GPL-2.0
+URL: https://netfilter.org/
+Architecture: aarch64_generic
+Installed-Size: 8555
+Description: iptables extensions for extra NAT targets. Targets: - MIRROR - NETMAP
+
+Package: iptables-mod-nflog
+Version: 1.8.10-r3
+Depends: kmod-ipt-nflog, kmod-nfnetlink-log, libc, libxtables12
+Provides: iptables-mod-nflog-any
+Source: feeds/base/network/utils/iptables
+License: GPL-2.0
+URL: https://netfilter.org/
+Architecture: aarch64_generic
+Installed-Size: 8386
+Description: iptables extension for user-space logging via NFNETLINK. Includes: - libxt_NFLOG
+
+Package: iptables-mod-nfqueue
+Version: 1.8.10-r3
+Depends: kmod-ipt-nfqueue, kmod-nfnetlink-queue, libc, libxtables12
+Provides: iptables-mod-nfqueue-any
+Source: feeds/base/network/utils/iptables
+License: GPL-2.0
+URL: https://netfilter.org/
+Architecture: aarch64_generic
+Installed-Size: 8981
+Description: iptables extension for user-space queuing via NFNETLINK. Includes: - libxt_NFQUEUE
+
+Package: iptables-mod-physdev
+Version: 1.8.10-r3
+Depends: kmod-ipt-physdev, libc, libxtables12
+Provides: iptables-mod-physdev-any
+Source: feeds/base/network/utils/iptables
+License: GPL-2.0
+URL: https://netfilter.org/
+Architecture: aarch64_generic
+Installed-Size: 8373
+Description: The iptables physdev match.
+
+Package: iptables-mod-rpfilter
+Version: 1.8.10-r3
+Depends: kmod-ipt-rpfilter, libc, libxtables12
+Provides: iptables-mod-rpfilter-any
+Source: feeds/base/network/utils/iptables
+License: GPL-2.0
+URL: https://netfilter.org/
+Architecture: aarch64_generic
+Installed-Size: 4286
+Description: iptables extensions for reverse path filter test on a packet Matches: - rpfilter
+
+Package: iptables-mod-socket
+Version: 1.8.10-r3
+Depends: kmod-ipt-socket, libc, libxtables12
+Provides: iptables-mod-socket-any
+Source: feeds/base/network/utils/iptables
+License: GPL-2.0
+URL: https://netfilter.org/
+Architecture: aarch64_generic
+Installed-Size: 8948
+Description: Socket match iptables extensions. Matches: - socket
+
+Package: iptables-mod-tee
+Version: 1.8.10-r3
+Depends: kmod-ipt-tee, libc, libxtables12
+Provides: iptables-mod-tee-any
+Source: feeds/base/network/utils/iptables
+License: GPL-2.0
+URL: https://netfilter.org/
+Architecture: aarch64_generic
+Installed-Size: 8577
+Description: TEE iptables extensions. Targets: - TEE
+
+Package: iptables-mod-tproxy
+Version: 1.8.10-r3
+Depends: kmod-ipt-tproxy, libc, libxtables12
+Provides: iptables-mod-tproxy-any
+Source: feeds/base/network/utils/iptables
+License: GPL-2.0
+URL: https://netfilter.org/
+Architecture: aarch64_generic
+Installed-Size: 8772
+Description: Transparent proxy iptables extensions. Targets: - TPROXY
+
+Package: iptables-mod-trace
+Version: 1.8.10-r3
+Depends: kmod-ipt-debug, libc, libxtables12
+Provides: iptables-mod-trace-any
+Source: feeds/base/network/utils/iptables
+License: GPL-2.0
+URL: https://netfilter.org/
+Architecture: aarch64_generic
+Installed-Size: 4283
+Description: iptables extension for TRACE target Includes: - libxt_TRACE
+
+Package: iptables-mod-u32
+Version: 1.8.10-r3
+Depends: kmod-ipt-u32, libc, libxtables12
+Provides: iptables-mod-u32-any
+Source: feeds/base/network/utils/iptables
+License: GPL-2.0
+URL: https://netfilter.org/
+Architecture: aarch64_generic
+Installed-Size: 8369
+Description: U32 iptables extensions. Matches: - u32
+
+Package: iptables-nft
+Version: 1.8.10-r3
+Depends: kmod-ipt-core, libc, xtables-nft
+Provides: iptables=1.8.10-r3, iptables-nft-any
+Source: feeds/base/network/utils/iptables
+License: GPL-2.0
+URL: https://netfilter.org/
+Architecture: aarch64_generic
+Installed-Size: 438
+Description: Extra iptables nftables nft binaries. iptables-nft iptables-nft-restore iptables-nft-save iptables-translate iptables-restore-translate
+
+Package: iptables-zz-legacy
+Version: 1.8.10-r3
+Depends: libc, xtables-legacy
+Provides: iptables=1.8.10-r3, iptables-legacy=1.8.10-r3, iptables-zz-legacy-any
+Source: feeds/base/network/utils/iptables
+License: GPL-2.0
+URL: https://netfilter.org/
+Architecture: aarch64_generic
+Installed-Size: 361
+Description: IP firewall administration tool. Matches: - icmp - tcp - udp - comment - conntrack - limit - mac - mark - multiport - set - state - time Targets: - ACCEPT - CT - DNAT - DROP - REJECT - FLOWOFFLOAD - LOG - MARK - MASQUERADE - REDIRECT - SET - SNAT - TCPMSS Tables: - filter - mangle - nat - raw
+
+Package: jool-tools-netfilter
+Version: 4.1.15-r1
+Depends: ethtool, kmod-jool-netfilter, libc, libnl-genl200, libnl200
+Provides: jool-tools-netfilter-any
+Source: feeds/packages/net/jool
+License: GPL-2.0-only
+URL: https://nicmx.github.io/Jool/
+Architecture: aarch64_generic
+Installed-Size: 400768
+Description: Jool is an Open Source SIIT and NAT64 for Linux. This package provides the userspace control programs for Jool.
+
+Package: kernel
+Version: 6.12.122~c3caf6ae01584362486f92c33524604b-r1
+Depends: libc
+Provides: kernel-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+URL: http://www.kernel.org/
+Architecture: aarch64_generic
+Installed-Size: 18512
+Description: Virtual kernel package
+
+Package: kselftests-bpf
+Version: 6.12.122-r1
+Depends: libc, libelf1, libpcap1, libpthread, librt, zlib
+Provides: kselftests-bpf-any
+Source: feeds/base/devel/kselftests-bpf
+URL: http://www.kernel.org
+Maintainer: Tony Ambardar <itugrok@yahoo.com>
+Architecture: aarch64_generic
+Installed-Size: 19458474
+Description: kselftests-bpf is the Linux kernel BPF test suite
+
+Package: libatomic1
+Version: 14.3.0-r5
+Depends: libgcc1
+Provides: libatomic, libatomic-any
+Source: feeds/base/libs/toolchain
+License: GPL-3.0-with-GCC-exception
+URL: http://gcc.gnu.org/
+ABIVersion: 1
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 65583
+Description: Atomic support library
+
+Package: libc
+Version: 1.2.5-r5
+Depends: libgcc1
+Provides: libc-any
+Source: feeds/base/libs/toolchain
+License: GPL-3.0-with-GCC-exception
+URL: http://www.musl-libc.org/
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 590904
+Description: C library
+
+Package: libgcc1
+Version: 14.3.0-r5
+Provides: libgcc, libgcc-any
+Source: feeds/base/libs/toolchain
+License: GPL-3.0-with-GCC-exception
+URL: http://gcc.gnu.org/
+ABIVersion: 1
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 131107
+Description: GCC support library
+
+Package: libip4tc2
+Version: 1.8.10-r3
+Depends: libc
+Provides: libip4tc, libip4tc-any
+Source: feeds/base/network/utils/iptables
+License: GPL-2.0
+URL: https://netfilter.org/
+ABIVersion: 2
+Architecture: aarch64_generic
+Installed-Size: 25156
+Description: IPv4 firewall - shared libiptc library
+
+Package: libip6tc2
+Version: 1.8.10-r3
+Depends: libc
+Provides: libip6tc, libip6tc-any
+Source: feeds/base/network/utils/iptables
+License: GPL-2.0
+URL: https://netfilter.org/
+ABIVersion: 2
+Architecture: aarch64_generic
+Installed-Size: 25156
+Description: IPv6 firewall - shared libiptc library
+
+Package: libiptext-nft0
+Version: 1.8.10-r3
+Depends: libc, libxtables12
+Provides: libiptext-nft, libiptext-nft-any
+Source: feeds/base/network/utils/iptables
+License: GPL-2.0
+URL: https://netfilter.org/
+ABIVersion: 0
+Architecture: aarch64_generic
+Installed-Size: 12497
+Description: IPv4/IPv6 firewall - shared libiptext nft library
+
+Package: libiptext0
+Version: 1.8.10-r3
+Depends: libc, libxtables12
+Provides: libiptext, libiptext-any
+Source: feeds/base/network/utils/iptables
+License: GPL-2.0
+URL: https://netfilter.org/
+ABIVersion: 0
+Architecture: aarch64_generic
+Installed-Size: 107257
+Description: IPv4 firewall - shared libiptext library
+
+Package: libiptext6-0
+Version: 1.8.10-r3
+Depends: libc, libxtables12
+Provides: libiptext6, libiptext6-any
+Source: feeds/base/network/utils/iptables
+License: GPL-2.0
+URL: https://netfilter.org/
+ABIVersion: -0
+Architecture: aarch64_generic
+Installed-Size: 12665
+Description: IPv6 firewall - shared libiptext library
+
+Package: libpthread
+Version: 1.2.5-r5
+Depends: libgcc1
+Provides: libpthread-any
+Source: feeds/base/libs/toolchain
+License: GPL-3.0-with-GCC-exception
+URL: http://www.musl-libc.org/
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 1
+Description: POSIX thread library
+
+Package: librt
+Version: 1.2.5-r5
+Depends: libpthread
+Provides: librt-any
+Source: feeds/base/libs/toolchain
+License: GPL-3.0-with-GCC-exception
+URL: http://www.musl-libc.org/
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 1
+Description: POSIX.1b RealTime extension library
+
+Package: libstdcpp6
+Version: 14.3.0-r5
+Provides: libstdcpp, libstdcpp-any
+Source: feeds/base/libs/toolchain
+License: GPL-3.0-with-GCC-exception
+URL: http://gcc.gnu.org/
+ABIVersion: 6
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 2097632
+Description: GNU Standard C++ Library v3
+
+Package: libxtables12
+Version: 1.8.10-r3
+Depends: libc
+Provides: libxtables, libxtables-any
+Source: feeds/base/network/utils/iptables
+License: GPL-2.0
+URL: https://netfilter.org/
+ABIVersion: 12
+Architecture: aarch64_generic
+Installed-Size: 53316
+Description: IPv4/IPv6 firewall - shared xtables library
+
+Package: linux-atm
+Version: 2.5.2-r8
+Depends: libc
+Provides: linux-atm-any
+Source: feeds/base/network/utils/linux-atm
+License: GPL-2.0+
+URL: http://linux-atm.sourceforge.net/
+Architecture: aarch64_generic
+Installed-Size: 37142
+Description: This package contains a library for accessing the Linux ATM subsystem.
+
+Package: mtd
+Version: 27
+Depends: libc, libubox20260213
+Provides: mtd-any
+Source: feeds/base/system/mtd
+License: GPL-2.0+
+Architecture: aarch64_generic
+Installed-Size: 24614
+Description: This package contains an utility useful to upgrade from other firmware or older OpenWrt releases.
+
+Package: perf
+Version: 6.12.122-r7
+Depends: libbfd, libc, libdw1, libelf1, libopcodes, libpthread, librt, libtraceevent0, objdump
+Provides: perf-any
+Source: feeds/base/devel/perf
+URL: http://www.kernel.org
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 4827121
+Description: perf is the Linux performance monitoring tool
+
+Package: qosify
+Version: 2024.09.20~1501e093-r1
+Depends: kmod-ifb, kmod-sched-bpf, kmod-sched-cake, libbpf1, libc, libnl-tiny1, libubox20260213, libubus20251202, tc
+Provides: qosify-any
+Source: feeds/base/network/config/qosify
+License: GPL-2.0
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 67559
+Description: A simple QoS solution based eBPF + CAKE
+
+Package: snapshot-tool
+Version: 2026.05.23~16718b6e-r1
+Depends: fstools, libc, libubox20260213
+Provides: snapshot-tool-any
+Source: feeds/base/system/fstools
+License: GPL-2.0
+Maintainer: John Crispin <john@phrozen.org>
+Architecture: aarch64_generic
+Installed-Size: 9849
+Description: rootfs snapshoting tool
+
+Package: uboot-envtools
+Version: 2025.10-r2
+Depends: libc
+Provides: uboot-envtools-any
+Source: feeds/base/boot/uboot-tools
+License: GPL-2.0 GPL-2.0+
+URL: http://www.denx.de/wiki/U-Boot
+Architecture: aarch64_generic
+Installed-Size: 33491
+Description: This package includes tools to read and modify U-Boot bootloader environment.
+
+Package: umbim
+Version: 2025.10.04~2939b7d0-r2
+Depends: kmod-usb-net, kmod-usb-net-cdc-mbim, libc, libubox20260213, wwan
+Provides: umbim-any
+Source: feeds/base/network/utils/umbim
+License: GPL-2.0
+Maintainer: John Crispin <john@phrozen.org>
+Architecture: aarch64_generic
+Installed-Size: 42565
+Description: umbim is a command line tool for controlling mobile broadband modems using the MBIM-protocol.
+
+Package: uqmi
+Version: 2025.07.30~7914da43-r2
+Depends: kmod-usb-net, kmod-usb-net-qmi-wwan, libblobmsg-json20260213, libc, libubox20260213, wwan
+Provides: uqmi-any
+Source: feeds/base/network/utils/uqmi
+License: GPL-2.0
+Maintainer: Matti Laakso <malaakso@elisanet.fi>
+Architecture: aarch64_generic
+Installed-Size: 158292
+Description: uqmi is a command line tool for controlling mobile broadband modems using the QMI-protocol.
+
+Package: xtables-legacy
+Version: 1.8.10-r3
+Depends: kmod-ipt-core, libc, libip4tc2, libip6tc2, libiptext0, libiptext6-0, libxtables12
+Provides: xtables-legacy-any
+Source: feeds/base/network/utils/iptables
+License: GPL-2.0
+URL: https://netfilter.org/
+Architecture: aarch64_generic
+Installed-Size: 64048
+Description: IP firewall administration tool
+
+Package: xtables-nft
+Version: 1.8.10-r3
+Depends: kmod-nft-compat, libc, libiptext-nft0, libiptext0, libiptext6-0, libnftnl11
+Provides: xtables-nft-any
+Source: feeds/base/network/utils/iptables
+License: GPL-2.0
+URL: https://netfilter.org/
+Architecture: aarch64_generic
+Installed-Size: 185175
+Description: IP firewall administration tool nft
+
