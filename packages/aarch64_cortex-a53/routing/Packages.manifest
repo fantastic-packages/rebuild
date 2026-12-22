@@ -1,0 +1,12 @@
+Package: batctl-default
+Version: 2025.4-r4
+Depends: libc, libnl-tiny1, librt
+Provides: batctl=2025.4-r4, batctl-default-any
+Source: feeds/routing/batctl
+License: GPL-2.0-only ISC MIT
+URL: https://www.open-mesh.org/
+Maintainer: Simon Wunderlich <sw@simonwunderlich.de>
+Architecture: aarch64_cortex-a53
+Installed-Size: 109934
+Description: batctl is a more intuitive management utility for B.A.T.M.A.N.-Advanced. It is an easier method for configuring batman-adv and provides some additional tools for debugging as well. This package builds version 2025.4 of the user space utility. Standard subcommands for configuration and online debugging are enabled.
+
