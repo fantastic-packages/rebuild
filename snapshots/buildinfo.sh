@@ -32,14 +32,15 @@ set_config CONFIG_BUILD_LOG y
 
 # no toolchain make
 set_config CONFIG_MAKE_TOOLCHAIN null
+set_config CONFIG_IB y
 set_config CONFIG_SDK y
 set_config CONFIG_SDK_LLVM_BPF y
-set_config CONFIG_IB y
 
 # use pre-built llvm
-#set_config CONFIG_BPF_TOOLCHAIN_PREBUILT y
-#set_config CONFIG_BPF_TOOLCHAIN_BUILD_LLVM null
-#set_config CONFIG_USE_LLVM_BUILD null
+set_config DEVEL y
+set_config CONFIG_BPF_TOOLCHAIN_PREBUILT null
+set_config CONFIG_BPF_TOOLCHAIN_BUILD_LLVM y
+set_config CONFIG_USE_LLVM_BUILD y
 
 # add bpf-bft support
 set_config CONFIG_KERNEL_DEBUG_KERNEL y # einet-ebpf
