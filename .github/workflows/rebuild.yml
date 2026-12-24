@@ -370,6 +370,7 @@ jobs:
           git add targets/${{ inputs.board }}/${{ inputs.subtarget}}/sha256sums
           #git commit -m "Upload packages"
           #git push
+          #
           pushd targets/${{ inputs.board }}/${{ inputs.subtarget}}
           if [ $(wc -c *-imagebuilder-*.* | awk '{print $1}') -gt $(( $SINGLE_FILE_LIMIT * 1024 ** 2 )) ]; then
             ibname=$(basename *-imagebuilder-*.*)
@@ -381,6 +382,7 @@ jobs:
           popd
           #git commit -m "Upload imagebuilder"
           #git push
+          #
           pushd targets/${{ inputs.board }}/${{ inputs.subtarget}}
           if [ $(wc -c *-sdk-*.* | awk '{print $1}') -gt $(( $SINGLE_FILE_LIMIT * 1024 ** 2 )) ]; then
             sdkname=$(basename *-sdk-*.*)
@@ -392,10 +394,24 @@ jobs:
           popd
           #git commit -m "Upload sdk"
           #git push
-          git commit -m "Upload packages imagebuilder sdk"
+          #
+          pushd targets/${{ inputs.board }}/${{ inputs.subtarget}}
+          if [ $(wc -c llvm-bpf-*.* | awk '{print $1}') -gt $(( $SINGLE_FILE_LIMIT * 1024 ** 2 )) ]; then
+            bpfname=$(basename llvm-bpf-*.*)
+            split -b ${SINGLE_FILE_LIMIT}m $bpfname ${bpfname}.
+            git add ${bpfname}.*
+          else
+            git add llvm-bpf-*.*
+          fi
+          popd
+          #git commit -m "Upload llvm-bpf"
+          #git push
+          #
+          git commit -m "Upload packages imagebuilder sdk llvm-bpf"
           git push
           rm -f targets/${{ inputs.board }}/${{ inputs.subtarget}}/${ibname}.*
           rm -f targets/${{ inputs.board }}/${{ inputs.subtarget}}/${sdkname}.*
+          rm -f targets/${{ inputs.board }}/${{ inputs.subtarget}}/${bpfname}.*
 
       - name: Upload artifact (All)
         if: ${{ steps.push_packages.outcome == 'success' }}
@@ -446,3 +462,11 @@ jobs:
           name: world-target-${{ env.OP_VERSION }}-${{ inputs.board }}-${{ inputs.subtarget }}-SDK
           path: |
             targets/${{ inputs.board }}/${{ inputs.subtarget }}/*-sdk-*.*
+
+      - name: Upload artifact (LLVM-BPF)
+        if: ${{ steps.push_packages.outcome == 'success' }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: world-target-${{ env.OP_VERSION }}-${{ inputs.board }}-${{ inputs.subtarget }}-LLVM_BPF
+          path: |
+            targets/${{ inputs.board }}/${{ inputs.subtarget }}/llvm-bpf-*.*
