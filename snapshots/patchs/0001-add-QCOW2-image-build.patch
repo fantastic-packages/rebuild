@@ -5,10 +5,10 @@
  3 files changed, 17 insertions(+), 1 deletion(-)
 
 diff --git a/config/Config-images.in b/config/Config-images.in
-index 7cc3225182e..89403253f77 100644
+index 36398422e22..694be3f618a 100644
 --- a/config/Config-images.in
 +++ b/config/Config-images.in
-@@ -291,6 +291,12 @@ menu "Target Images"
+@@ -292,6 +292,12 @@ menu "Target Images"
  		depends on TARGET_x86
  		depends on GRUB_IMAGES || GRUB_EFI_IMAGES
 
@@ -22,13 +22,13 @@ index 7cc3225182e..89403253f77 100644
  		bool "Build VirtualBox image files (VDI)"
  		depends on USES_VDI
 diff --git a/target/linux/armsr/image/Makefile b/target/linux/armsr/image/Makefile
-index 79173e67dac..011d30d19d9 100644
+index a3238fb591a..599e0333ee9 100644
 --- a/target/linux/armsr/image/Makefile
 +++ b/target/linux/armsr/image/Makefile
 @@ -75,6 +75,7 @@ define Device/efi-default
-   IMAGE/rootfs.img.gz := append-rootfs | pad-to $(ROOTFS_PARTSIZE) | gzip
+   IMAGE/rootfs.img.gz := append-rootfs | pad-to $(ROOTFS_PARTSIZE) | libdeflate-gzip
    IMAGE/combined-efi.img := grub-config efi | combined efi | grub-install efi | append-metadata
-   IMAGE/combined-efi.img.gz := grub-config efi | combined efi | grub-install efi | gzip | append-metadata
+   IMAGE/combined-efi.img.gz := grub-config efi | combined efi | grub-install efi | libdeflate-gzip | append-metadata
 +  IMAGE/combined-efi.qcow2 := grub-config efi | combined efi | grub-install efi | qemu-image qcow2
    IMAGE/combined-efi.vmdk := grub-config efi | combined efi | grub-install efi | qemu-image vmdk
   ifeq ($(CONFIG_TARGET_IMAGES_GZIP),y)
