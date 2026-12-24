@@ -185,12 +185,21 @@ jobs:
       - name: Initialize Environment
         shell: bash
         run: |
+          packages=(
+            build-essential bzip2 ccache curl file gawk gcc g++
+            genisoimage git git-core glibc-source gnupg gosu libdw-dev libelf-dev
+            libncurses-dev locales make pv pwgen python3 python3-venv python3-pip
+            python3-pyelftools python3-cryptography qemu-utils rsync signify-openbsd
+            subversion swig unzip wget zstd
+          )
+          #
+          if [[ "$(dpkg --print-architecture)" == amd64 ]]; then
+            packages+=(gcc-multilib g++-multilib)
+          fi
+          #
+          echo "Runner architecture: $(dpkg --print-architecture)"
           sudo apt update
-          sudo apt -y install build-essential bzip2 ccache curl file gawk g++ g++-multilib \
-          gcc gcc-multilib genisoimage git git-core glibc-source gnupg gosu libdw-dev libelf-dev \
-          libncurses-dev locales make pv pwgen python3 python3-venv python3-pip \
-          python3-pyelftools python3-cryptography qemu-utils rsync signify-openbsd \
-          subversion swig unzip wget zstd
+          sudo apt -y install "${packages[@]}"
 
       - name: Checkout
         uses: actions/checkout@v7
