@@ -1,0 +1,1828 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.4",
+  "serialNumber": "urn:uuid:02a73ba5-4491-5928-8a9e-c449fa0662fe",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-25T10:25:46Z"
+  },
+  "components": [
+    {
+      "name": "accel-support",
+      "version": "3",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ]
+    },
+    {
+      "name": "airoha-en8811h-firmware",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-LICENSE.airoha"
+          }
+        }
+      ]
+    },
+    {
+      "name": "amdgpu-firmware",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "expression": "LicenseRef-LICENSE.amdgpu AND LicenseRef-LICENSE.amdisp"
+        }
+      ]
+    },
+    {
+      "name": "apk-mbedtls",
+      "version": "3.0.10_git20261208-r1",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ]
+    },
+    {
+      "name": "ar3k-firmware",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "expression": "LicenseRef-LICENCE.atheros-firmware AND LicenseRef-LICENSE.QualcommAtheros-ar3k AND LicenseRef-LICENSE.QualcommAtheros-ath10k AND LicenseRef-LICENSE.qcom"
+        }
+      ]
+    },
+    {
+      "name": "ath9k-htc-firmware",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-LICENCE.open-ath9k-htc-firmware"
+          }
+        }
+      ]
+    },
+    {
+      "name": "audio-support",
+      "version": "3",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ]
+    },
+    {
+      "name": "bnx2-firmware",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-LICENCE.bnx2"
+          }
+        }
+      ]
+    },
+    {
+      "name": "bnx2x-firmware",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-LICENCE.bnx2x"
+          }
+        }
+      ]
+    },
+    {
+      "name": "brcmfmac-firmware-usb",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-LICENCE.broadcom-bcm43xx"
+          }
+        }
+      ]
+    },
+    {
+      "name": "busybox",
+      "version": "1.38.0-r8",
+      "cpe": "cpe:/a:busybox:busybox",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "ca-bundle",
+      "version": "20261130-r1",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        },
+        {
+          "license": {
+            "name": "MPL-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "carl9170-firmware",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ]
+    },
+    {
+      "name": "chat",
+      "version": "2.5.5-r2",
+      "cpe": "cpe:/a:point-to-point_protocol_project:point-to-point_protocol",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-4-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dnsmasq",
+      "version": "2.93-r28",
+      "cpe": "cpe:/a:thekelleys:dnsmasq",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dvb-support",
+      "version": "3",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ]
+    },
+    {
+      "name": "e100-firmware",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "name": "e2fsprogs",
+      "version": "1.47.4-r1",
+      "cpe": "cpe:/a:e2fsprogs_project:e2fsprogs",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "edgeport-firmware",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ]
+    },
+    {
+      "name": "ethtool",
+      "version": "7.2-r1",
+      "cpe": "cpe:/a:kernel:ethtool",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "firewall4",
+      "version": "2026.12.23~59a9db83-r1",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "name": "getrandom",
+      "version": "2026.12.12~e3465c53-r1",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "hidraw-support",
+      "version": "3",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ]
+    },
+    {
+      "name": "i915-firmware-dmc",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-LICENSE.i915"
+          }
+        }
+      ]
+    },
+    {
+      "name": "input-support",
+      "version": "3",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ]
+    },
+    {
+      "name": "ivpu-firmware",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-LICENSE.intel-vpu"
+          }
+        }
+      ]
+    },
+    {
+      "name": "iw",
+      "version": "6.17-r3",
+      "cpe": "cpe:/a:kernel:iw",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "jansson4",
+      "version": "2.15.1-r1",
+      "cpe": "cpe:/a:jansson_project:jansson",
+      "type": "library",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "name": "jshn",
+      "version": "2026.11.27~18441876-r1",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "name": "jsonfilter",
+      "version": "2026.03.16~b9034210-r1",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "name": "kvm-support",
+      "version": "3",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ]
+    },
+    {
+      "name": "libbfd",
+      "version": "2.46.0-r1",
+      "cpe": "cpe:/a:gnu:binutils",
+      "type": "library",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-3.0+"
+          }
+        }
+      ]
+    },
+    {
+      "name": "libblkid1",
+      "version": "2.42.4-r1",
+      "cpe": "cpe:/a:kernel:util-linux",
+      "type": "library",
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ]
+    },
+    {
+      "name": "libblobmsg-json20261127",
+      "version": "2026.11.27~18441876-r1",
+      "type": "library",
+      "licenses": [
+        {
+          "license": {
+            "name": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "name": "libbpf1",
+      "version": "1.8.0-r1",
+      "cpe": "cpe:/a:libbpf_project:libbpf",
+      "type": "library",
+      "licenses": [
+        {
+          "expression": "LGPL-2.1 OR BSD-2-Clause"
+        }
+      ]
+    },
+    {
+      "name": "libbz2-1.0",
+      "version": "1.0.8-r2",
+      "cpe": "cpe:/a:bzip:bzip2",
+      "type": "library",
+      "licenses": [
+        {
+          "license": {
+            "name": "bzip2-1.0.8"
+          }
+        }
+      ]
+    },
+    {
+      "name": "libcomerr0",
+      "version": "1.47.4-r1",
+      "cpe": "cpe:/a:e2fsprogs_project:e2fsprogs",
+      "type": "library",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "libctf",
+      "version": "2.46.0-r1",
+      "cpe": "cpe:/a:gnu:binutils",
+      "type": "library",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-3.0+"
+          }
+        }
+      ]
+    },
+    {
+      "name": "libdw1",
+      "version": "0.197-r2",
+      "cpe": "cpe:/a:elfutils_project:elfutils",
+      "type": "library",
+      "licenses": [
+        {
+          "expression": "GPL-2.0-or-later OR LGPL-3.0-or-later"
+        }
+      ]
+    },
+    {
+      "name": "libe2p2",
+      "version": "1.47.4-r1",
+      "cpe": "cpe:/a:e2fsprogs_project:e2fsprogs",
+      "type": "library",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "libelf1",
+      "version": "0.197-r2",
+      "cpe": "cpe:/a:elfutils_project:elfutils",
+      "type": "library",
+      "licenses": [
+        {
+          "expression": "GPL-2.0-or-later OR LGPL-3.0-or-later"
+        }
+      ]
+    },
+    {
+      "name": "libext2fs2",
+      "version": "1.47.4-r1",
+      "cpe": "cpe:/a:e2fsprogs_project:e2fsprogs",
+      "type": "library",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "libf2fs11",
+      "version": "1.17.0-r2",
+      "cpe": "cpe:/a:f2fs-tools_project:f2fs-tools",
+      "type": "library",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ]
+    },
+    {
+      "name": "libjson-c5",
+      "version": "0.19-r3",
+      "cpe": "cpe:/a:json-c:json-c",
+      "type": "library",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "name": "libjson-script20261127",
+      "version": "2026.11.27~18441876-r1",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "name": "libmbedtls21",
+      "version": "3.6.8-r2",
+      "cpe": "cpe:/a:arm:mbed_tls",
+      "type": "library",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ]
+    },
+    {
+      "name": "libmnl0",
+      "version": "1.0.5-r2",
+      "cpe": "cpe:/a:netfilter:libmnl",
+      "type": "library",
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1+"
+          }
+        }
+      ]
+    },
+    {
+      "name": "libnftnl11",
+      "version": "1.3.2-r1",
+      "cpe": "cpe:/a:netfilter:libnftnl",
+      "type": "library",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ]
+    },
+    {
+      "name": "libnl-cli200",
+      "version": "3.12.0-r2",
+      "cpe": "cpe:/a:libnl_project:libnl",
+      "type": "library",
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "libnl-core200",
+      "version": "3.12.0-r2",
+      "cpe": "cpe:/a:libnl_project:libnl",
+      "type": "library",
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "libnl-genl200",
+      "version": "3.12.0-r2",
+      "cpe": "cpe:/a:libnl_project:libnl",
+      "type": "library",
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "libnl-nf200",
+      "version": "3.12.0-r2",
+      "cpe": "cpe:/a:libnl_project:libnl",
+      "type": "library",
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "libnl-route200",
+      "version": "3.12.0-r2",
+      "cpe": "cpe:/a:libnl_project:libnl",
+      "type": "library",
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "libnl-tiny1",
+      "version": "2025.12.02~40493a65-r1",
+      "type": "library",
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "libnl200",
+      "version": "3.12.0-r2",
+      "cpe": "cpe:/a:libnl_project:libnl",
+      "type": "library",
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "libopcodes",
+      "version": "2.46.0-r1",
+      "cpe": "cpe:/a:gnu:binutils",
+      "type": "library",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-3.0+"
+          }
+        }
+      ]
+    },
+    {
+      "name": "libpcap1",
+      "version": "1.11.1-r1",
+      "cpe": "cpe:/a:tcpdump:libpcap",
+      "type": "library",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "name": "libsmartcols1",
+      "version": "2.42.4-r1",
+      "cpe": "cpe:/a:kernel:util-linux",
+      "type": "library",
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ]
+    },
+    {
+      "name": "libss2",
+      "version": "1.47.4-r1",
+      "cpe": "cpe:/a:e2fsprogs_project:e2fsprogs",
+      "type": "library",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "libtraceevent0",
+      "version": "1.9.1-r1",
+      "type": "library"
+    },
+    {
+      "name": "libubox20261127",
+      "version": "2026.11.27~18441876-r1",
+      "type": "library",
+      "licenses": [
+        {
+          "license": {
+            "name": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "name": "libubus20261123",
+      "version": "2026.11.23~faa929a7-r1",
+      "type": "library",
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "libuci20250120",
+      "version": "2026.03.12~74f6277a-r1",
+      "type": "library",
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "libuclient20201210",
+      "version": "2026.12.14~33d346a8-r2",
+      "type": "library",
+      "licenses": [
+        {
+          "license": {
+            "name": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "name": "libucode20261009",
+      "version": "2026.12.13~fda347dd-r1",
+      "type": "library",
+      "licenses": [
+        {
+          "license": {
+            "name": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "name": "libudebug",
+      "version": "2026.09.25~6726e98a",
+      "type": "library",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "libustream-mbedtls20201210",
+      "version": "2026.12.16~56be6cb4-r1",
+      "type": "library",
+      "licenses": [
+        {
+          "license": {
+            "name": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "name": "libuuid1",
+      "version": "2.42.4-r1",
+      "cpe": "cpe:/a:kernel:util-linux",
+      "type": "library",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "name": "libxdp163",
+      "version": "1.6.3-r3",
+      "type": "library",
+      "licenses": [
+        {
+          "expression": "LGPL-2.1 OR BSD-2-Clause"
+        }
+      ]
+    },
+    {
+      "name": "logd",
+      "version": "2026.12.12~e3465c53-r1",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "mkf2fs",
+      "version": "1.17.0-r2",
+      "cpe": "cpe:/a:f2fs-tools_project:f2fs-tools",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ]
+    },
+    {
+      "name": "mt7601u-firmware",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-LICENCE.ralink-a-mediatek-company-firmware"
+          }
+        }
+      ]
+    },
+    {
+      "name": "musl-fts",
+      "version": "1.2.7-r1",
+      "type": "library",
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "mwifiex-pcie-firmware",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-LICENCE.NXP"
+          }
+        }
+      ]
+    },
+    {
+      "name": "mwifiex-sdio-firmware",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-LICENCE.NXP"
+          }
+        }
+      ]
+    },
+    {
+      "name": "mwl8k-firmware",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-LICENCE.Marvell"
+          }
+        }
+      ]
+    },
+    {
+      "name": "netifd",
+      "version": "2026.12.23~58202c3d-r1",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "nftables-json",
+      "version": "1.1.7-r1",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "objdump",
+      "version": "2.46.0-r1",
+      "cpe": "cpe:/a:gnu:binutils",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-3.0+"
+          }
+        }
+      ]
+    },
+    {
+      "name": "odhcp6c",
+      "version": "2026.12.11~3f071959-r1",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "odhcpd-ipv6only",
+      "version": "2026.12.06~2ff11d6b-r1",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "openwrt-keyring",
+      "version": "2025.12.10~f0670054-r1",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "partx-utils",
+      "version": "2.42.4-r1",
+      "cpe": "cpe:/a:kernel:util-linux",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ]
+    },
+    {
+      "name": "ppp",
+      "version": "2.5.5-r2",
+      "cpe": "cpe:/a:point-to-point_protocol_project:point-to-point_protocol",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-4-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "name": "ppp-mod-pppoe",
+      "version": "2.5.5-r2",
+      "cpe": "cpe:/a:point-to-point_protocol_project:point-to-point_protocol",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-4-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "name": "printer-support",
+      "version": "3",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ]
+    },
+    {
+      "name": "procd",
+      "version": "2026.12.14~e9c33ebe-r1",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "procd-seccomp",
+      "version": "2026.12.14~e9c33ebe-r1",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "r8152-firmware",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-LICENCE.rtlwifi-firmware.txt"
+          }
+        }
+      ]
+    },
+    {
+      "name": "r8169-firmware",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-LICENSE.r8169"
+          }
+        }
+      ]
+    },
+    {
+      "name": "radeon-firmware",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "expression": "LicenseRef-LICENSE.radeon AND MIT"
+        }
+      ]
+    },
+    {
+      "name": "rpcd",
+      "version": "2026.10.28~469d7852-r1",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "name": "rpcd-mod-file",
+      "version": "2026.10.28~469d7852-r1",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "name": "rpcd-mod-rpcsys",
+      "version": "2026.10.28~469d7852-r1",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "name": "rs9113-firmware",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-LICENSE.rsi"
+          }
+        }
+      ]
+    },
+    {
+      "name": "rt2800-pci-firmware",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-LICENCE.ralink-firmware.txt"
+          }
+        }
+      ]
+    },
+    {
+      "name": "rt2800-usb-firmware",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-LICENCE.ralink-firmware.txt"
+          }
+        }
+      ]
+    },
+    {
+      "name": "rt61-pci-firmware",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-LICENCE.ralink-firmware.txt"
+          }
+        }
+      ]
+    },
+    {
+      "name": "rt73-usb-firmware",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-LICENCE.ralink-firmware.txt"
+          }
+        }
+      ]
+    },
+    {
+      "name": "rtl8192ce-firmware",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-LICENCE.rtlwifi-firmware.txt"
+          }
+        }
+      ]
+    },
+    {
+      "name": "rtl8192cu-firmware",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-LICENCE.rtlwifi-firmware.txt"
+          }
+        }
+      ]
+    },
+    {
+      "name": "rtl8192de-firmware",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-LICENCE.rtlwifi-firmware.txt"
+          }
+        }
+      ]
+    },
+    {
+      "name": "rtl8192du-firmware",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-LICENCE.rtlwifi-firmware.txt"
+          }
+        }
+      ]
+    },
+    {
+      "name": "rtl8192se-firmware",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-LICENCE.rtlwifi-firmware.txt"
+          }
+        }
+      ]
+    },
+    {
+      "name": "rtl8723be-firmware",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-LICENCE.rtlwifi-firmware.txt"
+          }
+        }
+      ]
+    },
+    {
+      "name": "rtl8723de-firmware",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-LICENCE.rtlwifi-firmware.txt"
+          }
+        }
+      ]
+    },
+    {
+      "name": "rtl8812a-firmware",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-LICENCE.rtlwifi-firmware.txt"
+          }
+        }
+      ]
+    },
+    {
+      "name": "rtl8814a-firmware",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-LICENCE.rtlwifi-firmware.txt"
+          }
+        }
+      ]
+    },
+    {
+      "name": "rtl8821a-firmware",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-LICENCE.rtlwifi-firmware.txt"
+          }
+        }
+      ]
+    },
+    {
+      "name": "rtl8821ae-firmware",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-LICENCE.rtlwifi-firmware.txt"
+          }
+        }
+      ]
+    },
+    {
+      "name": "rtl8821ce-firmware",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-LICENCE.rtlwifi-firmware.txt"
+          }
+        }
+      ]
+    },
+    {
+      "name": "rtl8822be-firmware",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-LICENCE.rtlwifi-firmware.txt"
+          }
+        }
+      ]
+    },
+    {
+      "name": "rtl8822ce-firmware",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-LICENCE.rtlwifi-firmware.txt"
+          }
+        }
+      ]
+    },
+    {
+      "name": "rtl8851be-firmware",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-LICENCE.rtlwifi-firmware.txt"
+          }
+        }
+      ]
+    },
+    {
+      "name": "rtl8852ae-firmware",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-LICENCE.rtlwifi-firmware.txt"
+          }
+        }
+      ]
+    },
+    {
+      "name": "rtl8852be-firmware",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-LICENCE.rtlwifi-firmware.txt"
+          }
+        }
+      ]
+    },
+    {
+      "name": "rtl8852ce-firmware",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-LICENCE.rtlwifi-firmware.txt"
+          }
+        }
+      ]
+    },
+    {
+      "name": "rtl8922ae-firmware",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-LICENCE.rtlwifi-firmware.txt"
+          }
+        }
+      ]
+    },
+    {
+      "name": "scanner-support",
+      "version": "3",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ]
+    },
+    {
+      "name": "tc-tiny",
+      "version": "7.3.0-r1",
+      "cpe": "cpe:/a:iproute2_project:iproute2",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "ubox",
+      "version": "2026.12.12~e3465c53-r1",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "ubus",
+      "version": "2026.11.23~faa929a7-r1",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "ubusd",
+      "version": "2026.11.23~faa929a7-r1",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "uci",
+      "version": "2026.03.12~74f6277a-r1",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "uclient-fetch",
+      "version": "2026.12.14~33d346a8-r2",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "name": "ucode",
+      "version": "2026.12.13~fda347dd-r1",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "name": "ucode-mod-digest",
+      "version": "2026.12.13~fda347dd-r1",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "name": "ucode-mod-fs",
+      "version": "2026.12.13~fda347dd-r1",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "name": "ucode-mod-nl80211",
+      "version": "2026.12.13~fda347dd-r1",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "name": "ucode-mod-rtnl",
+      "version": "2026.12.13~fda347dd-r1",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "name": "ucode-mod-ubus",
+      "version": "2026.12.13~fda347dd-r1",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "name": "ucode-mod-uci",
+      "version": "2026.12.13~fda347dd-r1",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "name": "ucode-mod-uclient",
+      "version": "2026.12.14~33d346a8-r2",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "name": "ucode-mod-uloop",
+      "version": "2026.12.13~fda347dd-r1",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "name": "urandom-seed",
+      "version": "3",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ]
+    },
+    {
+      "name": "urngd",
+      "version": "2025.10.03~f17e33d9-r1",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0"
+          }
+        },
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "name": "usign",
+      "version": "2025.10.03~c4c72b1b-r1",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "name": "ustp",
+      "version": "2026.10.28~1be05eb1-r2",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "video-support",
+      "version": "3",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ]
+    },
+    {
+      "name": "wifi-scripts",
+      "version": "1.0-r12",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "wil6210-firmware",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-LICENSE.QualcommAtheros-ath10k"
+          }
+        }
+      ]
+    },
+    {
+      "name": "wireless-regdb",
+      "version": "2026.09.03-r1",
+      "type": "firmware",
+      "licenses": [
+        {
+          "license": {
+            "name": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "name": "wl12xx-firmware",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-LICENCE.ti-connectivity"
+          }
+        }
+      ]
+    },
+    {
+      "name": "wl18xx-firmware",
+      "version": "20261124-r7",
+      "type": "firmware",
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-LICENCE.ti-connectivity"
+          }
+        }
+      ]
+    },
+    {
+      "name": "wwan",
+      "version": "2019.04.29-r7",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "xdp-filter",
+      "version": "1.6.3-r3",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ]
+    },
+    {
+      "name": "xdp-loader",
+      "version": "1.6.3-r3",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ]
+    },
+    {
+      "name": "xdpdump",
+      "version": "1.6.3-r3",
+      "type": "application",
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ]
+    },
+    {
+      "name": "zlib",
+      "version": "2.3.3-r2",
+      "cpe": "cpe:/a:zlib-ng:zlib-ng",
+      "type": "library",
+      "licenses": [
+        {
+          "license": {
+            "name": "Zlib"
+          }
+        }
+      ]
+    }
+  ]
+}

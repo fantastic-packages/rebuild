@@ -1,0 +1,13 @@
+Package: batctl-default
+Version: 2026.4-r1
+Depends: libc, libnl-tiny1, librt
+Provides: batctl, batctl-default-any
+Source: feeds/packages/net/batctl
+License: GPL-2.0-only ISC MIT
+Section: net
+URL: https://www.open-mesh.org/
+Maintainer: Simon Wunderlich <sw@simonwunderlich.de>
+Architecture: x86_64
+Installed-Size: 110230
+Description: batctl is a more intuitive management utility for B.A.T.M.A.N.-Advanced. It is an easier method for configuring batman-adv and provides some additional tools for debugging as well. This package builds version 2026.4 of the user space utility. Standard subcommands for configuration and online debugging are enabled.
+
