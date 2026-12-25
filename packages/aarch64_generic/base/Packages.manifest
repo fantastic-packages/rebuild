@@ -1,0 +1,1957 @@
+Package: accel-support
+Version: 3
+Depends: libc, procd
+Provides: accel-support-any
+Source: feeds/base/system/hardware-support
+License: GPL-2.0-only
+Section: hardware
+Maintainer: Daniel Golle <daniel@makrotopia.org>
+Architecture: all
+Installed-Size: 413
+Description: Feature gate for GPU render and compute devices. Allocates the render group and installs the hotplug rules which put the DRM render, accel and kfd character devices into it.
+
+Package: airoha-en8811h-firmware
+Version: 20261124-r7
+Depends: libc
+Provides: airoha-en8811h-firmware-any
+Source: feeds/base/firmware/linux-firmware
+License: LicenseRef-LICENSE.airoha
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 147529
+Description: Airoha EN8811H 2.5G Ethernet PHY firmware
+
+Package: apk-mbedtls
+Version: 3.0.10_git20261208-r1
+Depends: libc, libmbedtls21, libuclient20201210, zlib
+Provides: apk=3.0.10_git20261208-r1, apk-mbedtls-any
+Source: feeds/base/system/apk
+License: GPL-2.0-only
+Section: base
+URL: https://gitlab.alpinelinux.org/alpine/apk-tools.git
+Maintainer: Paul Spooren <mail@aparcar.org>
+Architecture: aarch64_generic
+Installed-Size: 243748
+Description: apk package manager (mbedtls)
+
+Package: ar3k-firmware
+Version: 20261124-r7
+Depends: libc
+Provides: ar3k-firmware-any
+Source: feeds/base/firmware/linux-firmware
+License: LicenseRef-LICENCE.atheros-firmware AND LicenseRef-LICENSE.QualcommAtheros-ar3k AND LicenseRef-LICENSE.QualcommAtheros-ath10k AND LicenseRef-LICENSE.qcom
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 1539954
+Description: Firmware for Qualcomm/Atheros AR3011/AR3012 Bluetooth ICs
+
+Package: ath9k-htc-firmware
+Version: 20261124-r7
+Depends: libc
+Provides: ath9k-htc-firmware-any
+Source: feeds/base/firmware/linux-firmware
+License: LicenseRef-LICENCE.open-ath9k-htc-firmware
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 123904
+Description: Firmware for Qualcomm/Atheros AR9271/AR7010 USB WiFi adapters
+
+Package: audio-support
+Version: 3
+Depends: libc, procd
+Provides: audio-support-any
+Source: feeds/base/system/hardware-support
+License: GPL-2.0-only
+Section: hardware
+Maintainer: Daniel Golle <daniel@makrotopia.org>
+Architecture: all
+Installed-Size: 576
+Description: Feature gate for audio devices. Allocates the audio, audio-capture and midi groups and installs the hotplug rules which put the ALSA character devices into them. Kernel modules exposing audio devices and userspace using those groups depend on this package.
+
+Package: blkdiscard
+Version: 2.42.4-r1
+Depends: libblkid1, libc
+Provides: blkdiscard-any
+Source: feeds/base/utils/util-linux
+License: GPL-2.0-or-later
+Section: utils
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+CPE-ID: cpe:/a:kernel:util-linux
+Architecture: aarch64_generic
+Installed-Size: 28702
+Description: The blkdiscard is used to discard device sectors. This is useful for solid-state drivers (SSDs) and thinly-provisioned storage. Unlike fstrim, this command is used directly on the block device.
+
+Package: bnx2-firmware
+Version: 20261124-r7
+Depends: libc
+Provides: bnx2-firmware-any
+Source: feeds/base/firmware/linux-firmware
+License: LicenseRef-LICENCE.bnx2
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 215355
+Description: Broadcom BCM5706/5708/5709/5716 firmware
+
+Package: bnx2x-firmware
+Version: 20261124-r7
+Depends: libc
+Provides: bnx2x-firmware-any
+Source: feeds/base/firmware/linux-firmware
+License: LicenseRef-LICENCE.bnx2x
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 2685425
+Description: =QLogic 5771x/578xx firmware
+
+Package: brcmfmac-firmware-4356-sdio
+Version: 20261124-r7
+Depends: libc
+Provides: brcmfmac-firmware-4356-sdio-any, cypress-firmware-4356-sdio=20261124-r7
+Source: feeds/base/firmware/linux-firmware
+License: LicenseRef-LICENCE.cypress
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 586184
+Description: Broadcom BCM4356 FullMac SDIO firmware
+
+Package: brcmfmac-firmware-usb
+Version: 20261124-r7
+Depends: libc
+Provides: brcmfmac-firmware-usb-any
+Source: feeds/base/firmware/linux-firmware
+License: LicenseRef-LICENCE.broadcom-bcm43xx
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 745547
+Description: Broadcom BCM43xx fullmac USB firmware
+
+Package: brcmfmac-nvram-4356-sdio
+Version: 20261124-r7
+Depends: libc
+Provides: brcmfmac-nvram-4356-sdio-any
+Source: feeds/base/firmware/linux-firmware
+License: GPL-2.0-only
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 2722
+Description: Broadcom BCM4356 SDIO NVRAM
+
+Package: busybox
+Version: 1.38.0-r8
+Depends: libc
+Provides: busybox-any
+Source: feeds/base/utils/busybox
+License: GPL-2.0
+Section: base
+URL: https://busybox.net/
+CPE-ID: cpe:/a:busybox:busybox
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 433054
+Description: The Swiss Army Knife of embedded Linux. It slices, it dices, it makes Julian Fries.
+
+Package: ca-bundle
+Version: 20261130-r1
+Depends: libc
+Provides: ca-bundle-any, ca-certificates-any, ca-certs
+Source: feeds/base/system/ca-certificates
+License: GPL-2.0-or-later MPL-2.0
+Section: base
+Architecture: all
+Installed-Size: 178726
+Description: System CA certificates as a bundle
+
+Package: carl9170-firmware
+Version: 20261124-r7
+Depends: libc
+Provides: carl9170-firmware-any
+Source: feeds/base/firmware/linux-firmware
+License: GPL-2.0-or-later
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 13416
+Description: Firmware for Qualcomm/Atheros AR9170 USB WiFi adapters
+
+Package: chat
+Version: 2.5.5-r2
+Depends: libc
+Provides: chat-any
+Source: feeds/base/network/services/ppp
+License: BSD-4-Clause
+Section: net
+URL: https://ppp.samba.org/
+CPE-ID: cpe:/a:point-to-point_protocol_project:point-to-point_protocol
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 20516
+Description: This package contains an utility to establish conversation with other PPP servers (via a modem).
+
+Package: dnsmasq
+Version: 2.93-r28
+Depends: libc, libubus20261123
+Provides: dnsmasq-any
+Source: feeds/base/network/services/dnsmasq
+License: GPL-2.0
+Section: net
+URL: http://www.thekelleys.org.uk/dnsmasq/
+CPE-ID: cpe:/a:thekelleys:dnsmasq
+Architecture: aarch64_generic
+Installed-Size: 331954
+Description: It is intended to provide coupled DNS and DHCP service to a LAN.
+
+Package: dvb-support
+Version: 3
+Depends: libc, procd
+Provides: dvb-support-any
+Source: feeds/base/system/hardware-support
+License: GPL-2.0-only
+Section: hardware
+Maintainer: Daniel Golle <daniel@makrotopia.org>
+Architecture: all
+Installed-Size: 174
+Description: Feature gate for DVB devices. Allocates the dvb group and installs the hotplug rules which put the DVB adapter character devices into it.
+
+Package: e100-firmware
+Version: 20261124-r7
+Depends: libc
+Provides: e100-firmware-any
+Source: feeds/base/firmware/linux-firmware
+License: BSD-3-Clause
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 1722
+Description: Firmware for Intel e100 PCI 10/100 Ethernet chipsets
+
+Package: e2fsprogs
+Version: 1.47.4-r1
+Depends: libc, libe2p2, libext2fs2, libuuid1
+Provides: e2fsprogs-any
+Source: feeds/base/utils/e2fsprogs
+License: GPL-2.0
+Section: utils
+URL: https://e2fsprogs.sourceforge.net/
+CPE-ID: cpe:/a:e2fsprogs_project:e2fsprogs
+Architecture: aarch64_generic
+Installed-Size: 417104
+Description: This package contains essential ext2 filesystem utilities which consists of e2fsck, mke2fs and most of the other core ext2 filesystem utilities.
+
+Package: edgeport-firmware
+Version: 20261124-r7
+Depends: libc
+Provides: edgeport-firmware-any
+Source: feeds/base/firmware/linux-firmware
+License: GPL-2.0-or-later
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 49082
+Description: USB Inside Out Edgeport Serial Driver firmware
+
+Package: ethtool
+Version: 7.2-r1
+Depends: libc
+Provides: ethtool-any
+Source: feeds/base/network/utils/ethtool
+License: GPL-2.0
+Section: net
+URL: https://www.kernel.org/pub/software/network/ethtool/
+CPE-ID: cpe:/a:kernel:ethtool
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 98629
+Description: ethtool is a small utility for examining and tuning your ethernet-based network interface
+
+Package: firewall4
+Version: 2026.12.23~59a9db83-r1
+Depends: kmod-nft-core, kmod-nft-fib, kmod-nft-nat, kmod-nft-offload, libc, nftables-json, ucode>=2022.03.22, ucode-mod-fs, ucode-mod-ubus, ucode-mod-uci
+Provides: firewall4-any, uci-firewall=2026.12.23~59a9db83-r1
+Source: feeds/base/network/config/firewall4
+License: ISC
+Section: net
+Architecture: aarch64_generic
+Installed-Size: 151227
+Description: This package provides an nftables-based implementation of the UCI firewall sharing the same configuration format.
+
+Package: getrandom
+Version: 2026.12.12~e3465c53-r1
+Depends: libc
+Provides: getrandom-any
+Source: feeds/base/system/ubox
+License: GPL-2.0
+Section: base
+Maintainer: John Crispin <john@phrozen.org>
+Architecture: aarch64_generic
+Installed-Size: 4078
+Description: OpenWrt getrandom system helper
+
+Package: hidraw-support
+Version: 3
+Depends: libc, procd
+Provides: hidraw-support-any
+Source: feeds/base/system/hardware-support
+License: GPL-2.0-only
+Section: hardware
+Maintainer: Daniel Golle <daniel@makrotopia.org>
+Architecture: all
+Installed-Size: 189
+Description: Feature gate for raw HID devices. Allocates the hidraw group and installs the hotplug rules which put the hidraw character devices into it. These are the HID devices a driver hands to userspace whole, such as a UPS, a relay board or a programmable keypad, as opposed to the evdev nodes covered by input-support.
+
+Package: hostapd-common
+Version: 2026.12.03~96e58eab-r5
+Depends: libc
+Provides: hostapd-common-any
+Source: feeds/base/network/services/hostapd
+License: BSD-3-Clause
+Section: net
+CPE-ID: cpe:/a:w1.fi:hostapd
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 2344
+Description: hostapd/wpa_supplicant common support files
+
+Package: input-support
+Version: 3
+Depends: libc, procd
+Provides: input-support-any
+Source: feeds/base/system/hardware-support
+License: GPL-2.0-only
+Section: hardware
+Maintainer: Daniel Golle <daniel@makrotopia.org>
+Architecture: all
+Installed-Size: 184
+Description: Feature gate for input devices. Allocates the input group and installs the hotplug rules which put the evdev character devices into it. Kernel modules exposing input devices and userspace using the group depend on this package.
+
+Package: iw
+Version: 6.17-r3
+Depends: libc, libnl-tiny1
+Provides: iw-any
+Source: feeds/base/network/utils/iw
+License: GPL-2.0
+Section: net
+URL: https://wireless.docs.kernel.org/en/latest/en/users/documentation/iw.html
+CPE-ID: cpe:/a:kernel:iw
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 135976
+Description: cfg80211 interface configuration utility
+
+Package: iwlwifi-firmware-ax210
+Version: 20261124-r7
+Depends: libc
+Provides: iwlwifi-firmware-ax210-any
+Source: feeds/base/firmware/linux-firmware
+License: LicenseRef-LICENCE.iwlwifi-firmware
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 1734282
+Description: Intel AX210 firmware
+
+Package: jansson4
+Version: 2.15.1-r1
+Depends: libc
+Provides: jansson, jansson-any
+Source: feeds/base/libs/jansson
+License: MIT
+Section: libs
+URL: https://github.com/akheron/jansson
+ABIVersion: 4
+CPE-ID: cpe:/a:jansson_project:jansson
+Architecture: aarch64_generic
+Installed-Size: 73866
+Description: Jansson is a C library for encoding, decoding and manipulating JSON data
+
+Package: jshn
+Version: 2026.11.27~18441876-r1
+Depends: libblobmsg-json20261127, libc, libjson-c5, libubox20261127
+Provides: jshn-any
+Source: feeds/base/libs/libubox
+License: ISC
+Section: utils
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 19909
+Description: Library for parsing and generating JSON from shell scripts
+
+Package: jsonfilter
+Version: 2026.03.16~b9034210-r1
+Depends: libc, libjson-c5, libubox20261127
+Provides: jsonfilter-any
+Source: feeds/base/utils/jsonfilter
+License: ISC
+Section: base
+URL: https://git.openwrt.org/project/jsonpath.git
+Architecture: aarch64_generic
+Installed-Size: 24799
+Description: OpenWrt JSON filter utility
+
+Package: kvm-support
+Version: 3
+Depends: libc, procd
+Provides: kvm-support-any
+Source: feeds/base/system/hardware-support
+License: GPL-2.0-only
+Section: hardware
+Maintainer: Daniel Golle <daniel@makrotopia.org>
+Architecture: all
+Installed-Size: 172
+Description: Feature gate for hardware virtualisation. Allocates the kvm group and installs the hotplug rule which puts /dev/kvm into it.
+
+Package: libbfd
+Version: 2.46.0-r1
+Depends: libc, zlib
+Provides: libbfd-any
+Source: feeds/base/devel/binutils
+License: GPL-3.0+
+Section: libs
+CPE-ID: cpe:/a:gnu:binutils
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 1133013
+Description: libbfd
+
+Package: libblkid1
+Version: 2.42.4-r1
+Depends: libc, libuuid1
+Provides: libblkid, libblkid-any
+Source: feeds/base/utils/util-linux
+License: LGPL-2.1-or-later
+Section: libs
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+ABIVersion: 1
+CPE-ID: cpe:/a:kernel:util-linux
+Architecture: aarch64_generic
+Installed-Size: 312258
+Description: The libblkid library is used to identify block devices (disks) as to their content (e.g. filesystem type, partitions) as well as extracting additional information such as filesystem labels/volume names, partitions, unique identifiers/serial numbers...
+
+Package: libblobmsg-json20261127
+Version: 2026.11.27~18441876-r1
+Depends: libc, libjson-c5, libubox20261127
+Provides: libblobmsg-json, libblobmsg-json-any
+Source: feeds/base/libs/libubox
+License: ISC
+Section: libs
+ABIVersion: 20261127
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 12323
+Description: blobmsg <-> json conversion library
+
+Package: libbpf1
+Version: 1.8.0-r1
+Depends: libc, libelf1
+Provides: libbpf, libbpf-any
+Source: feeds/base/libs/libbpf
+License: LGPL-2.1 OR BSD-2-Clause
+Section: libs
+URL: https://www.kernel.org
+ABIVersion: 1
+CPE-ID: cpe:/a:libbpf_project:libbpf
+Maintainer: Tony Ambardar <itugrok@yahoo.com>
+Architecture: aarch64_generic
+Installed-Size: 397537
+Description: libbpf is a library for loading eBPF programs and reading and manipulating eBPF objects from user-space.
+
+Package: libbz2-1.0
+Version: 1.0.8-r2
+Depends: libc
+Provides: libbz2, libbz2-any
+Source: feeds/base/utils/bzip2
+License: bzip2-1.0.8
+Section: libs
+URL: https://sourceware.org/bzip2/
+ABIVersion: -1.0
+CPE-ID: cpe:/a:bzip:bzip2
+Maintainer: Steven Barth <cyrus@openwrt.org>
+Architecture: aarch64_generic
+Installed-Size: 52278
+Description: bzip2 is a freely available, patent free, high-quality data compressor. This packages provides libbz2 library.
+
+Package: libcomerr0
+Version: 1.47.4-r1
+Depends: libc, libuuid1
+Provides: libcomerr, libcomerr-any
+Source: feeds/base/utils/e2fsprogs
+License: GPL-2.0
+Section: libs
+URL: https://e2fsprogs.sourceforge.net/
+ABIVersion: 0
+CPE-ID: cpe:/a:e2fsprogs_project:e2fsprogs
+Architecture: aarch64_generic
+Installed-Size: 12350
+Description: This package contains libcom_err, the common error description library bundled with e2fsprogs.
+
+Package: libctf
+Version: 2.46.0-r1
+Depends: libbfd, libc
+Provides: libctf-any
+Source: feeds/base/devel/binutils
+License: GPL-3.0+
+Section: libs
+CPE-ID: cpe:/a:gnu:binutils
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 336160
+Description: libctf
+
+Package: libdw1
+Version: 0.197-r2
+Depends: libbz2-1.0, libc, libelf1, musl-fts
+Provides: libdw, libdw-any
+Source: feeds/base/libs/elfutils
+License: GPL-2.0-or-later OR LGPL-3.0-or-later
+Section: libs
+URL: https://fedorahosted.org/elfutils/
+ABIVersion: 1
+CPE-ID: cpe:/a:elfutils_project:elfutils
+Maintainer: Luiz Angelo Daros de Luca <luizluca@gmail.com>
+Architecture: aarch64_generic
+Installed-Size: 562173
+Description: ELF manipulation libraries (libdw)
+
+Package: libe2p2
+Version: 1.47.4-r1
+Depends: libc, libuuid1
+Provides: libe2p, libe2p-any
+Source: feeds/base/utils/e2fsprogs
+License: GPL-2.0
+Section: libs
+URL: https://e2fsprogs.sourceforge.net/
+ABIVersion: 2
+CPE-ID: cpe:/a:e2fsprogs_project:e2fsprogs
+Architecture: aarch64_generic
+Installed-Size: 30518
+Description: This package contains libe2p, ext2fs userspace programs utility library bundled with e2fsprogs.
+
+Package: libelf1
+Version: 0.197-r2
+Depends: libc, zlib
+Provides: libelf, libelf-any
+Source: feeds/base/libs/elfutils
+License: GPL-2.0-or-later OR LGPL-3.0-or-later
+Section: libs
+URL: https://fedorahosted.org/elfutils/
+ABIVersion: 1
+CPE-ID: cpe:/a:elfutils_project:elfutils
+Maintainer: Luiz Angelo Daros de Luca <luizluca@gmail.com>
+Architecture: aarch64_generic
+Installed-Size: 94257
+Description: ELF manipulation libraries (libelf)
+
+Package: libext2fs2
+Version: 1.47.4-r1
+Depends: libblkid1, libc, libcomerr0, libss2, libuuid1
+Provides: libext2fs, libext2fs-any
+Source: feeds/base/utils/e2fsprogs
+License: GPL-2.0
+Section: libs
+URL: https://e2fsprogs.sourceforge.net/
+ABIVersion: 2
+CPE-ID: cpe:/a:e2fsprogs_project:e2fsprogs
+Architecture: aarch64_generic
+Installed-Size: 399293
+Description: libext2fs is a library which can access ext2, ext3 and ext4 filesystems.
+
+Package: libf2fs11
+Version: 1.17.0-r2
+Depends: libc, libuuid1
+Provides: libf2fs, libf2fs-any
+Source: feeds/base/utils/f2fs-tools
+License: GPL-2.0-only
+Section: libs
+ABIVersion: 11
+CPE-ID: cpe:/a:f2fs-tools_project:f2fs-tools
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 102471
+Description: Library for Flash-Friendly File System (F2FS) tools
+
+Package: libjson-c5
+Version: 0.19-r3
+Depends: libc
+Provides: libjson-c, libjson-c-any
+Source: feeds/base/libs/libjson-c
+License: MIT
+Section: libs
+URL: https://json-c.github.io/json-c/
+ABIVersion: 5
+CPE-ID: cpe:/a:json-c:json-c
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 73834
+Description: This package contains a library for javascript object notation backends.
+
+Package: libjson-script20261127
+Version: 2026.11.27~18441876-r1
+Depends: libc, libubox20261127
+Provides: libjson-script, libjson-script-any
+Source: feeds/base/libs/libubox
+License: ISC
+Section: utils
+ABIVersion: 20261127
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 12337
+Description: Minimalistic JSON based scripting engine
+
+Package: libmbedtls21
+Version: 3.6.8-r2
+Depends: libc
+Provides: libmbedtls, libmbedtls-any
+Source: feeds/base/libs/mbedtls
+License: GPL-2.0-or-later
+Section: libs
+URL: https://www.trustedfirmware.org/projects/mbed-tls/
+ABIVersion: 21
+CPE-ID: cpe:/a:arm:mbed_tls
+Architecture: aarch64_generic
+Installed-Size: 721333
+Description: The aim of the mbedtls project is to provide a quality, open-source cryptographic library written in C and targeted at embedded systems. This package contains the mbedtls library.
+
+Package: libmnl0
+Version: 1.0.5-r2
+Depends: libc
+Provides: libmnl, libmnl-any
+Source: feeds/base/libs/libmnl
+License: LGPL-2.1+
+Section: libs
+URL: http://www.netfilter.org/projects/libmnl/
+ABIVersion: 0
+CPE-ID: cpe:/a:netfilter:libmnl
+Architecture: aarch64_generic
+Installed-Size: 20528
+Description: libmnl is a minimalistic user-space library oriented to Netlink developers. There are a lot of common tasks in parsing, validating, constructing of both the Netlink header and TLVs that are repetitive and easy to get wrong. This library aims to provide simple helpers that allows you to re-use code and to avoid re-inventing the wheel. The main features of this library are: . * Small: the shared library requires around 30KB for an x86-based computer. . * Simple: this library avoids complexity and elaborated abstractions that tend to hide Netlink details. . * Easy to use: the library simplifies the work for Netlink-wise developers. It provides functions to make socket handling, message building, validating, parsing and sequence tracking, easier. . * Easy to re-use: you can use the library to build your own abstraction layer on top of this library. . * Decoupling: the interdependency of the main bricks that compose the library is reduced, i.e. the library provides many helpers, but the programmer is not forced to use them.
+
+Package: libnftnl11
+Version: 1.3.2-r1
+Depends: libc, libmnl0
+Provides: libnftnl, libnftnl-any
+Source: feeds/base/libs/libnftnl
+License: GPL-2.0-or-later
+Section: libs
+URL: http://www.netfilter.org/projects/libnftnl
+ABIVersion: 11
+CPE-ID: cpe:/a:netfilter:libnftnl
+Maintainer: Steven Barth <steven@midlink.org>
+Architecture: aarch64_generic
+Installed-Size: 202318
+Description: libnftnl is a userspace library providing a low-level netlink programming interface (API) to the in-kernel nf_tables subsystem.
+
+Package: libnl-cli200
+Version: 3.12.0-r2
+Depends: libc, libnl-genl200, libnl-nf200
+Provides: libnl-cli, libnl-cli-any
+Source: feeds/base/libs/libnl
+License: LGPL-2.1
+Section: libs
+URL: https://www.infradead.org/~tgr/libnl/
+ABIVersion: 200
+CPE-ID: cpe:/a:libnl_project:libnl
+Architecture: aarch64_generic
+Installed-Size: 45135
+Description: CLI Netlink Library Functions
+
+Package: libnl-core200
+Version: 3.12.0-r2
+Depends: libc, libpthread
+Provides: libnl-core, libnl-core-any
+Source: feeds/base/libs/libnl
+License: LGPL-2.1
+Section: libs
+URL: https://www.infradead.org/~tgr/libnl/
+ABIVersion: 200
+CPE-ID: cpe:/a:libnl_project:libnl
+Architecture: aarch64_generic
+Installed-Size: 106574
+Description: Common code for all netlink libraries
+
+Package: libnl-genl200
+Version: 3.12.0-r2
+Depends: libc, libnl-core200
+Provides: libnl-genl, libnl-genl-any
+Source: feeds/base/libs/libnl
+License: LGPL-2.1
+Section: libs
+URL: https://www.infradead.org/~tgr/libnl/
+ABIVersion: 200
+CPE-ID: cpe:/a:libnl_project:libnl
+Architecture: aarch64_generic
+Installed-Size: 21225
+Description: Generic Netlink Library Functions
+
+Package: libnl-nf200
+Version: 3.12.0-r2
+Depends: libc, libnl-route200
+Provides: libnl-nf, libnl-nf-any
+Source: feeds/base/libs/libnl
+License: LGPL-2.1
+Section: libs
+URL: https://www.infradead.org/~tgr/libnl/
+ABIVersion: 200
+CPE-ID: cpe:/a:libnl_project:libnl
+Architecture: aarch64_generic
+Installed-Size: 97102
+Description: Netfilter Netlink Library Functions
+
+Package: libnl-route200
+Version: 3.12.0-r2
+Depends: libc, libnl-core200
+Provides: libnl-route, libnl-route-any
+Source: feeds/base/libs/libnl
+License: LGPL-2.1
+Section: libs
+URL: https://www.infradead.org/~tgr/libnl/
+ABIVersion: 200
+CPE-ID: cpe:/a:libnl_project:libnl
+Architecture: aarch64_generic
+Installed-Size: 562338
+Description: Routing Netlink Library Functions
+
+Package: libnl-tiny1
+Version: 2025.12.02~40493a65-r1
+Depends: libc
+Provides: libnl-tiny, libnl-tiny-any
+Source: feeds/base/libs/libnl-tiny
+License: LGPL-2.1
+Section: libs
+ABIVersion: 1
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 37475
+Description: This package contains a stripped down version of libnl
+
+Package: libnl200
+Version: 3.12.0-r2
+Depends: libc, libnl-cli200, libnl-genl200, libnl-nf200, libnl-route200
+Provides: libnl, libnl-any
+Source: feeds/base/libs/libnl
+License: LGPL-2.1
+Section: libs
+URL: https://www.infradead.org/~tgr/libnl/
+ABIVersion: 200
+CPE-ID: cpe:/a:libnl_project:libnl
+Architecture: aarch64_generic
+Installed-Size: 1
+Description: Socket handling, connection management, sending and receiving of data, message construction and parsing, object caching system, etc.
+
+Package: libopcodes
+Version: 2.46.0-r1
+Depends: libbfd, libc
+Provides: libopcodes-any
+Source: feeds/base/devel/binutils
+License: GPL-3.0+
+Section: libs
+CPE-ID: cpe:/a:gnu:binutils
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 1192017
+Description: libopcodes
+
+Package: libpcap1
+Version: 1.11.1-r1
+Depends: libc
+Provides: libpcap, libpcap-any
+Source: feeds/base/libs/libpcap
+License: BSD-3-Clause
+Section: libs
+URL: https://www.tcpdump.org/
+ABIVersion: 1
+CPE-ID: cpe:/a:tcpdump:libpcap
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 233892
+Description: This package contains a system-independent library for user-level network packet capture.
+
+Package: libsmartcols1
+Version: 2.42.4-r1
+Depends: libc, librt
+Provides: libsmartcols, libsmartcols-any
+Source: feeds/base/utils/util-linux
+License: LGPL-2.1-or-later
+Section: libs
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+ABIVersion: 1
+CPE-ID: cpe:/a:kernel:util-linux
+Architecture: aarch64_generic
+Installed-Size: 155715
+Description: The smartcols library is used to print tables and trees in a pretty way.
+
+Package: libss2
+Version: 1.47.4-r1
+Depends: libc, libcomerr0
+Provides: libss, libss-any
+Source: feeds/base/utils/e2fsprogs
+License: GPL-2.0
+Section: libs
+URL: https://e2fsprogs.sourceforge.net/
+ABIVersion: 2
+CPE-ID: cpe:/a:e2fsprogs_project:e2fsprogs
+Architecture: aarch64_generic
+Installed-Size: 20534
+Description: This pacakge contains libss, a command-line interface parsing library bundled with e2fsprogs.
+
+Package: libtraceevent0
+Version: 1.9.1-r1
+Depends: libc
+Provides: libtraceevent, libtraceevent-any
+Source: feeds/base/libs/libtraceevent
+Section: libs
+URL: https://git.kernel.org/pub/scm/libs/libtrace/libtraceevent.git
+ABIVersion: 0
+Maintainer: Nick Hainke <nick.hainke@posteo.de>
+Architecture: aarch64_generic
+Installed-Size: 144076
+Description: The libtraceevent library provides APIs to access kernel tracepoint events, located in the tracefs file system under the events directory.
+
+Package: libubox20261127
+Version: 2026.11.27~18441876-r1
+Depends: libc
+Provides: libubox, libubox-any
+Source: feeds/base/libs/libubox
+License: ISC
+Section: libs
+ABIVersion: 20261127
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 69754
+Description: Basic utility library
+
+Package: libubus20261123
+Version: 2026.11.23~faa929a7-r1
+Depends: libc, libubox20261127
+Provides: libubus, libubus-any
+Source: feeds/base/system/ubus
+License: LGPL-2.1
+Section: libs
+ABIVersion: 20261123
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 28875
+Description: OpenWrt RPC client library
+
+Package: libuci20250120
+Version: 2026.03.12~74f6277a-r1
+Depends: libc, libubox20261127
+Provides: libuci, libuci-any
+Source: feeds/base/system/uci
+License: LGPL-2.1
+Section: libs
+ABIVersion: 20250120
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 41074
+Description: C library for the Unified Configuration Interface (UCI)
+
+Package: libuclient20201210
+Version: 2026.12.14~33d346a8-r2
+Depends: libc, libubox20261127
+Provides: libuclient, libuclient-any
+Source: feeds/base/libs/uclient
+License: ISC
+Section: libs
+ABIVersion: 20201210
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 24601
+Description: HTTP/1.1 client library
+
+Package: libucode20261009
+Version: 2026.12.13~fda347dd-r1
+Depends: libc, libjson-c5
+Provides: libucode, libucode-any
+Source: feeds/base/utils/ucode
+License: ISC
+Section: libs
+ABIVersion: 20261009
+Architecture: aarch64_generic
+Installed-Size: 217705
+Description: The libucode package provides the shared runtime library for the ucode interpreter.
+
+Package: libudebug
+Version: 2026.09.25~6726e98a
+Depends: libc, libubox20261127, libubus20261123
+Provides: libudebug-any
+Source: feeds/base/libs/udebug
+License: GPL-2.0
+Section: libs
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 12359
+Description: udebug client library
+
+Package: libustream-mbedtls20201210
+Version: 2026.12.16~56be6cb4-r1
+Depends: libc, libmbedtls21, libubox20261127
+Provides: libustream-mbedtls, libustream-mbedtls-any
+Source: feeds/base/libs/ustream-ssl
+License: ISC
+Section: libs
+ABIVersion: 20201210
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 16409
+Description: ustream SSL Library (mbedtls)
+
+Package: libuuid1
+Version: 2.42.4-r1
+Depends: libc, librt
+Provides: libuuid, libuuid-any
+Source: feeds/base/utils/util-linux
+License: BSD-3-Clause
+Section: libs
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+ABIVersion: 1
+CPE-ID: cpe:/a:kernel:util-linux
+Architecture: aarch64_generic
+Installed-Size: 28776
+Description: The UUID library is used to generate unique identifiers for objects that may be accessible beyond the local system. This library generates UUIDs compatible with those created by the Open Software Foundation (OSF) Distributed Computing Environment (DCE) utility.
+
+Package: libxdp163
+Version: 1.6.3-r3
+Depends: libbpf1, libc
+Provides: libxdp, libxdp-any
+Source: feeds/base/network/utils/xdp-tools
+License: LGPL-2.1 OR BSD-2-Clause
+Section: libs
+URL: https://github.com/xdp-project/xdp-tools/
+ABIVersion: 163
+Maintainer: Daniel Golle <daniel@makrotopia.org>
+Architecture: aarch64_generic
+Installed-Size: 330996
+Description: libxdp - library for attaching XDP programs and using AF_XDP sockets
+
+Package: logd
+Version: 2026.12.12~e3465c53-r1
+Depends: libblobmsg-json20261127, libc, libubox20261127, libubus20261123, libudebug
+Provides: logd-any
+Source: feeds/base/system/ubox
+License: GPL-2.0
+Section: base
+Maintainer: John Crispin <john@phrozen.org>
+Architecture: aarch64_generic
+Installed-Size: 36679
+Description: OpenWrt system log implementation
+
+Package: mkf2fs
+Version: 1.17.0-r2
+Depends: libc, libf2fs11
+Provides: mkf2fs-any
+Source: feeds/base/utils/f2fs-tools
+License: GPL-2.0-only
+Section: utils
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/jaegeuk/f2fs-tools.git
+CPE-ID: cpe:/a:f2fs-tools_project:f2fs-tools
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 41607
+Description: Utility for creating a Flash-Friendly File System (F2FS)
+
+Package: mt7601u-firmware
+Version: 20261124-r7
+Depends: libc
+Provides: mt7601u-firmware-any
+Source: feeds/base/firmware/linux-firmware
+License: LicenseRef-LICENCE.ralink-a-mediatek-company-firmware
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 45447
+Description: MediaTek MT7601U firmware
+
+Package: musl-fts
+Version: 1.2.7-r1
+Depends: libc, libpthread
+Provides: musl-fts-any
+Source: feeds/base/libs/musl-fts
+License: LGPL-2.1
+Section: libs
+URL: https://github.com/pullmoll/musl-fts
+Maintainer: Lucian Cristian <lucian.cristian@gmail.com>
+Architecture: aarch64_generic
+Installed-Size: 12355
+Description: The musl-fts package implements the fts(3) functions fts_open, fts_read, fts_children, fts_set and fts_close, which are missing in musl libc.
+
+Package: mwifiex-pcie-firmware
+Version: 20261124-r7
+Depends: libc
+Provides: mwifiex-pcie-firmware-any
+Source: feeds/base/firmware/linux-firmware
+License: LicenseRef-LICENCE.NXP
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 723579
+Description: Firmware for Marvell/NXP 88W8897 PCIe Bluetooth/NFC/WiFi ICs
+
+Package: mwifiex-sdio-firmware
+Version: 20261124-r7
+Depends: libc
+Provides: mwifiex-sdio-firmware-any
+Source: feeds/base/firmware/linux-firmware
+License: LicenseRef-LICENCE.NXP
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 1240307
+Description: Firmware for Marvell/NXP 88W8887/88W8997 SDIO Bluetooth/WiFi ICs
+
+Package: mwl8k-firmware
+Version: 20261124-r7
+Depends: libc
+Provides: mwl8k-firmware-any
+Source: feeds/base/firmware/linux-firmware
+License: LicenseRef-LICENCE.Marvell
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 280603
+Description: Firmware for Marvell 88W8366/88W8687 TopDog PCIe WiFi ICs
+
+Package: netifd
+Version: 2026.12.23~58202c3d-r1
+Depends: jshn, libc, libnl-tiny1, libubox20261127, libubus20261123, libuci20250120, libudebug, ubus, ubusd, ucode, ucode-mod-fs, ucode-mod-ubus, ucode-mod-uci, ucode-mod-uloop
+Provides: netifd-any
+Source: feeds/base/network/config/netifd
+License: GPL-2.0
+Section: base
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 307575
+Description: OpenWrt Network Interface Configuration Daemon
+
+Package: nftables-json
+Version: 1.1.7-r1
+Depends: jansson4, kmod-nft-core, libc, libnftnl11
+Provides: nftables=1.1.7-r1, nftables-json-any
+Source: feeds/base/network/utils/nftables
+License: GPL-2.0
+Section: net
+URL: http://netfilter.org/projects/nftables/
+Architecture: aarch64_generic
+Installed-Size: 828532
+Description: nftables userspace utility with JSON support
+
+Package: objdump
+Version: 2.46.0-r1
+Depends: libc, libctf, libopcodes
+Provides: objdump-any
+Source: feeds/base/devel/binutils
+License: GPL-3.0+
+Section: devel
+CPE-ID: cpe:/a:gnu:binutils
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 355874
+Description: objdump
+
+Package: odhcp6c
+Version: 2026.12.11~3f071959-r1
+Depends: libc, libubox20261127, libubus20261123
+Provides: odhcp6c-any
+Source: feeds/base/network/ipv6/odhcp6c
+License: GPL-2.0
+Section: net
+Maintainer: Álvaro Fernández Rojas <noltari@gmail.com>
+Architecture: aarch64_generic
+Installed-Size: 87511
+Description: Embedded DHCPv6-client for OpenWrt
+
+Package: odhcpd-ipv6only
+Version: 2026.12.06~2ff11d6b-r1
+Depends: libc, libjson-c5, libnl-tiny1, libubox20261127, libubus20261123, libuci20250120
+Provides: odhcpd-ipv6only-any
+Source: feeds/base/network/services/odhcpd
+License: GPL-2.0
+Section: net
+Maintainer: Álvaro Fernández Rojas <noltari@gmail.com>
+Architecture: aarch64_generic
+Installed-Size: 141382
+Description: odhcpd is a daemon for serving and relaying IP management protocols to configure clients and downstream routers. It tries to follow the RFC 6204 requirements for IPv6 home routers. This is a variant with support for RA and DHCPv6. It can also be used to relay RA, DHCPv6 and NDP messages between routed (non-bridged) interfaces in case no delegated prefixes are available.
+
+Package: openwrt-keyring
+Version: 2025.12.10~f0670054-r1
+Depends: libc
+Provides: lede-keyring=2025.12.10~f0670054-r1, openwrt-keyring-any
+Source: feeds/base/system/openwrt-keyring
+License: GPL-2.0
+Section: base
+URL: https://openwrt.org/docs/guide-user/security/signatures
+Maintainer: John Crispin <john@phrozen.org>
+Architecture: aarch64_generic
+Installed-Size: 214
+Description: The keyring of with the developer using and gpg public keys.
+
+Package: panthor-firmware
+Version: 20261124-r7
+Depends: libc
+Provides: panthor-firmware-any
+Source: feeds/base/firmware/linux-firmware
+License: LicenseRef-LICENCE.mali-csffw
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 2109771
+Description: ARM Mali CSF GPU firmware
+
+Package: partx-utils
+Version: 2.42.4-r1
+Depends: libblkid1, libc, libsmartcols1
+Provides: partx-utils-any
+Source: feeds/base/utils/util-linux
+License: GPL-2.0-or-later
+Section: utils
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+CPE-ID: cpe:/a:kernel:util-linux
+Architecture: aarch64_generic
+Installed-Size: 163926
+Description: contains partx, addpart, delpart
+
+Package: ppp
+Version: 2.5.5-r2
+Depends: kmod-ppp, libc
+Provides: ppp-any
+Source: feeds/base/network/services/ppp
+License: BSD-4-Clause
+Section: net
+URL: https://ppp.samba.org/
+CPE-ID: cpe:/a:point-to-point_protocol_project:point-to-point_protocol
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 330938
+Description: This package contains the PPP (Point-to-Point Protocol) daemon.
+
+Package: ppp-mod-pppoe
+Version: 2.5.5-r2
+Depends: kmod-pppoe, libc
+Provides: ppp-mod-pppoe-any
+Source: feeds/base/network/services/ppp
+License: BSD-4-Clause
+Section: net
+URL: https://ppp.samba.org/
+CPE-ID: cpe:/a:point-to-point_protocol_project:point-to-point_protocol
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 29879
+Description: This package contains a PPPoE (PPP over Ethernet) plugin for ppp.
+
+Package: printer-support
+Version: 3
+Depends: libc, procd
+Provides: printer-support-any
+Source: feeds/base/system/hardware-support
+License: GPL-2.0-only
+Section: hardware
+Maintainer: Daniel Golle <daniel@makrotopia.org>
+Architecture: all
+Installed-Size: 383
+Description: Feature gate for printers. Allocates the lp group and installs the hotplug rules which put the USB and parallel port printer character devices into it.
+
+Package: procd
+Version: 2026.12.14~e9c33ebe-r1
+Depends: jshn, libblobmsg-json20261127, libc, libjson-c5, libjson-script20261127, libubox20261127, libubus20261123, libudebug, ubox, ubus, ubusd
+Provides: procd-any
+Source: feeds/base/system/procd
+License: GPL-2.0
+Section: base
+Maintainer: John Crispin <john@phrozen.org>
+Architecture: aarch64_generic
+Installed-Size: 179640
+Description: OpenWrt system process manager
+
+Package: procd-seccomp
+Version: 2026.12.14~e9c33ebe-r1
+Depends: libc, ucode, ucode-mod-fs
+Provides: procd-seccomp-any
+Source: feeds/base/system/procd
+License: GPL-2.0
+Section: base
+Maintainer: John Crispin <john@phrozen.org>
+Architecture: aarch64_generic
+Installed-Size: 2959
+Description: OpenWrt process seccomp helper + trace2seccomp
+
+Package: r8152-firmware
+Version: 20261124-r7
+Depends: libc
+Provides: r8152-firmware-any
+Source: feeds/base/firmware/linux-firmware
+License: LicenseRef-LICENCE.rtlwifi-firmware.txt
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 17156
+Description: RealTek RTL8152 firmware
+
+Package: r8169-firmware
+Version: 20261124-r7
+Depends: libc
+Provides: r8169-firmware-any
+Source: feeds/base/firmware/linux-firmware
+License: LicenseRef-LICENSE.r8169
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 149528
+Description: RealTek RTL8169 firmware
+
+Package: rpcd
+Version: 2026.10.28~469d7852-r1
+Depends: libblobmsg-json20261127, libc, libjson-c5, libubox20261127, libubus20261123, libuci20250120
+Provides: rpcd-any
+Source: feeds/base/system/rpcd
+License: ISC
+Section: utils
+Architecture: aarch64_generic
+Installed-Size: 63178
+Description: This package provides the UBUS RPC backend server to expose various functionality to frontend programs via JSON-RPC.
+
+Package: rpcd-mod-file
+Version: 2026.10.28~469d7852-r1
+Depends: libc, libubox20261127, libubus20261123, rpcd
+Provides: rpcd-mod-file-any
+Source: feeds/base/system/rpcd
+License: ISC
+Section: utils
+Architecture: aarch64_generic
+Installed-Size: 20680
+Description: Provides ubus calls for file and directory operations.
+
+Package: rpcd-mod-rpcsys
+Version: 2026.10.28~469d7852-r1
+Depends: libc, libubox20261127, libubus20261123, rpcd
+Provides: rpcd-mod-rpcsys-any
+Source: feeds/base/system/rpcd
+License: ISC
+Section: utils
+Architecture: aarch64_generic
+Installed-Size: 12610
+Description: Provides ubus calls for sysupgrade and password changing.
+
+Package: rs9113-firmware
+Version: 20261124-r7
+Depends: libc
+Provides: rs9113-firmware-any
+Source: feeds/base/firmware/linux-firmware
+License: LicenseRef-LICENSE.rsi
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 201227
+Description: RedPine Signals rs9113 firmware
+
+Package: rt2800-pci-firmware
+Version: 20261124-r7
+Depends: libc
+Provides: rt2800-pci-firmware-any
+Source: feeds/base/firmware/linux-firmware
+License: LicenseRef-LICENCE.ralink-firmware.txt
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 12338
+Description: Ralink RT28xx/3xxx PCI/SoC firmware
+
+Package: rt2800-usb-firmware
+Version: 20261124-r7
+Depends: libc
+Provides: rt2800-usb-firmware-any
+Source: feeds/base/firmware/linux-firmware
+License: LicenseRef-LICENCE.ralink-firmware.txt
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 8217
+Description: Ralink RT28xx/3xxx USB firmware
+
+Package: rt61-pci-firmware
+Version: 20261124-r7
+Depends: libc
+Provides: rt61-pci-firmware-any
+Source: feeds/base/firmware/linux-firmware
+License: LicenseRef-LICENCE.ralink-firmware.txt
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 24652
+Description: Ralink RT2561 firmware
+
+Package: rt73-usb-firmware
+Version: 20261124-r7
+Depends: libc
+Provides: rt73-usb-firmware-any
+Source: feeds/base/firmware/linux-firmware
+License: LicenseRef-LICENCE.ralink-firmware.txt
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 2071
+Description: Ralink RT2573 firmware
+
+Package: rtl8192ce-firmware
+Version: 20261124-r7
+Depends: libc
+Provides: rtl8192ce-firmware-any
+Source: feeds/base/firmware/linux-firmware
+License: LicenseRef-LICENCE.rtlwifi-firmware.txt
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 47457
+Description: RealTek RTL8192CE firmware
+
+Package: rtl8192cu-firmware
+Version: 20261124-r7
+Depends: libc
+Provides: rtl8192cu-firmware-any
+Source: feeds/base/firmware/linux-firmware
+License: LicenseRef-LICENCE.rtlwifi-firmware.txt
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 64523
+Description: RealTek RTL8192CU firmware
+
+Package: rtl8192de-firmware
+Version: 20261124-r7
+Depends: libc
+Provides: rtl8192de-firmware-any
+Source: feeds/base/firmware/linux-firmware
+License: LicenseRef-LICENCE.rtlwifi-firmware.txt
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 31414
+Description: RealTek RTL8192DE firmware
+
+Package: rtl8192du-firmware
+Version: 20261124-r7
+Depends: libc
+Provides: rtl8192du-firmware-any
+Source: feeds/base/firmware/linux-firmware
+License: LicenseRef-LICENCE.rtlwifi-firmware.txt
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 31490
+Description: RealTek RTL8192DU firmware
+
+Package: rtl8192se-firmware
+Version: 20261124-r7
+Depends: libc
+Provides: rtl8192se-firmware-any
+Source: feeds/base/firmware/linux-firmware
+License: LicenseRef-LICENCE.rtlwifi-firmware.txt
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 80246
+Description: RealTek RTL8192SE firmware
+
+Package: rtl8723be-firmware
+Version: 20261124-r7
+Depends: libc
+Provides: rtl8723be-firmware-any
+Source: feeds/base/firmware/linux-firmware
+License: LicenseRef-LICENCE.rtlwifi-firmware.txt
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 62587
+Description: RealTek RTL8723BE firmware
+
+Package: rtl8723de-firmware
+Version: 20261124-r7
+Depends: libc
+Provides: rtl8723de-firmware-any
+Source: feeds/base/firmware/linux-firmware
+License: LicenseRef-LICENCE.rtlwifi-firmware.txt
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 28920
+Description: RealTek RTL8723DE firmware
+
+Package: rtl8812a-firmware
+Version: 20261124-r7
+Depends: libc
+Provides: rtl8812a-firmware-any
+Source: feeds/base/firmware/linux-firmware
+License: LicenseRef-LICENCE.rtlwifi-firmware.txt
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 27066
+Description: RealTek RTL8812AU firmware
+
+Package: rtl8814a-firmware
+Version: 20261124-r7
+Depends: libc
+Provides: rtl8814a-firmware-any
+Source: feeds/base/firmware/linux-firmware
+License: LicenseRef-LICENCE.rtlwifi-firmware.txt
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 68356
+Description: RealTek RTL8814AU firmware
+
+Package: rtl8821a-firmware
+Version: 20261124-r7
+Depends: libc
+Provides: rtl8821a-firmware-any
+Source: feeds/base/firmware/linux-firmware
+License: LicenseRef-LICENCE.rtlwifi-firmware.txt
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 31934
+Description: RealTek RTL8821AU firmware
+
+Package: rtl8821ae-firmware
+Version: 20261124-r7
+Depends: libc
+Provides: rtl8821ae-firmware-any
+Source: feeds/base/firmware/linux-firmware
+License: LicenseRef-LICENCE.rtlwifi-firmware.txt
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 48292
+Description: RealTek RTL8821AE firmware
+
+Package: rtl8821ce-firmware
+Version: 20261124-r7
+Depends: libc
+Provides: rtl8821ce-firmware-any
+Source: feeds/base/firmware/linux-firmware
+License: LicenseRef-LICENCE.rtlwifi-firmware.txt
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 139508
+Description: RealTek RTL8821CE firmware
+
+Package: rtl8822be-firmware
+Version: 20261124-r7
+Depends: libc
+Provides: rtl8822be-firmware-any
+Source: feeds/base/firmware/linux-firmware
+License: LicenseRef-LICENCE.rtlwifi-firmware.txt
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 161276
+Description: RealTek RTL8822BE firmware
+
+Package: rtl8822ce-firmware
+Version: 20261124-r7
+Depends: libc
+Provides: rtl8822ce-firmware-any
+Source: feeds/base/firmware/linux-firmware
+License: LicenseRef-LICENCE.rtlwifi-firmware.txt
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 347900
+Description: RealTek RTL8822CE firmware
+
+Package: rtl8851be-firmware
+Version: 20261124-r7
+Depends: libc
+Provides: rtl8851be-firmware-any
+Source: feeds/base/firmware/linux-firmware
+License: LicenseRef-LICENCE.rtlwifi-firmware.txt
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 1164476
+Description: RealTek RTL8851BE firmware
+
+Package: rtl8852ae-firmware
+Version: 20261124-r7
+Depends: libc
+Provides: rtl8852ae-firmware-any
+Source: feeds/base/firmware/linux-firmware
+License: LicenseRef-LICENCE.rtlwifi-firmware.txt
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 1428308
+Description: RealTek RTL8852AE firmware
+
+Package: rtl8852be-firmware
+Version: 20261124-r7
+Depends: libc
+Provides: rtl8852be-firmware-any
+Source: feeds/base/firmware/linux-firmware
+License: LicenseRef-LICENCE.rtlwifi-firmware.txt
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 1245982
+Description: RealTek RTL8852BE firmware
+
+Package: rtl8852ce-firmware
+Version: 20261124-r7
+Depends: libc
+Provides: rtl8852ce-firmware-any
+Source: feeds/base/firmware/linux-firmware
+License: LicenseRef-LICENCE.rtlwifi-firmware.txt
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 2719612
+Description: RealTek RTL8852CE firmware
+
+Package: rtl8922ae-firmware
+Version: 20261124-r7
+Depends: libc
+Provides: rtl8922ae-firmware-any
+Source: feeds/base/firmware/linux-firmware
+License: LicenseRef-LICENCE.rtlwifi-firmware.txt
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 1849264
+Description: RealTek RTL8922AE firmware
+
+Package: scanner-support
+Version: 3
+Depends: libc, procd
+Provides: scanner-support-any
+Source: feeds/base/system/hardware-support
+License: GPL-2.0-only
+Section: hardware
+Maintainer: Daniel Golle <daniel@makrotopia.org>
+Architecture: all
+Installed-Size: 53
+Description: Feature gate for scanners. Allocates the scanner group, so that the id is the same on every image and one package owns it. Ships no hotplug rule: a USB scanner is matched by vendor and product id against a database of supported devices, which only the driver package has, so the rule granting access to a particular scanner stays there.
+
+Package: tc-tiny
+Version: 7.3.0-r1
+Depends: kmod-sched-core, libc
+Provides: tc=7.3.0-r1, tc-tiny-any
+Source: feeds/base/network/utils/iproute2
+License: GPL-2.0
+Section: net
+URL: https://wiki.linuxfoundation.org/networking/iproute2
+CPE-ID: cpe:/a:iproute2_project:iproute2
+Maintainer: Russell Senior <russell@personaltelco.net>
+Architecture: aarch64_generic
+Installed-Size: 367141
+Description: Traffic control utility (minimal)
+
+Package: ubox
+Version: 2026.12.12~e3465c53-r1
+Depends: libc, libubox20261127, libubus20261123, libuci20250120, ubus, ubusd
+Provides: ubox-any
+Source: feeds/base/system/ubox
+License: GPL-2.0
+Section: base
+Maintainer: John Crispin <john@phrozen.org>
+Architecture: aarch64_generic
+Installed-Size: 46660
+Description: OpenWrt system helper toolbox
+
+Package: ubus
+Version: 2026.11.23~faa929a7-r1
+Depends: libblobmsg-json20261127, libc, libubus20261123, ubusd
+Provides: ubus-any
+Source: feeds/base/system/ubus
+License: LGPL-2.1
+Section: base
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 16410
+Description: OpenWrt RPC client utility
+
+Package: ubusd
+Version: 2026.11.23~faa929a7-r1
+Depends: libblobmsg-json20261127, libc, libubox20261127
+Provides: ubusd-any
+Source: feeds/base/system/ubus
+License: LGPL-2.1
+Section: base
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 33021
+Description: OpenWrt RPC daemon
+
+Package: uci
+Version: 2026.03.12~74f6277a-r1
+Depends: libc, libuci20250120
+Provides: uci-any
+Source: feeds/base/system/uci
+License: LGPL-2.1
+Section: base
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 20706
+Description: Utility for the Unified Configuration Interface (UCI)
+
+Package: uclient-fetch
+Version: 2026.12.14~33d346a8-r2
+Depends: libc, libuclient20201210
+Provides: uclient-fetch-any, wget-any
+Source: feeds/base/libs/uclient
+License: ISC
+Section: net
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 20625
+Description: Tiny wget replacement using libuclient
+
+Package: ucode
+Version: 2026.12.13~fda347dd-r1
+Depends: libc, libucode20261009
+Provides: ucode-any
+Source: feeds/base/utils/ucode
+License: ISC
+Section: lang
+Architecture: aarch64_generic
+Installed-Size: 69651
+Description: ucode is a tiny script interpreter featuring an ECMAScript oriented script language and Jinja-inspired templating.
+
+Package: ucode-mod-digest
+Version: 2026.12.13~fda347dd-r1
+Depends: libc, ucode
+Provides: ucode-mod-digest-any
+Source: feeds/base/utils/ucode
+License: ISC
+Section: lang
+Architecture: aarch64_generic
+Installed-Size: 45090
+Description: The digest module allows ucode scripts to use libmd digests.
+
+Package: ucode-mod-fs
+Version: 2026.12.13~fda347dd-r1
+Depends: libc, ucode
+Provides: ucode-mod-fs-any
+Source: feeds/base/utils/ucode
+License: ISC
+Section: lang
+Architecture: aarch64_generic
+Installed-Size: 40983
+Description: The filesystem plugin module allows interaction with the local file system.
+
+Package: ucode-mod-nl80211
+Version: 2026.12.13~fda347dd-r1
+Depends: libc, libnl-tiny1, libubox20261127, ucode
+Provides: ucode-mod-nl80211-any
+Source: feeds/base/utils/ucode
+License: ISC
+Section: lang
+Architecture: aarch64_generic
+Installed-Size: 69661
+Description: The nl80211 plugin provides access to the Linux wireless 802.11 netlink API.
+
+Package: ucode-mod-rtnl
+Version: 2026.12.13~fda347dd-r1
+Depends: libc, libnl-tiny1, libubox20261127, ucode
+Provides: ucode-mod-rtnl-any
+Source: feeds/base/utils/ucode
+License: ISC
+Section: lang
+Architecture: aarch64_generic
+Installed-Size: 81946
+Description: The rtnl plugin provides access to the Linux routing netlink API.
+
+Package: ucode-mod-ubus
+Version: 2026.12.13~fda347dd-r1
+Depends: libblobmsg-json20261127, libc, libubus20261123, ucode
+Provides: ucode-mod-ubus-any
+Source: feeds/base/utils/ucode
+License: ISC
+Section: lang
+Architecture: aarch64_generic
+Installed-Size: 45105
+Description: The ubus module allows ucode template scripts to enumerate and invoke ubus procedures.
+
+Package: ucode-mod-uci
+Version: 2026.12.13~fda347dd-r1
+Depends: libc, libuci20250120, ucode
+Provides: ucode-mod-uci-any
+Source: feeds/base/utils/ucode
+License: ISC
+Section: lang
+Architecture: aarch64_generic
+Installed-Size: 20560
+Description: The uci module allows templates to read and modify uci configuration.
+
+Package: ucode-mod-uclient
+Version: 2026.12.14~33d346a8-r2
+Depends: libc, libuclient20201210, libucode20261009
+Provides: ucode-mod-uclient-any
+Source: feeds/base/libs/uclient
+License: ISC
+Section: utils
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 16412
+Description: ucode uclient module
+
+Package: ucode-mod-uloop
+Version: 2026.12.13~fda347dd-r1
+Depends: libc, libubox20261127, ucode
+Provides: ucode-mod-uloop-any
+Source: feeds/base/utils/ucode
+License: ISC
+Section: lang
+Architecture: aarch64_generic
+Installed-Size: 28714
+Description: The uloop module allows ucode scripts to interact with OpenWrt uloop event loop implementation.
+
+Package: urandom-seed
+Version: 3
+Depends: getrandom, libc
+Provides: urandom-seed-any
+Source: feeds/base/system/urandom-seed
+License: GPL-2.0-only
+Section: base
+URL: https://openwrt.org/
+Architecture: aarch64_generic
+Installed-Size: 1400
+Description: /etc/urandom.seed handling for OpenWrt
+
+Package: urngd
+Version: 2025.10.03~f17e33d9-r1
+Depends: libc, libubox20261127
+Provides: urngd-any
+Source: feeds/base/system/urngd
+License: GPL-2.0 BSD-3-Clause
+Section: utils
+Architecture: aarch64_generic
+Installed-Size: 20693
+Description: urngd is OpenWrt's micro non-physical true random number generator based on timing jitter. Using the Jitter RNG core, the rngd provides an entropy source that feeds into the Linux /dev/random device if its entropy runs low. It updates the /dev/random entropy estimator such that the newly provided entropy unblocks /dev/random. The seeding of /dev/random also ensures that /dev/urandom benefits from entropy. Especially during boot time, when the entropy of Linux is low, the Jitter RNGd provides a source of sufficient entropy.
+
+Package: usign
+Version: 2025.10.03~c4c72b1b-r1
+Depends: libc, libubox20261127
+Provides: usign-any
+Source: feeds/base/system/usign
+License: ISC
+Section: base
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 20467
+Description: OpenWrt signature verification utility
+
+Package: ustp
+Version: 2026.10.28~1be05eb1-r2
+Depends: libc, libubox20261127, libubus20261123
+Provides: ustp-any
+Source: feeds/base/network/services/ustp
+License: GPL-2.0
+Section: net
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 54393
+Description: OpenWrt STP/RSTP daemon
+
+Package: video-support
+Version: 3
+Depends: libblobmsg-json20261127, libc, libubox20261127, procd
+Provides: video-support-any
+Source: feeds/base/system/hardware-support
+License: GPL-2.0-only
+Section: hardware
+Maintainer: Daniel Golle <daniel@makrotopia.org>
+Architecture: aarch64_generic
+Installed-Size: 8954
+Description: Feature gate for display and video devices. Allocates the video and video-capture groups and installs the hotplug rules which put the DRM character devices and the DMA-BUF heaps into video. A uevent carries no device capabilities, so a V4L2 node is created without a group and handed to v4l-id, which asks the driver and moves it into video-capture when it can capture video, or into video when it cannot. A stateless codec is therefore reachable by a media player holding video, while a camera or an HDMI receiver needs video-capture. A node whose capabilities could not be established stays owned by root, so a failure costs a working decoder rather than exposing a camera.
+
+Package: wifi-scripts
+Version: 1.0-r12
+Depends: libc, netifd, ucode, ucode-mod-digest, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uci
+Provides: wifi-scripts-any
+Source: feeds/base/network/config/wifi-scripts
+License: GPL-2.0
+Section: utils
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: all
+Installed-Size: 349147
+Description: A set of scripts that handle setup and configuration of Wi-Fi devices.
+
+Package: wil6210-firmware
+Version: 20261124-r7
+Depends: libc
+Provides: wil6210-firmware-any
+Source: feeds/base/firmware/linux-firmware
+License: LicenseRef-LICENSE.QualcommAtheros-ath10k
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 404003
+Description: Firmware for Qualcomm Atheros Wilocity 60GHz band 802.11ad WiGig ICs
+
+Package: wireless-regdb
+Version: 2026.09.03-r1
+Depends: libc
+Provides: wireless-regdb-any
+Source: feeds/base/firmware/wireless-regdb
+License: ISC
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/wens/wireless-regdb.git/
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: all
+Installed-Size: 6360
+Description: Wireless Regulatory Database
+
+Package: wl12xx-firmware
+Version: 20261124-r7
+Depends: libc
+Provides: wl12xx-firmware-any
+Source: feeds/base/firmware/linux-firmware
+License: LicenseRef-LICENCE.ti-connectivity
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 2157528
+Description: TI WL12xx firmware
+
+Package: wl18xx-firmware
+Version: 20261124-r7
+Depends: libc
+Provides: wl18xx-firmware-any
+Source: feeds/base/firmware/linux-firmware
+License: LicenseRef-LICENCE.ti-connectivity
+Section: firmware
+URL: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 745226
+Description: TI WL18xx firmware
+
+Package: wpad-basic-mbedtls
+Version: 2026.12.03~96e58eab-r5
+Depends: hostapd-common=2026.12.03~96e58eab-r5, libblobmsg-json20261127, libc, libmbedtls21, libnl-tiny1, libubus20261123, libucode20261009, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop, wifi-scripts
+Provides: hostapd=2026.12.03~96e58eab-r5, wpa-supplicant=2026.12.03~96e58eab-r5, wpad-basic-mbedtls-any
+Source: feeds/base/network/services/hostapd
+License: BSD-3-Clause
+Section: net
+URL: https://w1.fi/
+CPE-ID: cpe:/a:w1.fi:hostapd
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_generic
+Installed-Size: 1395372
+Description: This package contains a basic IEEE 802.1x/WPA Authenticator and Supplicant with WPA-PSK, SAE (WPA3-Personal), 802.11r and 802.11w support.
+
+Package: wwan
+Version: 2019.04.29-r7
+Depends: libc
+Provides: wwan-any
+Source: feeds/base/network/utils/wwan
+License: GPL-2.0
+Section: net
+Maintainer: John Crispin <john@phrozen.org>
+Architecture: aarch64_generic
+Installed-Size: 35893
+Description: Generic OpenWrt 3G/4G proto handler
+
+Package: xdp-filter
+Version: 1.6.3-r3
+Depends: libc, libxdp163
+Provides: xdp-filter-any
+Source: feeds/base/network/utils/xdp-tools
+License: GPL-2.0-only
+Section: net
+URL: https://github.com/xdp-project/xdp-tools/
+Maintainer: Daniel Golle <daniel@makrotopia.org>
+Architecture: aarch64_generic
+Installed-Size: 183600
+Description: xdp-filter is a packet filtering utility powered by XDP. It is deliberately simple and so does not have the same matching capabilities as, e.g., netfilter. Instead, thanks to XDP, it can achieve very high drop rates: tens of millions of packets per second on a single CPU core.
+
+Package: xdp-loader
+Version: 1.6.3-r3
+Depends: libc, libxdp163
+Provides: xdp-loader-any
+Source: feeds/base/network/utils/xdp-tools
+License: GPL-2.0-only
+Section: net
+URL: https://github.com/xdp-project/xdp-tools/
+Maintainer: Daniel Golle <daniel@makrotopia.org>
+Architecture: aarch64_generic
+Installed-Size: 178272
+Description: xdp-loader is a simple loader for XDP programs with support for attaching multiple programs to the same interface. To achieve this it exposes the same load and unload semantics exposed by the libxdp library.
+
+Package: xdpdump
+Version: 1.6.3-r3
+Depends: libc, libpcap1, libxdp163
+Provides: xdpdump-any
+Source: feeds/base/network/utils/xdp-tools
+License: GPL-2.0-only
+Section: net
+URL: https://github.com/xdp-project/xdp-tools/
+Maintainer: Daniel Golle <daniel@makrotopia.org>
+Architecture: aarch64_generic
+Installed-Size: 189981
+Description: xdpdump - a simple tcpdump like tool for capturing packets at the XDP layer
+
+Package: zlib
+Version: 2.3.3-r2
+Depends: libc
+Provides: zlib-any
+Source: feeds/base/libs/zlib
+License: Zlib
+Section: libs
+URL: https://github.com/zlib-ng/zlib-ng
+CPE-ID: cpe:/a:zlib-ng:zlib-ng
+Architecture: aarch64_generic
+Installed-Size: 110773
+Description: zlib is a lossless data-compression library. This package builds zlib-ng with the zlib-compatible API and ABI. This package includes the shared library.
+
